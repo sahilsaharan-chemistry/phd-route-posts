@@ -11,6 +11,8 @@ Slides (type):
   text   {"title": "THE BIG IDEA", "title2": "optional magenta line", "body": "...", "close": "optional lavender line",
           "doodles": ["flask", "robot"]}
   points {"title": "KEY FINDINGS", "points": ["...", "..."], "close": "...", "doodles": [...]}
+  figure {"title": "FIGURE 2", "title2": "optional", "image": "path/to/figure.jpg", "caption": "one-sentence explanation",
+          "credit": "Figure: Author et al., Journal (Year), CC BY 4.0"}   (only CC BY / CC0 figures)
   cite   {"title": "READ IT YOURSELF", "card_title": "...", "card_lines": ["authors", "journal", "DOI ..."], "close": "...", "cta": "..."}
 Doodles: flask, beaker, benzene, magnifier, robot, tubes, molecule, sun, battery, laptop
 """
@@ -321,6 +323,31 @@ def draw(s, i, N):
             y = centered_lines(d, max(y + 20, 900 - 60 * len(s["close"].split("\n"))), s["close"].split("\n"), 72, LAV, lh=1.05)
         assert y < 1040, f"slide {i} text too long ({y})"
         bottom_row(img, s.get("doodles", ["flask", "molecule"]))
+    elif t == "figure":
+        brush(img, 40, 130, 1040, 230 if not s.get("title2") else 300, "#D6CCF2", i)
+        d = ImageDraw.Draw(img)
+        y = centered_lines(d, 115, [s["title"]], 96, VIOLET)
+        if s.get("title2"):
+            y = centered_lines(d, y - 6, [s["title2"]], 70, MAGENTA)
+        y += 20
+        fig = Image.open(s["image"]).convert("RGB")
+        box_w, box_h = W - 140, 1240 - y - 260
+        k = min(box_w / fig.width, box_h / fig.height)
+        fig = fig.resize((int(fig.width * k), int(fig.height * k)), Image.LANCZOS)
+        fx = (W - fig.width) // 2
+        card(img, fx - 24, y - 4, fx + fig.width + 24, y + fig.height + 44)
+        img.paste(fig, (fx, y + 20))
+        d = ImageDraw.Draw(img)
+        y += fig.height + 70
+        cf = ImageFont.truetype(INTER + "Inter-SemiBold.otf", 38)
+        for ln in wrap_plain(d, s.get("caption", ""), cf, 900):
+            d.text(((W - d.textlength(ln, font=cf)) / 2, y), ln, font=cf, fill=BODY)
+            y += 50
+        crf = ImageFont.truetype(INTER + "Inter-Regular.otf", 26)
+        for ln in wrap_plain(d, s["credit"], crf, 940):
+            d.text(((W - d.textlength(ln, font=crf)) / 2, y + 8), ln, font=crf, fill="#5A6475")
+            y += 34
+        assert y < 1250, f"slide {i} figure slide too tall ({y})"
     elif t == "cite":
         brush(img, 40, 160, 1040, 260, "#D6CCF2", i)
         d = ImageDraw.Draw(img)
