@@ -6,6 +6,8 @@ Render any carousel with:  `python3 templates/<script> slides.json outdir prefix
 | --- | --- | --- | --- |
 | **Template 1 — Editorial** | `template1_editorial.py` | Cream grid paper, navy Lora serif headlines with a hand-drawn arrow, key words in bold italic with a mint highlighter swipe, line icons in mint tiles beside each point, @phd.route_ centred at bottom. No mascot. | PhD admissions tips, advice, career posts (default). |
 | **Template 2 — Handwritten notebook** | `template2_notebook.py` | Ruled blue-lavender notebook page, red margin and spiral holes, red handwritten boxed titles and arrow headings, navy handwritten text, red boxed equations, red tick boxes, hand-drawn spectra, atom + @phd.route_ tag top-right. | Chemistry concept notes (spectroscopy, techniques, equations), AI-in-chemistry explainers. |
+| **Template 3 — Retro flyer** | `template3_flyer.py` | Warm cream speckled paper, navy italic serif kicker, huge red-orange marquee letters with bulb dots, navy/red line-art doodles (flask, cap, books, atom, pencil), sparkles, wavy corner ribbons, navy rounded tab for the deadline. | New PhD openings: one field per slide (Prof. name, university, topic, deadline). No source links. |
+| **Winter** | `template_winter.py` | Light blue sky, falling snow, snow-capped white cards, snowy ground. No mascot unless a slide sets `"mascot": true`. | Announcements, intro and seasonal posts. |
 
 Slide JSON formats are documented at the top of each script; worked examples are in `examples/`.
 Approved: Template 1 on 2026-12-06 (first post published). Template 2 saved on 2026-12-06.

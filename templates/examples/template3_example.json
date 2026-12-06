@@ -1,0 +1,6 @@
+[
+ {"type": "cover", "kicker": "Fresh this week", "big": "PhD\nOPENINGS", "line": "Verified positions, one field per slide", "tab": ["Dec 3 – Dec 6", "Swipe to see all"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CHEMISTRY", "lines": ["Prof. [Name Surname]", "[University], [Country]", "Topic: [research topic]"], "tab": ["Deadline", "[DD Month YYYY]"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "MATERIALS\nSCIENCE", "lines": ["Prof. [Name Surname]", "[University], [Country]", "Topic: [research topic]"], "tab": ["Deadline", "[DD Month YYYY]"]},
+ {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "Tag a friend who is applying", "tab": ["Follow @phd.route_", "New openings every 3 days"]}
+]
