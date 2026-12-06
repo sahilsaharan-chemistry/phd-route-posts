@@ -8,7 +8,7 @@
   "Two lone pairs push the bonds closer",
   "That bend makes water polar"
  ],
- "seconds": 21,
+ "seconds": 22,
  "end": "Follow for more 3D chemistry",
  "voiceover": [
   {
@@ -17,10 +17,10 @@
   },
   {
    "t": 3.6,
-   "text": "The bond angle is about one hundred and four point five degrees."
+   "text": "Its bond angle is about one hundred and four point five degrees."
   },
   {
-   "t": 8.6,
+   "t": 8.4,
    "text": "Oxygen has two lone pairs. They push the hydrogen atoms closer together."
   },
   {
@@ -28,7 +28,7 @@
    "text": "That bend makes water polar, which is why it dissolves so many things."
   },
   {
-   "t": 18.0,
+   "t": 18.4,
    "text": "Follow P H D route for more."
   }
  ],
@@ -36,6 +36,7 @@
  "voice": "af_heart",
  "speed": 1.0,
  "respell": {
+  "VSEPR": "VES-per",
   "P H D route": "P H D route"
  }
 }
