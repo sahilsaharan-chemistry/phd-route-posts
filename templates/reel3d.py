@@ -6,6 +6,8 @@ highlight), depth-faded bonds, kicker + title at top, facts that slide in one by
 @phd.route_ and the penguin badge at the end.
 
 Usage:  python3 reel3d.py spec.json out.mp4
+spec keys: voiceover (optional) = [{"t": 0.5, "text": "..."}, ...] spoken with ffmpeg's flite voice ("voice": slt|kal|awb|rms);
+music ducks under the voice automatically.
 spec = {"molecule": "C60", "kicker": "MOLECULE IN 3D", "title": "Buckminsterfullerene",
         "subtitle": "C60", "facts": ["60 carbon atoms", "..."], "seconds": 20, "end": "Follow for more 3D chemistry"}
 Molecules in the library: C60, benzene, methane, water, CO2, ammonia, SF6, ethanol, NaCl, diamond, graphene, caffeine
@@ -352,7 +354,7 @@ def soundtrack(path, seconds):
         seg_t = tt[a:b] - tt[a]
         env = np.minimum(1, seg_t / 1.0) * np.exp(-np.maximum(0, seg_t - seg) * 2)
         for fq in ch:
-            out[a:b] += 0.06 * env * (np.sin(2 * np.pi * fq * tt[a:b]) + 0.3 * np.sin(2 * np.pi * fq * 2 * tt[a:b]))
+            out[a:b] += 0.09 * env * (np.sin(2 * np.pi * fq * tt[a:b]) + 0.3 * np.sin(2 * np.pi * fq * 2 * tt[a:b]))
     # soft plucks
     rng = random.Random(4)
     for k in range(int(seconds * 2)):
@@ -362,6 +364,14 @@ def soundtrack(path, seconds):
         b = min(n, a + int(sr * 0.6))
         st = tt[a:b] - tt[a]
         out[a:b] += 0.05 * np.sin(2 * np.pi * fq * tt[a:b]) * np.exp(-st * 6)
+    for k in range(int(seconds / 0.5)):  # soft kick + hat for gentle energy
+        a = int(k * 0.5 * sr)
+        b = min(n, a + int(sr * 0.25))
+        st = tt[a:b] - tt[a]
+        if k % 2 == 0:
+            out[a:b] += 0.22 * np.sin(2 * np.pi * (55 + 60 * np.exp(-st * 30)) * st) * np.exp(-st * 14)
+        else:
+            out[a:b] += 0.03 * np.random.default_rng(k).standard_normal(b - a) * np.exp(-st * 40)
     fade = np.minimum(1, np.minimum(tt / 1.5, (seconds - tt) / 1.5))
     out = np.clip(out * fade, -1, 1)
     with wave.open(path, "w") as w:
@@ -387,6 +397,33 @@ def main(spec_path, out_path):
     p.stdin.close()
     assert p.wait() == 0
     soundtrack(tmp_a, total)
+    vo = spec.get("voiceover")  # list of {"t": seconds, "text": "..."}; uses ffmpeg's built-in flite voice
+    if vo:
+        voice = spec.get("voice", "slt")
+        inputs, filters, labels = ["-i", tmp_a], [], []
+        prev_end = 0.0
+        for k, line in enumerate(vo):
+            txt = line["text"].replace("'", "").replace(":", " ").replace(",", " ,")
+            wav = f"{out_path}.vo{k}.wav"
+            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"flite=text='{txt}':voice={voice}",
+                                   "-af", "aresample=44100,atempo=1.0", wav])
+            inputs += ["-i", wav]
+            dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).decode().strip())
+            start = max(line["t"], prev_end + 0.3)  # never let lines overlap
+            if start + dur > total - 0.2:
+                print(f"warning: voice line {k} runs past the end; shorten it or add seconds")
+            prev_end = start + dur
+            ms = int(start * 1000)
+            filters.append(f"[{k + 1}:a]adelay={ms}|{ms},volume=2.2[v{k}]")
+            labels.append(f"[v{k}]")
+        mix = f"{''.join(labels)}amix=inputs={len(vo)}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
+              f"[0:a][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck];[duck][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.95[out]"
+        mixed = out_path + ".mix.wav"
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", ";".join(filters) + ";" + mix,
+                               "-map", "[out]", "-t", str(total), mixed])
+        for k in range(len(vo)):
+            os.remove(f"{out_path}.vo{k}.wav")
+        os.replace(mixed, tmp_a)
     final_tmp = out_path + ".final.tmp.mp4"
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp_v, "-i", tmp_a, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                            "-shortest", "-movflags", "+faststart", final_tmp])
