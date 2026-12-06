@@ -40,13 +40,8 @@ def ease(t):
 
 
 def background():
-    img = Image.new("RGBA", (W, H), BG + (255,))
-    d = ImageDraw.Draw(img)
-    for x in range(0, W, 54):
-        d.line([(x, 0), (x, H)], fill=GRID, width=2)
-    for y in range(0, H, 54):
-        d.line([(0, y), (W, y)], fill=GRID, width=2)
-    return img
+    from reel_bg import bg
+    return bg()
 
 
 def font(path, size):

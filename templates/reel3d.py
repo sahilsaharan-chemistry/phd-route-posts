@@ -150,18 +150,72 @@ def mol_graphene():
 
 
 def mol_caffeine():
-    # approximate planar 2D layout of caffeine (C8H10N4O2), methyl groups as single C
-    xy = {"N1": (0.0, 1.4), "C2": (1.2, 0.7), "N3": (1.2, -0.7), "C4": (0.0, -1.4), "C5": (-1.2, -0.7), "C6": (-1.2, 0.7),
-          "N7": (-2.5, -1.2), "C8": (-3.2, 0.0), "N9": (-2.5, 1.2), "O2": (2.4, 1.4), "O6": (-1.2, 2.1),
-          "Me1": (0.0, 2.9), "Me3": (2.5, -1.4), "Me7": (-3.0, -2.5)}
-    names = list(xy)
-    el = {n: n[0] if not n.startswith("Me") else "C" for n in names}
-    atoms = [(el[n], (xy[n][0], xy[n][1], 0)) for n in names]
-    pairs = [("N1", "C2"), ("C2", "N3"), ("N3", "C4"), ("C4", "C5"), ("C5", "C6"), ("C6", "N1"), ("C5", "N7"), ("N7", "C8"),
-             ("C8", "N9"), ("N9", "C4"), ("C2", "O2"), ("C6", "O6"), ("N1", "Me1"), ("N3", "Me3"), ("N7", "Me7")]
+    """Caffeine, 1,3,7-trimethylxanthine (C8H10N4O2), planar purine core built from a regular
+    hexagon (N1 C2 N3 C4 C5 C6) fused at C4-C5 to a regular pentagon (C4 C5 N7 C8 N9);
+    C2=O, C6=O, N-methyls on N1, N3, N7 (with H), H on C8."""
+    import numpy as _np
+    b6 = 1.39
+    hexn = ["C4", "C5", "C6", "N1", "C2", "N3"]
+    P = {}
+    # hexagon centred at origin, C4-C5 edge vertical on the left
+    for k, n in enumerate(hexn):
+        ang = _np.radians(150 + 60 * k) if False else None
+    ring = {}
+    R6 = b6
+    angs = {"C4": 210, "C5": 150, "C6": 90, "N1": 30, "C2": -30, "N3": -90}
+    for n, a_ in angs.items():
+        ring[n] = _np.array([R6 * _np.cos(_np.radians(a_)), R6 * _np.sin(_np.radians(a_))])
+    P.update(ring)
+    # pentagon on edge C4-C5 (outside, to the left)
+    c4, c5 = ring["C4"], ring["C5"]
+    mid = (c4 + c5) / 2
+    out = mid / _np.linalg.norm(mid)  # points away from hexagon centre
+    s5 = _np.linalg.norm(c5 - c4)
+    rc = s5 / (2 * _np.sin(_np.pi / 5))
+    apo = rc * _np.cos(_np.pi / 5)
+    cen5 = mid + out * apo
+    def rot2(v, deg):
+        t = _np.radians(deg); c, s_ = _np.cos(t), _np.sin(t)
+        return _np.array([c * v[0] - s_ * v[1], s_ * v[0] + c * v[1]])
+    v5 = c5 - cen5
+    P["N7"] = cen5 + rot2(v5, 72)
+    P["C8"] = cen5 + rot2(v5, 144)
+    P["N9"] = cen5 + rot2(v5, 216)
+    # check orientation: N9 should neighbour C4
+    if _np.linalg.norm(P["N9"] - c4) > _np.linalg.norm(P["N7"] - c4):
+        P["N7"], P["N9"] = P["N9"], P["N7"]
+    def outward(atom, centre, d):
+        v = P[atom] - centre
+        return P[atom] + v / _np.linalg.norm(v) * d
+    O = _np.zeros(2)
+    P["O2"] = outward("C2", O, 1.23)
+    P["O6"] = outward("C6", O, 1.23)
+    P["Me1"] = outward("N1", O, 1.47)
+    P["Me3"] = outward("N3", O, 1.47)
+    P["Me7"] = outward("N7", cen5, 1.47)
+    P["H8"] = outward("C8", cen5, 1.08)
+    names = list(P)
+    atoms = []
+    for n in names:
+        e = "C" if n.startswith("Me") else n[0]
+        atoms.append((e, (float(P[n][0]), float(P[n][1]), 0.0)))
     idx = {n: k for k, n in enumerate(names)}
-    # fix: in caffeine, the imidazole ring fuses at C4-C5; N9 bonds C4
-    return atoms, [(idx[a], idx[b]) for a, b in pairs]
+    pairs = [("N1", "C2"), ("C2", "N3"), ("N3", "C4"), ("C4", "C5"), ("C5", "C6"), ("C6", "N1"),
+             ("C5", "N7"), ("N7", "C8"), ("C8", "N9"), ("N9", "C4"), ("C2", "O2"), ("C6", "O6"),
+             ("N1", "Me1"), ("N3", "Me3"), ("N7", "Me7"), ("C8", "H8")]
+    bonds = [(idx[a], idx[b]) for a, b in pairs]
+    # methyl hydrogens: tetrahedral around each methyl carbon, pointing away from its N
+    for me, nn in (("Me1", "N1"), ("Me3", "N3"), ("Me7", "N7")):
+        c = _np.array([*P[me], 0.0]); nv = _np.array([*P[nn], 0.0])
+        u = (c - nv) / _np.linalg.norm(c - nv)
+        perp1 = _np.cross(u, [0, 0, 1.0]); perp1 /= _np.linalg.norm(perp1)
+        perp2 = _np.cross(u, perp1)
+        for k in range(3):
+            phi = 2 * _np.pi * k / 3 + 0.5
+            h = c + 1.09 * (u * 0.333 + 0.943 * (_np.cos(phi) * perp1 + _np.sin(phi) * perp2))
+            atoms.append(("H", tuple(float(x) for x in h)))
+            bonds.append((idx[me], len(atoms) - 1))
+    return atoms, bonds
 
 
 LIB = {"C60": mol_C60, "benzene": mol_benzene, "methane": mol_methane, "water": mol_water, "CO2": mol_CO2,
@@ -212,13 +266,8 @@ def ACC(a):
 
 def background():
     if LIGHT:
-        img = Image.new("RGBA", (W, H), (251, 248, 241, 255))
-        d = ImageDraw.Draw(img)
-        for x in range(0, W, 54):
-            d.line([(x, 0), (x, H)], fill=(236, 230, 216), width=2)
-        for y in range(0, H, 54):
-            d.line([(0, y), (W, y)], fill=(236, 230, 216), width=2)
-        return img
+        from reel_bg import bg
+        return bg()
     yy = np.linspace(0, 1, H)[:, None]
     top = np.array([12, 20, 48]); bot = np.array([4, 8, 20])
     grad = top * (1 - yy[..., None]) + bot * yy[..., None]
@@ -521,6 +570,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "--frame":  # preview one frame: --frame spec.json t
         spec = json.load(open(sys.argv[2]))
         LIGHT = spec.get("theme", "light") == "light"
+        globals()["LIGHT"] = LIGHT
         if LIGHT:
             COLORS["H"] = (196, 205, 220)
         atoms, bonds = LIB[spec["molecule"]]()
