@@ -1,0 +1,138 @@
+[
+ {
+  "type": "cover",
+  "title": "Emailing a PhD\nSupervisor?",
+  "hl": "Supervisor?",
+  "body": "Read this **before** you hit send.",
+  "mood": "wave",
+  "prop": "envelope"
+ },
+ {
+  "type": "text",
+  "title": "Most emails\nget ignored.",
+  "hl": "ignored.",
+  "body": "Professors get dozens of emails every week.\n\nThe **short, specific** one is the email that gets a reply."
+ },
+ {
+  "type": "list",
+  "title": "Before you write.",
+  "hl": "write.",
+  "rows": [
+   {
+    "icon": "search",
+    "text": "Read **2–3 recent papers** from their lab."
+   },
+   {
+    "icon": "pencil",
+    "text": "Note **one result** that connects to your own work."
+   },
+   {
+    "icon": "globe",
+    "text": "Check the lab website for **open positions** and funding."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "The subject line.",
+  "hl": "subject",
+  "rows": [
+   {
+    "icon": "envelope",
+    "text": "Make the purpose **clear at a glance**."
+   },
+   {
+    "icon": "check",
+    "text": "Try: **Prospective PhD student – [your topic] – Fall 2027**"
+   },
+   {
+    "icon": "inbox",
+    "text": "Skip vague lines like “Hello Sir” or “Request” — they get **lost**."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Keep it under\n200 words.",
+  "hl": "200 words.",
+  "rows": [
+   {
+    "icon": "user",
+    "text": "**Who you are** — degree, university, research area."
+   },
+   {
+    "icon": "flask",
+    "text": "**Why their lab** — the paper or result that excites you."
+   },
+   {
+    "icon": "star",
+    "text": "**What you bring** — skills, projects, publications."
+   },
+   {
+    "icon": "question",
+    "text": "End with **one clear ask**."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Attach & ask.",
+  "hl": "ask.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "One PDF CV named **FirstName_LastName_CV.pdf**."
+   },
+   {
+    "icon": "question",
+    "text": "Ask: **“Will you take new PhD students for Fall 2027?”**"
+   },
+   {
+    "icon": "check",
+    "text": "Keep it polite and **easy to answer** in one line."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Where it\nmatters most.",
+  "hl": "matters",
+  "rows": [
+   {
+    "icon": "globe",
+    "text": "**Europe, Australia, NZ:** contacting a supervisor is often **essential** before you apply."
+   },
+   {
+    "icon": "cap",
+    "text": "**USA, Canada:** a committee usually decides, but a reply can **still help**."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "No reply?",
+  "hl": "reply?",
+  "rows": [
+   {
+    "icon": "clock",
+    "text": "Wait **10–14 days**, then send **one** polite follow-up."
+   },
+   {
+    "icon": "inbox",
+    "text": "Silence is **not rejection** — professors are busy."
+   },
+   {
+    "icon": "list",
+    "text": "Email **several labs**, not just one."
+   }
+  ]
+ },
+ {
+  "type": "cta",
+  "title": "Save this before\nyou hit send.",
+  "hl": "Save this",
+  "body": "Share it with a friend applying this cycle.\n\nFollow **@phd.route_** for daily PhD tips and AI in chemistry.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

@@ -1,0 +1,11 @@
+# @phd.route_ post templates
+
+Render any carousel with:  `python3 templates/<script> slides.json outdir prefix`  (1080x1350 JPGs).
+
+| Name | Script | Look | Use for |
+| --- | --- | --- | --- |
+| **Template 1 — Editorial** | `template1_editorial.py` | Cream grid paper, navy Lora serif headlines with a hand-drawn arrow, key words in bold italic with a mint highlighter swipe, line icons in mint tiles beside each point, @phd.route_ centred at bottom. No mascot. | PhD admissions tips, advice, career posts (default). |
+| **Template 2 — Handwritten notebook** | `template2_notebook.py` | Ruled blue-lavender notebook page, red margin and spiral holes, red handwritten boxed titles and arrow headings, navy handwritten text, red boxed equations, red tick boxes, hand-drawn spectra, atom + @phd.route_ tag top-right. | Chemistry concept notes (spectroscopy, techniques, equations), AI-in-chemistry explainers. |
+
+Slide JSON formats are documented at the top of each script; worked examples are in `examples/`.
+Approved: Template 1 on 2026-12-06 (first post published). Template 2 saved on 2026-12-06.

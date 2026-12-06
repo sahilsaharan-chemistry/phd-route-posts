@@ -1,0 +1,23 @@
+[
+ {"top": 190, "blocks": [
+   {"cover": "UV–Vis Spectroscopy", "sub": "Ultraviolet–Visible Absorption Spectroscopy"},
+   {"spectrum": {"x": "Wavelength (nm)", "y": "Absorbance", "peaks": [[0.28, 0.85, "π→π*"], [0.62, 0.35, "n→π*"]]}},
+   {"gap": 10},
+   {"h": "Key Topics Covered"},
+   {"two": [
+     [{"checks": ["Principle", "Beer–Lambert law", "Electronic transitions"]}],
+     [{"checks": ["Instrumentation", "λmax & ε", "Applications"]}]
+   ]}
+ ]},
+ {"blocks": [
+   {"title": "1. Principle & Beer–Lambert Law"},
+   {"h": "Principle"},
+   {"p": "* Molecules absorb UV (200–400 nm) or visible (400–800 nm) light, promoting electrons to higher energy orbitals."},
+   {"p": "* Common transitions: π→π* (strong) and n→π* (weak)."},
+   {"h": "Beer–Lambert Law"},
+   {"eq": "A = ε · l · c", "note": "where,\nA = absorbance (no unit)\nε = molar absorptivity (L mol⁻¹ cm⁻¹)\nl = path length (cm),  c = conc. (mol L⁻¹)"},
+   {"eq": "A = log₁₀ ( I₀ / I )"},
+   {"h": "Key Takeaways"},
+   {"checks": ["Absorbance is proportional to concentration.", "λmax identifies the strongest absorption.", "Best accuracy when A is about 0.1–1.0."]}
+ ]}
+]
