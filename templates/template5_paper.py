@@ -78,6 +78,36 @@ def wisps(img, seed):
     img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(40)))
 
 
+def chem_band(img, y, seed=0, faded=False):
+    """Pastel band of linked benzene rings and ball-and-stick atoms (chemistry, not DNA)."""
+    d = ImageDraw.Draw(img)
+    rnd = random.Random(seed)
+    fills = ["#B8A6F0", "#9AD8D8", "#F7E08A", "#F28CA8", "#A8E6B0"]
+    line = INK if not faded else "#B9BED0"
+    r = 44
+    x = -30
+    k = 0
+    prev = None
+    while x < W + 60:
+        cy = y + (18 if k % 2 else -18)
+        pts = [(x + r * math.cos(math.radians(60 * j + 30)), cy + r * math.sin(math.radians(60 * j + 30))) for j in range(6)]
+        if prev:
+            d.line([prev, pts[3]], fill=line, width=6)
+        col = rnd.choice(fills) if not faded else "#E3E6F2"
+        d.polygon(pts, fill=col)
+        d.line(pts + [pts[0]], fill=line, width=5, joint="curve")
+        d.ellipse([x - r * 0.5, cy - r * 0.5, x + r * 0.5, cy + r * 0.5], outline=line, width=4)
+        # side group: ball-and-stick atom
+        ax, ay = pts[1]
+        ex, ey = ax, ay + 38
+        d.line([(ax, ay), (ex, ey)], fill=line, width=5)
+        acol = rnd.choice(fills) if not faded else "#E3E6F2"
+        d.ellipse([ex - 14, ey - 14, ex + 14, ey + 14], fill=acol, outline=line, width=4)
+        prev = pts[0]
+        x += 2 * r + 46
+        k += 1
+
+
 def helix(img, y, amp=46, seed=0, faded=False):
     d = ImageDraw.Draw(img)
     rungs = ["#F28CA8", "#9AD8D8", "#F7E08A", "#B8A6F0", "#A8E6B0"]
@@ -250,16 +280,17 @@ def draw(s, i, N):
     d = ImageDraw.Draw(img)
     t = s["type"]
     if t == "cover":
-        helix(img, 330, seed=i)
-        brush(img, 160, 410, 920, 470, "#CFE3F3", i)
-        brush(img, 90, 490, 990, 560, "#D6CCF2", i + 1)
-        brush(img, 160, 580, 920, 650, "#CFE3F3", i + 2)
         d = ImageDraw.Draw(img)
-        centered_lines(d, 150, [s["kicker"]], 76, TEAL)
-        y = centered_lines(d, 400, s["title"].split("\n"), 138, VIOLET, lh=1.02)
-        helix(img, y + 60, seed=i + 5, faded=True)
+        centered_lines(d, 105, [s["kicker"]], 76, TEAL)
+        chem_band(img, 275, seed=i)
+        brush(img, 160, 430, 920, 490, "#CFE3F3", i)
+        brush(img, 90, 510, 990, 580, "#D6CCF2", i + 1)
+        brush(img, 160, 600, 920, 670, "#CFE3F3", i + 2)
         d = ImageDraw.Draw(img)
-        centered_lines(d, y + 150, s["sub"].split("\n"), 64, MAGENTA, lh=1.1)
+        y = centered_lines(d, 420, s["title"].split("\n"), 138, VIOLET, lh=1.02)
+        y2 = centered_lines(d, y + 40, s["sub"].split("\n"), 64, MAGENTA, lh=1.1)
+        for k, nm in enumerate(["flask", "benzene", "tubes", "beaker", "molecule"]):
+            img.alpha_composite(doodle(nm, 170 + k * 185, y2 + 75, 0.42))
         bottom_row(img, s.get("doodles", ["robot", "sun"]))
     elif t in ("text", "points"):
         brush(img, 40, 170, 1040, 330 if s.get("title2") else 260, "#D6CCF2", i)
