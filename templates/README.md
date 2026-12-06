@@ -14,3 +14,11 @@ Render any carousel with:  `python3 templates/<script> slides.json outdir prefix
 
 Slide JSON formats are documented at the top of each script; worked examples are in `examples/`.
 Approved: Template 1 on 2026-12-06 (first post published). Template 2 saved on 2026-12-06.
+
+## Template 6 — Clean Grid Guide (`template6_guide.py`)
+PhD admission posts for USA / Canada / Europe / Australia & NZ (Mon–Thu daily carousel).
+White grid paper, teal edge wave, green Poppins titles with two-tone icons, a drawn infographic
+panel (`stats`, `timeline`, `checklist`, `compare`), four icon cards and a mint key-fact pill.
+Cover: heavy headline with blue band + mascot at a desk with labelled books. CTA: icon rows,
+mascot, navy "SAVE this post" pill. No website links or screenshots. Example: `examples/template6.json`.
+Template 1 stays for Sunday application-skills posts (and Fri/Sat AI posts).
