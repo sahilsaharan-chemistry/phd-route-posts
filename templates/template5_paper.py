@@ -202,8 +202,41 @@ def bottom_row(img, names, y=1180):
     img.alpha_composite(doodle(right, W - 150, y, 1.05))
 
 
-def body_text(d, y, text, size=50, maxw=960):
-    return centered_lines(d, y, text.split("\n"), size, TEAL, lh=1.12, maxw=maxw)
+BODY = "#1D4B57"
+
+
+def wrap_plain(d, text, f, maxw):
+    out = []
+    for para in text.split("\n"):
+        cur = ""
+        for w in para.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) <= maxw or not cur:
+                cur = t
+            else:
+                out.append(cur); cur = w
+        out.append(cur)
+    return out
+
+
+def card(img, x0, y0, x1, y1):
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(lay).rounded_rectangle([x0, y0, x1, y1], radius=36, fill=(255, 255, 255, 215), outline=(196, 186, 236, 255), width=4)
+    img.alpha_composite(lay)
+
+
+def body_text(img, y, text, size=44, maxw=860):
+    d = ImageDraw.Draw(img)
+    f = ImageFont.truetype(INTER + "Inter-SemiBold.otf", size)
+    lines = wrap_plain(d, text, f, maxw)
+    lh = int(size * 1.42)
+    card(img, 70, y - 10, W - 70, y + len(lines) * lh + 40)
+    d = ImageDraw.Draw(img)
+    yy = y + 22
+    for ln in lines:
+        d.text(((W - d.textlength(ln, font=f)) / 2, yy), ln, font=f, fill=BODY)
+        yy += lh
+    return y + len(lines) * lh + 40
 
 
 def draw(s, i, N):
@@ -236,25 +269,23 @@ def draw(s, i, N):
             y = centered_lines(d, y - 6, [s["title2"]], 84, MAGENTA)
         y += 30
         if t == "text":
-            y = body_text(d, y, s["body"])
+            y = body_text(img, y, s["body"])
+            d = ImageDraw.Draw(img)
         else:
-            f = F(46)
-            for k, p in enumerate(s["points"], 1):
-                lines = []
-                cur = ""
-                for wd in p.split():
-                    tt = (cur + " " + wd).strip()
-                    if d.textlength(tt, font=f) <= 800 or not cur:
-                        cur = tt
-                    else:
-                        lines.append(cur); cur = wd
-                lines.append(cur)
-                d.ellipse([70, y + 4, 136, y + 70], fill="#FFFFFF", outline=MAGENTA, width=6)
-                d.text((103 - d.textlength(str(k), font=F(44)) / 2, y + 6), str(k), font=F(44), fill=MAGENTA)
+            f = ImageFont.truetype(INTER + "Inter-SemiBold.otf", 44)
+            blocks = [wrap_plain(d, p, f, 760) for p in s["points"]]
+            hgt = sum(len(b) * 58 + 28 for b in blocks) + 30
+            card(img, 60, y - 10, W - 60, y + hgt)
+            d = ImageDraw.Draw(img)
+            y += 22
+            for k, lines in enumerate(blocks, 1):
+                d.ellipse([95, y, 155, y + 60], fill=MAGENTA)
+                d.text((125 - d.textlength(str(k), font=F(40)) / 2, y + 3), str(k), font=F(40), fill="#FFFFFF")
                 for ln in lines:
-                    outlined(d, (165, y), ln, 46, TEAL)
-                    y += 54
-                y += 22
+                    d.text((185, y + 4), ln, font=f, fill=BODY)
+                    y += 58
+                y += 28
+            y += 10
         if s.get("close"):
             y = centered_lines(d, max(y + 20, 900 - 60 * len(s["close"].split("\n"))), s["close"].split("\n"), 72, LAV, lh=1.05)
         assert y < 1040, f"slide {i} text too long ({y})"

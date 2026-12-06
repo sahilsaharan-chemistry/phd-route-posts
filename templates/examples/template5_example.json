@@ -1,8 +1,76 @@
 [
- {"type": "cover", "kicker": "PAPER OF THE WEEK", "title": "A MOBILE\nROBOTIC CHEMIST", "sub": "NATURE · 2020\nAI + AUTOMATION IN CHEMISTRY", "doodles": ["robot", "sun"]},
- {"type": "text", "title": "THE BIG IDEA", "title2": "AUTOMATE THE CHEMIST", "body": "INSTEAD OF BUILDING ONE BIG AUTOMATED MACHINE, THE TEAM GAVE A FREE-ROAMING ROBOT ARM THE JOB OF A HUMAN RESEARCHER. IT WALKS AROUND A NORMAL LAB AND USES THE SAME INSTRUMENTS PEOPLE DO.", "close": "A ROBOT THAT WORKS\nLIKE A LAB MEMBER", "doodles": ["robot", "laptop"]},
- {"type": "text", "title": "HOW THEY DID IT", "title2": "SEARCHING 10 VARIABLES", "body": "THE GOAL: BETTER PHOTOCATALYSTS THAT MAKE HYDROGEN FROM WATER USING LIGHT. A BATCHED BAYESIAN SEARCH ALGORITHM PICKED EACH NEXT EXPERIMENT ACROSS A TEN-VARIABLE SPACE.", "close": "AI DECIDES,\nTHE ROBOT DOES", "doodles": ["sun", "tubes"]},
- {"type": "points", "title": "KEY FINDINGS", "points": ["RAN AUTONOMOUSLY FOR 8 DAYS", "688 EXPERIMENTS COMPLETED", "FOUND A CATALYST MIXTURE ABOUT 6X MORE ACTIVE", "WORKED 172 OF 192 HOURS, MOVING 2.17 KM AROUND THE LAB"], "doodles": ["beaker", "battery"]},
- {"type": "text", "title": "WHY IT MATTERS", "title2": "FOR FUTURE PhDs", "body": "SELF-DRIVING LABS ARE BECOMING A REAL RESEARCH AREA. SKILLS IN PYTHON, MACHINE LEARNING AND AUTOMATION NOW SIT RIGHT NEXT TO CLASSIC LAB SKILLS ON PhD SUPERVISORS' WISH LISTS.", "close": "LEARN TO CODE,\nCHEMISTS!", "doodles": ["laptop", "flask"]},
- {"type": "cite", "title": "READ IT YOURSELF", "card_title": "A mobile robotic chemist", "card_lines": ["Burger, B. et al. (A. I. Cooper group)", "University of Liverpool", "Nature 583, 237–241 (2020)", "doi: 10.1038/s41586-020-2442-2"], "close": "NEW PAPER EVERY MONDAY", "cta": "SAVE • SHARE • FOLLOW", "doodles": ["magnifier", "molecule"]}
+ {
+  "type": "cover",
+  "kicker": "PAPER OF THE WEEK",
+  "title": "A MOBILE\nROBOTIC CHEMIST",
+  "sub": "NATURE · 2020\nAI + AUTOMATION IN CHEMISTRY",
+  "doodles": [
+   "robot",
+   "sun"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "THE BIG IDEA",
+  "title2": "AUTOMATE THE CHEMIST",
+  "body": "Instead of building one big automated machine, the team gave a free-roaming robot arm the job of a human researcher. It moves around a normal lab and uses the same instruments people do.",
+  "close": "A ROBOT THAT WORKS\nLIKE A LAB MEMBER",
+  "doodles": [
+   "robot",
+   "laptop"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "HOW THEY DID IT",
+  "title2": "SEARCHING 10 VARIABLES",
+  "body": "The goal: better photocatalysts that make hydrogen from water using light. A batched Bayesian search algorithm picked each next experiment across a ten-variable space.",
+  "close": "AI DECIDES,\nTHE ROBOT DOES",
+  "doodles": [
+   "sun",
+   "tubes"
+  ]
+ },
+ {
+  "type": "points",
+  "title": "KEY FINDINGS",
+  "points": [
+   "Ran on its own for 8 days",
+   "688 experiments completed",
+   "Found a catalyst mixture about 6x more active",
+   "Worked 172 of 192 hours and travelled 2.17 km around the lab"
+  ],
+  "doodles": [
+   "beaker",
+   "battery"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "WHY IT MATTERS",
+  "title2": "FOR FUTURE PhDs",
+  "body": "Self-driving labs are becoming a real research area. Python, machine learning and automation now sit right next to classic lab skills on supervisors' wish lists.",
+  "close": "LEARN TO CODE,\nCHEMISTS!",
+  "doodles": [
+   "laptop",
+   "flask"
+  ]
+ },
+ {
+  "type": "cite",
+  "title": "READ IT YOURSELF",
+  "card_title": "A mobile robotic chemist",
+  "card_lines": [
+   "Burger, B. et al. (A. I. Cooper group)",
+   "University of Liverpool",
+   "Nature 583, 237–241 (2020)",
+   "doi: 10.1038/s41586-020-2442-2"
+  ],
+  "close": "NEW PAPER EVERY MONDAY",
+  "cta": "SAVE • SHARE • FOLLOW",
+  "doodles": [
+   "magnifier",
+   "molecule"
+  ]
+ }
 ]
