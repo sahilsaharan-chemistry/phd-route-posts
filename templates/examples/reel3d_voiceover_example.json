@@ -31,5 +31,11 @@
    "t": 18.0,
    "text": "Follow P H D route for more."
   }
- ]
+ ],
+ "voice_engine": "kokoro",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route"
+ }
 }

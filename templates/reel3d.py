@@ -6,8 +6,10 @@ highlight), depth-faded bonds, kicker + title at top, facts that slide in one by
 @phd.route_ and the penguin badge at the end.
 
 Usage:  python3 reel3d.py spec.json out.mp4
-spec keys: voiceover (optional) = [{"t": 0.5, "text": "..."}, ...] spoken with ffmpeg's flite voice ("voice": slt|kal|awb|rms);
-music ducks under the voice automatically.
+AUDIO: narration with Kokoro TTS — spec "voice_engine": "kokoro" (default), "voice": "af_heart" | "bm_george" | "am_michael",
+"speed": 1.0, "voiceover": [{"t": 0.5, "text": "..."}], "respell": {"word": "phonetic spelling"} for names/technical terms.
+Soft ambient music sits under the voice and is ducked during speech; the final mix is normalised to -16 LUFS.
+If Kokoro is not installed the reel is rendered MUSIC ONLY (it never falls back to a robotic voice unless "voice_engine": "flite").
 spec = {"molecule": "C60", "kicker": "MOLECULE IN 3D", "title": "Buckminsterfullerene",
         "subtitle": "C60", "facts": ["60 carbon atoms", "..."], "seconds": 20, "end": "Follow for more 3D chemistry"}
 Molecules in the library: C60, benzene, methane, water, CO2, ammonia, SF6, ethanol, NaCl, diamond, graphene, caffeine
@@ -379,6 +381,44 @@ def soundtrack(path, seconds):
         w.writeframes((out * 32000).astype(np.int16).tobytes())
 
 
+def kokoro_lines(lines, voice, speed, out_path):
+    """Synthesize each line with Kokoro TTS. Returns wav paths, or None if Kokoro is unavailable.
+    Supports the `kokoro` package (KPipeline) or `kokoro_onnx` (needs kokoro-v1.0.onnx + voices-v1.0.bin in
+    templates/models/ or the paths in KOKORO_MODEL / KOKORO_VOICES)."""
+    out = []
+    try:
+        from kokoro import KPipeline  # type: ignore
+        pipe = KPipeline(lang_code="a" if voice.startswith("a") else "b")
+        for k, txt in enumerate(lines):
+            chunks = [a for _, _, a in pipe(txt, voice=voice, speed=speed)]
+            audio = np.concatenate([np.asarray(c, dtype=np.float32) for c in chunks])
+            out.append(_write_wav(f"{out_path}.vo{k}.wav", audio, 24000))
+        return out
+    except Exception:
+        pass
+    try:
+        from kokoro_onnx import Kokoro  # type: ignore
+        here = os.path.dirname(os.path.abspath(__file__))
+        model = os.environ.get("KOKORO_MODEL", os.path.join(here, "models", "kokoro-v1.0.onnx"))
+        voices = os.environ.get("KOKORO_VOICES", os.path.join(here, "models", "voices-v1.0.bin"))
+        kk = Kokoro(model, voices)
+        lang = "en-us" if voice.startswith("a") else "en-gb"
+        for k, txt in enumerate(lines):
+            audio, sr = kk.create(txt, voice=voice, speed=speed, lang=lang)
+            out.append(_write_wav(f"{out_path}.vo{k}.wav", np.asarray(audio, dtype=np.float32), sr))
+        return out
+    except Exception:
+        return None
+
+
+def _write_wav(path, audio, sr):
+    audio = np.clip(audio, -1, 1)
+    with wave.open(path, "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((audio * 32000).astype(np.int16).tobytes())
+    return path
+
+
 def main(spec_path, out_path):
     spec = json.load(open(spec_path))
     atoms, bonds = LIB[spec["molecule"]]()
@@ -397,16 +437,33 @@ def main(spec_path, out_path):
     p.stdin.close()
     assert p.wait() == 0
     soundtrack(tmp_a, total)
-    vo = spec.get("voiceover")  # list of {"t": seconds, "text": "..."}; uses ffmpeg's built-in flite voice
+    vo = spec.get("voiceover")  # list of {"t": seconds, "text": "..."}
+    engine = spec.get("voice_engine", "kokoro")
     if vo:
-        voice = spec.get("voice", "slt")
+        respell = spec.get("respell", {})  # e.g. {"buckminsterfullerene": "buck-min-ster-FULL-er-een"}
+
+        def fix(txt):
+            for k_, v_ in respell.items():
+                txt = txt.replace(k_, v_)
+            return txt
+        wavs = []
+        if engine == "kokoro":
+            wavs = kokoro_lines([fix(l["text"]) for l in vo], spec.get("voice", "af_heart"), float(spec.get("speed", 1.0)), out_path)
+            if wavs is None:
+                print("WARNING: Kokoro TTS is not available here -> rendering MUSIC ONLY (no voiceover).")
+                vo = None
+        else:
+            voice = spec.get("voice", "slt")
+            for k, line in enumerate(vo):
+                txt = fix(line["text"]).replace("'", "").replace(":", " ").replace(",", " ,")
+                wav = f"{out_path}.vo{k}.wav"
+                subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"flite=text='{txt}':voice={voice}",
+                                       "-af", "aresample=44100", wav])
+                wavs.append(wav)
+    if vo:
         inputs, filters, labels = ["-i", tmp_a], [], []
         prev_end = 0.0
-        for k, line in enumerate(vo):
-            txt = line["text"].replace("'", "").replace(":", " ").replace(",", " ,")
-            wav = f"{out_path}.vo{k}.wav"
-            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"flite=text='{txt}':voice={voice}",
-                                   "-af", "aresample=44100,atempo=1.0", wav])
+        for k, (line, wav) in enumerate(zip(vo, wavs)):
             inputs += ["-i", wav]
             dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).decode().strip())
             start = max(line["t"], prev_end + 0.3)  # never let lines overlap
@@ -414,16 +471,20 @@ def main(spec_path, out_path):
                 print(f"warning: voice line {k} runs past the end; shorten it or add seconds")
             prev_end = start + dur
             ms = int(start * 1000)
-            filters.append(f"[{k + 1}:a]adelay={ms}|{ms},volume=2.2[v{k}]")
+            filters.append(f"[{k + 1}:a]aresample=44100,adelay={ms}|{ms},volume=1.6[v{k}]")
             labels.append(f"[v{k}]")
         mix = f"{''.join(labels)}amix=inputs={len(vo)}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
-              f"[0:a][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck];[duck][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.95[out]"
+              f"[0:a]volume=0.55[bed];[bed][vo1]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=450[duck];[duck][vo2]amix=inputs=2:normalize=0[out]"
         mixed = out_path + ".mix.wav"
         subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", ";".join(filters) + ";" + mix,
                                "-map", "[out]", "-t", str(total), mixed])
-        for k in range(len(vo)):
-            os.remove(f"{out_path}.vo{k}.wav")
+        for w_ in wavs:
+            os.remove(w_)
         os.replace(mixed, tmp_a)
+    # normalise loudness to -16 LUFS (true peak -1.5 dBTP)
+    normed = out_path + ".norm.wav"
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp_a, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", normed])
+    os.replace(normed, tmp_a)
     final_tmp = out_path + ".final.tmp.mp4"
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp_v, "-i", tmp_a, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                            "-shortest", "-movflags", "+faststart", final_tmp])
