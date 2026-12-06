@@ -1,0 +1,6 @@
+[
+ {"type": "cover", "bg": "library", "title": "5 Chemistry Skills\nTo Learn,", "sub": "That Labs Expect, Lectures Skip", "note": "Tips for future\nchemistry PhDs", "mood": "wave", "prop": "none", "side": "left"},
+ {"type": "item", "bg": "chalkboard", "title": "1- Python for Chemistry", "rows": [["Build", "A script that plots spectra from CSV files"], ["Tools", "Python, pandas, RDKit"], ["Learn", "Data handling, cheminformatics basics, automation"]], "mood": "point", "prop": "paper", "side": "left"},
+ {"type": "item", "bg": "lab", "title": "2- Lab Notebook Habits", "rows": [["Do", "Date, conditions and yields for every run"], ["Tools", "ELN or a bound notebook"], ["Learn", "Reproducibility, clear records, safety"]], "mood": "happy", "prop": "check", "side": "right"},
+ {"type": "end", "bg": "shelves", "question": "Which skill will you learn first?", "save": "Save this post for your next lab day", "follow": "Follow @phd.route_ for more PhD tips"}
+]
