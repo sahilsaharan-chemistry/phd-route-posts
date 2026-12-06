@@ -1,0 +1,98 @@
+[
+ {
+  "type": "cover",
+  "title1": "PhD APPLICANT",
+  "title2": "WRAPPED",
+  "year": "2026",
+  "line": "A year in the life\nof a future PhD student."
+ },
+ {
+  "type": "stat",
+  "kicker": "YOUR TOP ARTIST",
+  "head": "Your Dream\nSupervisor",
+  "visual": "mascot",
+  "board": [
+   "You read 37 papers",
+   "from their lab...",
+   "They replied once."
+  ],
+  "line": "You knew their research\nbetter than your own."
+ },
+ {
+  "type": "stat",
+  "kicker": "YOUR TOP GENRE",
+  "head": "Inbox\nAnxiety",
+  "visual": "envelope",
+  "icon2": "headphones",
+  "line": "Most refreshed app of 2026:\nyour email."
+ },
+ {
+  "type": "player",
+  "kicker": "YOUR MOST PLAYED TRACK",
+  "file": "SOP_FINAL_v7",
+  "note": "final?!",
+  "title": "Statement of Purpose",
+  "line": "You rewrote it\nover and over again."
+ },
+ {
+  "type": "top5",
+  "kicker": "YOUR TOP 5 TRACKS",
+  "sub": "The tabs you never closed in 2026.",
+  "rows": [
+   [
+    "globe",
+    "Lab websites",
+    "412 visits"
+   ],
+   [
+    "calendar",
+    "Scholarship deadlines",
+    "298 visits"
+   ],
+   [
+    "book",
+    "Professors' publications",
+    "251 visits"
+   ],
+   [
+    "chart",
+    "Test score portal",
+    "120 visits"
+   ],
+   [
+    "pencil",
+    "\"How to write an SOP\"",
+    "97 visits"
+   ]
+  ],
+  "line": "A year of tabs, drafts,\ndeadlines and hope..."
+ },
+ {
+  "type": "stat",
+  "kicker": "YOUR MINUTES LISTENED",
+  "head": "Program\nResearch",
+  "visual": "clock",
+  "big": "74,400",
+  "bigsub": "minutes. That's 51 full days.",
+  "line": "Every minute brought you\ncloser to an offer."
+ },
+ {
+  "type": "list",
+  "kicker": "YOUR 2027 PLAYLIST",
+  "head": "Press play\non these",
+  "rows": [
+   "Shortlist 8–12 labs whose recent papers excite you",
+   "Email supervisors early, short and specific",
+   "Track every deadline and scholarship in one sheet",
+   "Ask referees at least 6 weeks before deadlines",
+   "Tailor your SOP to each lab, not one copy for all"
+  ],
+  "line": "Save this for later."
+ },
+ {
+  "type": "cta",
+  "head": "Share your\nWrapped",
+  "line": "What was YOUR top genre this year?\nTell us in the comments.",
+  "tag": "Follow @phd.route_"
+ }
+]
