@@ -56,7 +56,7 @@ def snowflake(d, x, y, r, col, w=3):
 
 
 # ---------------- penguin mascot ----------------
-def penguin(mood="happy", prop="none"):
+def _old_penguin(mood="happy", prop="none"):
     S = 2
     w, h = 520 * S, 440 * S
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -165,6 +165,18 @@ def penguin(mood="happy", prop="none"):
         d.ellipse([x, y, x + 46 * S, y + 46 * S], fill=RED)
         d.polygon([(x - 44 * S, y + 31 * S), (x + 44 * S, y + 31 * S), (x, y + 82 * S)], fill=RED)
     return im.resize((w // S, h // S), Image.LANCZOS)
+
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from penguins import mascot as _mascot  # noqa: E402
+
+
+def penguin(mood="happy", prop="none"):
+    """Official mascot (Chibi scholar penguin). Scaled to the old penguin's height (~440 px)."""
+    m = _mascot(mood, prop)
+    k = 440 / m.height
+    return m.resize((int(m.width * k), 440), Image.LANCZOS)
 
 
 def background(seed):

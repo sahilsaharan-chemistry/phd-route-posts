@@ -2,8 +2,8 @@
 
 Look: soft-focus scene background painted in code (library shelves, chalkboard with equations,
 lab bench, warm bookshelves), a dark translucent text box, a bold yellow handwritten title,
-white letter-spaced handwritten notes with yellow labels (Build / Tools / Learn ...), the lab-coat
-penguin mascot (from the winter template) cut out as a sticker with a thick white outline, a white
+white letter-spaced handwritten notes with yellow labels (Build / Tools / Learn ...), the official
+Chibi scholar penguin mascot cut out as a sticker with a thick white outline, a white
 "Swipe !!" note and a paper-plane + @phd.route_ tag. The last slide has a round penguin avatar with
 curved "PhD Route" text, a question, like/comment/share/save icons and a follow line.
 
@@ -222,8 +222,8 @@ def draw(s, i, N):
         av = Image.new("RGBA", (2 * r, 2 * r), (0, 0, 0, 0))
         ImageDraw.Draw(av).ellipse([0, 0, 2 * r, 2 * r], fill="#C6DEFA")
         p = penguin("wave", "none")
-        p = p.crop((60, 40, 360, 300)).resize((300, 260), Image.LANCZOS)
-        av.paste(p, (r - 150, r - 110), p)
+        p = p.crop((40, 20, 360, 330)).resize((300, 290), Image.LANCZOS)
+        av.paste(p, (r - 150, r - 135), p)
         mask = Image.new("L", av.size, 0)
         ImageDraw.Draw(mask).ellipse([0, 0, 2 * r, 2 * r], fill=255)
         img.paste(av, (int(cx - r), int(cy - r)), mask)
@@ -250,7 +250,7 @@ def draw(s, i, N):
         return img.convert("RGB")
 
     # mascot sticker
-    st = sticker(s.get("mood", "happy"), s.get("prop", "none"), 1.35 if t == "cover" else 1.2)
+    st = sticker(s.get("mood", "happy"), "none", 1.35 if t == "cover" else 1.2)
     if side == "left":
         st = st.transpose(Image.FLIP_LEFT_RIGHT) if s.get("prop", "none") == "none" else st
         sx = -60
