@@ -1,0 +1,84 @@
+[
+ {
+  "type": "cover",
+  "title": "AI just ran a\nchemistry lab.",
+  "hl": "chemistry lab.",
+  "body": "What happened, what went wrong, and **what it means for you**.",
+  "mood": "excited",
+  "prop": "none",
+  "kicker": "AI IN CHEMISTRY"
+ },
+ {
+  "type": "text",
+  "title": "The experiment.",
+  "hl": "experiment.",
+  "body": "Google DeepMind's **Gemini** teamed up with **Maria**, an AI chemist platform from Molecule.one.\n\nIn about **one month**, the AI picked a reaction idea, planned the tests and ran them on **automated lab equipment**."
+ },
+ {
+  "type": "list",
+  "title": "What it found.",
+  "hl": "found.",
+  "rows": [
+   {
+    "icon": "flask",
+    "text": "A **one-pot route** that joins two common building blocks by **deleting a nitrogen atom**."
+   },
+   {
+    "icon": "list",
+    "text": "**1,728 microscale experiments** to test it."
+   },
+   {
+    "icon": "star",
+    "text": "Chemists call this kind of edit **skeletal editing**, a hot topic in drug chemistry."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "What went wrong.",
+  "hl": "wrong.",
+  "rows": [
+   {
+    "icon": "question",
+    "text": "The **first batch of 384 robot experiments failed**: two ingredients didn't work together."
+   },
+   {
+    "icon": "user",
+    "text": "**Human chemists** stepped in to fix the setup."
+   },
+   {
+    "icon": "search",
+    "text": "Humans also had to correct **made-up citations**."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Also in AI\n+ chemistry.",
+  "hl": "AI",
+  "rows": [
+   {
+    "icon": "search",
+    "text": "An algorithm now spots **palladium-containing ions** in mass spectra automatically (**Nature Communications**)."
+   },
+   {
+    "icon": "star",
+    "text": "AI drug discovery startup **Boltz** raised **$110 million**."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "title": "Why it matters\nfor your PhD.",
+  "hl": "your PhD.",
+  "body": "AI won't replace chemists yet, but it **speeds up the boring parts**.\n\nLearn a little **Python**, **data analysis** and **automation**: supervisors increasingly look for them."
+ },
+ {
+  "type": "cta",
+  "title": "Follow for AI\nin chemistry.",
+  "hl": "AI",
+  "body": "Save this and share it with a lab mate.\n\nFollow **@phd.route_** for daily PhD tips and AI in chemistry.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

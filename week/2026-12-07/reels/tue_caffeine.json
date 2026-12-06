@@ -1,0 +1,41 @@
+{
+ "molecule": "caffeine",
+ "kicker": "YOUR COFFEE IN 3D",
+ "title": "CAFFEINE",
+ "subtitle": "C₈H₁₀N₄O₂",
+ "facts": [
+  "About 95 mg in a typical cup of coffee",
+  "Its shape mimics adenosine, your 'sleepy' signal",
+  "It blocks adenosine receptors, so you feel alert"
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "This tiny molecule is why you survive finals week."
+  },
+  {
+   "t": 3.6,
+   "text": "A typical cup of coffee has about ninety five milligrams of caffeine."
+  },
+  {
+   "t": 8.6,
+   "text": "Its shape looks a lot like adenosine, the molecule that makes you feel sleepy."
+  },
+  {
+   "t": 13.2,
+   "text": "So it blocks those receptors, and you stay alert."
+  },
+  {
+   "t": 17.0,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "adenosine": "a-DEN-o-seen",
+  "P H D route": "P H D route"
+ }
+}

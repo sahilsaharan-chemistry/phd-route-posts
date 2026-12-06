@@ -1,0 +1,40 @@
+{
+ "molecule": "NaCl",
+ "kicker": "WINTER CHEMISTRY",
+ "title": "TABLE SALT",
+ "subtitle": "NaCl · a cubic crystal",
+ "facts": [
+  "Na⁺ and Cl⁻ ions in a repeating cube",
+  "Each ion has 6 neighbours of the other kind",
+  "Dissolved salt lowers water's freezing point"
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Why do we throw salt on icy roads?"
+  },
+  {
+   "t": 3.4,
+   "text": "Salt is a cube of sodium and chloride ions, each one surrounded by six of the other."
+  },
+  {
+   "t": 9.0,
+   "text": "When it dissolves in water, those ions get in the way of ice forming."
+  },
+  {
+   "t": 13.6,
+   "text": "So the freezing point drops, and the ice melts."
+  },
+  {
+   "t": 17.2,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route"
+ }
+}

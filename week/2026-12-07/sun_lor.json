@@ -1,0 +1,91 @@
+[
+ {
+  "type": "cover",
+  "title": "How to ask for\nstrong LORs.",
+  "hl": "strong LORs.",
+  "body": "Great **recommendation letters** start with a smart ask.",
+  "mood": "wave",
+  "prop": "envelope",
+  "kicker": "PHD APPLICATIONS"
+ },
+ {
+  "type": "list",
+  "title": "Who to ask.",
+  "hl": "Who",
+  "rows": [
+   {
+    "icon": "flask",
+    "text": "Your **research supervisor** comes first."
+   },
+   {
+    "icon": "user",
+    "text": "People who know your **work**, not just your grade."
+   },
+   {
+    "icon": "star",
+    "text": "Most programs want **three** letters."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "When to ask.",
+  "hl": "When",
+  "rows": [
+   {
+    "icon": "clock",
+    "text": "Ask **4\u20136 weeks** before the first deadline."
+   },
+   {
+    "icon": "envelope",
+    "text": "Ask **politely**, and give them an easy way to say no."
+   },
+   {
+    "icon": "check",
+    "text": "A late ask can mean a **rushed, generic** letter."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Send a\nletter pack.",
+  "hl": "letter pack.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "Your **CV** and a **draft SOP**."
+   },
+   {
+    "icon": "list",
+    "text": "A list of **programs and deadlines**."
+   },
+   {
+    "icon": "pencil",
+    "text": "3\u20134 bullet points **reminding them** what you did together."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "After you ask.",
+  "hl": "After",
+  "rows": [
+   {
+    "icon": "inbox",
+    "text": "Send a **gentle reminder** about a week before each deadline."
+   },
+   {
+    "icon": "star",
+    "text": "Say **thank you**, and tell them where you get in."
+   }
+  ]
+ },
+ {
+  "type": "cta",
+  "title": "Save this for\napplication season.",
+  "hl": "Save this",
+  "body": "Share it with a friend asking for letters this month.\n\nFollow **@phd.route_** for daily PhD tips.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

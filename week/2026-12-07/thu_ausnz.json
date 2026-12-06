@@ -1,0 +1,223 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "PhD IN",
+   "AUS & NZ",
+   "WHAT TO KNOW"
+  ],
+  "band": 1,
+  "sub": "Scholarships, fees and how to get in",
+  "books": [
+   "Supervisor",
+   "Proposal",
+   "RTP",
+   "Fees",
+   "Visa"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "The Basics",
+  "icon": "cap",
+  "sub": "Research-only PhDs that usually start with a supervisor.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "3-4 yrs",
+     "label": "Typical length"
+    },
+    {
+     "value": "Thesis",
+     "label": "Little or no coursework"
+    },
+    {
+     "value": "Supervisor",
+     "label": "Find one before applying"
+    },
+    {
+     "value": "Rounds",
+     "label": "Scholarship deadlines"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "people",
+    "label": "Supervisor"
+   },
+   {
+    "icon": "doc",
+    "label": "Proposal"
+   },
+   {
+    "icon": "star",
+    "label": "Scholarship"
+   },
+   {
+    "icon": "passport",
+    "label": "Visa"
+   }
+  ],
+  "pill": {
+   "icon": "mail",
+   "text": "Contacting a supervisor first is often essential here"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Australia",
+  "icon": "money",
+  "sub": "Research Training Program (RTP) scholarships.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "Can cover tuition and a living stipend",
+    "2026 base stipend: AUD 34,315 a year",
+    "Many universities pay more than the base",
+    "Open to international students, very competitive"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "book",
+    "label": "Tuition",
+    "cap": "Fee offset"
+   },
+   {
+    "icon": "money",
+    "label": "Stipend",
+    "cap": "Living costs"
+   },
+   {
+    "icon": "calendar",
+    "label": "Rounds",
+    "cap": "Each uni sets dates"
+   },
+   {
+    "icon": "star",
+    "label": "Merit",
+    "cap": "Ranked on track record"
+   }
+  ],
+  "pill": {
+   "icon": "chart",
+   "text": "The 2027 base rate rises to AUD 35,550"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "New Zealand",
+  "icon": "globe",
+  "sub": "A rare perk for international PhD students.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "International PhDs pay domestic fees",
+    "Roughly NZD 7-10k a year in 2026",
+    "You must live in NZ during the PhD",
+    "Scholarships can add a stipend + fees"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "book",
+    "label": "Low fees"
+   },
+   {
+    "icon": "pin",
+    "label": "Live in NZ"
+   },
+   {
+    "icon": "star",
+    "label": "Scholarship"
+   },
+   {
+    "icon": "passport",
+    "label": "Visa"
+   }
+  ],
+  "pill": {
+   "icon": "shield",
+   "text": "The government is reviewing this rule: check before you apply"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "How To Start",
+  "icon": "target",
+  "sub": "A typical path in both countries.",
+  "panel": {
+   "kind": "timeline",
+   "items": [
+    {
+     "when": "Step 1",
+     "what": "Find a matching supervisor"
+    },
+    {
+     "when": "Step 2",
+     "what": "Send CV and research idea"
+    },
+    {
+     "when": "Step 3",
+     "what": "Apply by the round deadline"
+    },
+    {
+     "when": "Step 4",
+     "what": "Offer and scholarship"
+    },
+    {
+     "when": "Step 5",
+     "what": "Student visa"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "globe",
+    "label": "Search"
+   },
+   {
+    "icon": "mail",
+    "label": "Email"
+   },
+   {
+    "icon": "laptop",
+    "label": "Apply"
+   },
+   {
+    "icon": "plane",
+    "label": "Move"
+   }
+  ],
+  "pill": {
+   "icon": "clock",
+   "text": "Round dates differ by university: note each one"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Use These",
+  "hl": "4 Steps",
+  "post": "to Start Your\nAus & NZ PhD Plan!",
+  "rows": [
+   {
+    "icon": "people",
+    "text": "Find a supervisor"
+   },
+   {
+    "icon": "doc",
+    "text": "Draft a proposal"
+   },
+   {
+    "icon": "calendar",
+    "text": "Note round dates"
+   },
+   {
+    "icon": "money",
+    "text": "Check stipends"
+   }
+  ]
+ }
+]

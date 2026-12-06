@@ -1,0 +1,36 @@
+{
+ "molecule": "CO2",
+ "kicker": "DRY ICE IN 3D",
+ "title": "CARBON DIOXIDE",
+ "subtitle": "CO₂ · perfectly straight",
+ "facts": [
+  "Linear: the bond angle is 180°",
+  "Solid CO₂ is 'dry ice'",
+  "It skips the liquid and turns straight to gas at −78.5 °C"
+ ],
+ "seconds": 19,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Why does dry ice smoke instead of melting?"
+  },
+  {
+   "t": 3.4,
+   "text": "Carbon dioxide is perfectly straight, with a bond angle of one hundred eighty degrees."
+  },
+  {
+   "t": 8.6,
+   "text": "Frozen, it becomes dry ice. At minus seventy eight point five degrees, it turns straight into gas."
+  },
+  {
+   "t": 14.8,
+   "text": "No puddle, just fog. Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route"
+ }
+}

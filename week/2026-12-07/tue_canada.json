@@ -1,0 +1,223 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "PhD IN",
+   "CANADA",
+   "WHAT TO KNOW"
+  ],
+  "band": 1,
+  "sub": "Funding, supervisors and the 2026 study permit change",
+  "books": [
+   "Supervisor",
+   "Funding",
+   "Study permit",
+   "Deadlines",
+   "SOP"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "The Basics",
+  "icon": "cap",
+  "sub": "How a Canadian chemistry PhD usually works.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "4-5 yrs",
+     "label": "Typical length"
+    },
+    {
+     "value": "MSc",
+     "label": "Most common route in"
+    },
+    {
+     "value": "Direct",
+     "label": "Entry from BSc at some schools"
+    },
+    {
+     "value": "Lab",
+     "label": "You join one supervisor's group"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "people",
+    "label": "Supervisor"
+   },
+   {
+    "icon": "flask",
+    "label": "Research"
+   },
+   {
+    "icon": "target",
+    "label": "Candidacy exam"
+   },
+   {
+    "icon": "doc",
+    "label": "Thesis"
+   }
+  ],
+  "pill": {
+   "icon": "mail",
+   "text": "Email potential supervisors early: many programs expect it"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Funding",
+  "icon": "money",
+  "sub": "Many chemistry departments guarantee a minimum package.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "Often about CAD 26k-40k a year (varies by school)",
+    "Mix of TA, research assistantship and awards",
+    "Usually guaranteed for the first 4-5 years",
+    "Ask: does the package also cover tuition?"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "people",
+    "label": "TA",
+    "cap": "Teach labs or tutorials"
+   },
+   {
+    "icon": "flask",
+    "label": "RA",
+    "cap": "Paid from your supervisor's grant"
+   },
+   {
+    "icon": "star",
+    "label": "Awards",
+    "cap": "Merit scholarships on top"
+   },
+   {
+    "icon": "book",
+    "label": "Tuition",
+    "cap": "Covered at some schools, not all"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "Compare offers after tuition, not just the headline number"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Study Permit",
+  "icon": "passport",
+  "sub": "Big change for international grad students in 2026.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "No provincial attestation letter (PAL) needed",
+    "Master's and PhD at public universities are outside the cap",
+    "PhD applicants from abroad may get about 2-week processing",
+    "Proof of funds and other documents still required"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "Offer letter"
+   },
+   {
+    "icon": "money",
+    "label": "Proof of funds"
+   },
+   {
+    "icon": "passport",
+    "label": "Passport"
+   },
+   {
+    "icon": "plane",
+    "label": "Travel"
+   }
+  ],
+  "pill": {
+   "icon": "shield",
+   "text": "Applies from Jan 1, 2026 at public universities only"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Timeline",
+  "icon": "calendar",
+  "sub": "For a September start.",
+  "panel": {
+   "kind": "timeline",
+   "items": [
+    {
+     "when": "Aug-Oct",
+     "what": "Shortlist labs, email supervisors"
+    },
+    {
+     "when": "Oct-Nov",
+     "what": "English test, ask for LORs"
+    },
+    {
+     "when": "Dec-Feb",
+     "what": "Most deadlines"
+    },
+    {
+     "when": "Feb-Apr",
+     "what": "Offers arrive"
+    },
+    {
+     "when": "May-Aug",
+     "what": "Apply for study permit"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "globe",
+    "label": "Shortlist"
+   },
+   {
+    "icon": "mail",
+    "label": "Email"
+   },
+   {
+    "icon": "laptop",
+    "label": "Apply"
+   },
+   {
+    "icon": "passport",
+    "label": "Permit"
+   }
+  ],
+  "pill": {
+   "icon": "clock",
+   "text": "Deadlines vary a lot: check each department's page"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Use These",
+  "hl": "4 Steps",
+  "post": "to Start\nYour Canada PhD Plan!",
+  "rows": [
+   {
+    "icon": "globe",
+    "text": "Shortlist labs"
+   },
+   {
+    "icon": "mail",
+    "text": "Email supervisors"
+   },
+   {
+    "icon": "money",
+    "text": "Compare packages"
+   },
+   {
+    "icon": "passport",
+    "text": "Plan your permit"
+   }
+  ]
+ }
+]

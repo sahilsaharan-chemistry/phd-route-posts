@@ -1,0 +1,176 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "PhD IN",
+   "EUROPE",
+   "IT'S A JOB!"
+  ],
+  "band": 1,
+  "sub": "Salaried positions, contracts and how to apply",
+  "books": [
+   "Job ad",
+   "Salary",
+   "Contract",
+   "Master's",
+   "Interview"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "The Basics",
+  "icon": "cap",
+  "sub": "In much of Europe, a PhD is a paid research job.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "3-4 yrs",
+     "label": "Typical length"
+    },
+    {
+     "value": "MSc",
+     "label": "Usually required"
+    },
+    {
+     "value": "Salary",
+     "label": "Paid as staff in many countries"
+    },
+    {
+     "value": "Ads",
+     "label": "You apply to a specific project"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "Job ad"
+   },
+   {
+    "icon": "people",
+    "label": "Interview"
+   },
+   {
+    "icon": "money",
+    "label": "Salary"
+   },
+   {
+    "icon": "flask",
+    "label": "Project"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "Little or no coursework: you start research from day one"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Contracts",
+  "icon": "globe",
+  "sub": "Contracts differ by country. Here are two big ones.",
+  "panel": {
+   "kind": "compare",
+   "left": {
+    "head": "Netherlands",
+    "items": [
+     "Employee contract, usually 4 years",
+     "Fixed salary scale for PhD candidates",
+     "No tuition fee for employed PhDs"
+    ]
+   },
+   "right": {
+    "head": "Germany",
+    "items": [
+     "Often E13 TV-L pay, part-time 50-75%",
+     "Contracts often 3 years, sometimes 4",
+     "Some join structured graduate schools"
+    ]
+   }
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "Contract"
+   },
+   {
+    "icon": "money",
+    "label": "Pay scale"
+   },
+   {
+    "icon": "clock",
+    "label": "Duration"
+   },
+   {
+    "icon": "book",
+    "label": "Teaching"
+   }
+  ],
+  "pill": {
+   "icon": "shield",
+   "text": "Always read the hours (FTE %) and length in the job ad"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "How To Apply",
+  "icon": "laptop",
+  "sub": "Treat it like a job application.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "Find advertised positions in your field",
+    "Tailored CV and motivation letter",
+    "Usually 2-3 references or contacts",
+    "Interview, sometimes with a short talk"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "globe",
+    "label": "Search"
+   },
+   {
+    "icon": "doc",
+    "label": "CV"
+   },
+   {
+    "icon": "mail",
+    "label": "Letter"
+   },
+   {
+    "icon": "chat",
+    "label": "Interview"
+   }
+  ],
+  "pill": {
+   "icon": "clock",
+   "text": "Positions open all year: set job alerts and apply early"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Use These",
+  "hl": "4 Steps",
+  "post": "to Land a\nPaid PhD in Europe!",
+  "rows": [
+   {
+    "icon": "globe",
+    "text": "Set job alerts"
+   },
+   {
+    "icon": "doc",
+    "text": "Polish your CV"
+   },
+   {
+    "icon": "mail",
+    "text": "Tailor each letter"
+   },
+   {
+    "icon": "chat",
+    "text": "Prep your talk"
+   }
+  ]
+ }
+]

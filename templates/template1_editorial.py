@@ -201,7 +201,7 @@ def draw(s, i, N):
         if s.get("body"):
             draw_rich(img, M, y + 20, s["body"], 50, W - 2 * M)
         d = ImageDraw.Draw(img)
-        d.text((M, 330), "PHD APPLICATIONS", font=lora(30, "Bold"), fill="#0F766E")
+        d.text((M, 330), s.get("kicker", "PHD APPLICATIONS"), font=lora(30, "Bold"), fill="#0F766E")
         d.line([(M, 376), (M + 70, 376)], fill="#0F766E", width=4)
         sf = lora(34, "SemiBold", True)
         sw = d.textlength("Swipe", font=sf)

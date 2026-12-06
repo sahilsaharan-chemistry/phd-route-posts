@@ -1,0 +1,70 @@
+[
+ {
+  "type": "cover",
+  "title": "5 AI tools for\nyour literature\nreview.",
+  "hl": "literature",
+  "body": "Read **smarter**, not longer.",
+  "mood": "wave",
+  "prop": "paper",
+  "kicker": "AI TOOLS"
+ },
+ {
+  "type": "list",
+  "title": "Find papers.",
+  "hl": "Find",
+  "rows": [
+   {
+    "icon": "search",
+    "text": "**Semantic Scholar**: free search over 200M+ papers, with one-line **TLDR** summaries."
+   },
+   {
+    "icon": "question",
+    "text": "**Consensus**: ask a research question, get answers drawn **from papers**."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Map the field.",
+  "hl": "Map",
+  "rows": [
+   {
+    "icon": "globe",
+    "text": "**ResearchRabbit**: build visual maps of related papers and authors."
+   },
+   {
+    "icon": "list",
+    "text": "**Connected Papers**: see a paper's **citation neighbourhood** at a glance."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Extract & check.",
+  "hl": "check.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "**Elicit**: pull key findings from many papers into a **table**."
+   },
+   {
+    "icon": "check",
+    "text": "**Scite**: shows whether later papers **support or dispute** a claim."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "title": "One golden rule.",
+  "hl": "golden rule.",
+  "body": "AI tools can **make up citations** or miss key papers.\n\nAlways **open the original paper** before you cite it, and never paste AI text into your SOP or thesis as your own."
+ },
+ {
+  "type": "cta",
+  "title": "Save this for\nyour next review.",
+  "hl": "Save this",
+  "body": "Which tool do you use most? Tell us below.\n\nFollow **@phd.route_** for daily PhD tips and AI in chemistry.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

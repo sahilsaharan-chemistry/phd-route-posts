@@ -1,0 +1,51 @@
+[
+ {
+  "type": "cover",
+  "kicker": "PAPER OF THE WEEK",
+  "title": "ENZYMES CUT\nTHE LOOPS FIRST",
+  "sub": "NATURE \u00b7 DEC 2026\nPOLYMER CHEMISTRY"
+ },
+ {
+  "type": "text",
+  "title": "THE BIG IDEA",
+  "title2": "SAME BOND, DIFFERENT FATE",
+  "body": "Polyester networks contain loops, where a chain links back to itself. MIT chemists asked: when enzymes break these materials down, do they cut every ester bond equally?",
+  "close": "SPOILER: THEY DON'T"
+ },
+ {
+  "type": "text",
+  "title": "HOW THEY DID IT",
+  "title2": "COUNTING LOOPS",
+  "body": "They built polyester gels with ester bonds at known positions, partly broke them down with esterase enzymes or mild bases, and tracked how many loops were left over several days.",
+  "close": "WATCH WHICH BONDS GO FIRST"
+ },
+ {
+  "type": "points",
+  "title": "KEY FINDINGS",
+  "points": [
+   "Enzymes cut ester bonds in loops first",
+   "Loop and strand esters are chemically identical: only position differs",
+   "The material stayed just as elastic at first",
+   "With small pores, even simple reagents picked loops"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "WHY IT MATTERS",
+  "title2": "SHAPE CONTROLS REACTIVITY",
+  "body": "Where a bond sits in a network can decide how fast it breaks. That could help design plastics that are easier to break down and recycle, such as polyesters like PET.",
+  "close": "TOPOLOGY IS A NEW TOOL"
+ },
+ {
+  "type": "cite",
+  "title": "READ IT YOURSELF",
+  "card_title": "Topologically selective deconstruction of polymers",
+  "card_lines": [
+   "Davis, A. et al. (J. A. Johnson group)",
+   "Massachusetts Institute of Technology",
+   "Nature (2026)"
+  ],
+  "close": "NEW PAPER EVERY MONDAY",
+  "cta": "SAVE \u2022 SHARE \u2022 FOLLOW"
+ }
+]

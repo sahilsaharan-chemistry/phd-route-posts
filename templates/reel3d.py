@@ -198,7 +198,27 @@ def sphere_sprite(color, r):
     return spr
 
 
+LIGHT = False
+NAVY = (19, 37, 74)
+
+
+def TXT(a):
+    return (NAVY if LIGHT else (255, 255, 255)) + (int(255 * a),)
+
+
+def ACC(a):
+    return ((20, 150, 135) if LIGHT else LIME) + (int(255 * a),)
+
+
 def background():
+    if LIGHT:
+        img = Image.new("RGBA", (W, H), (251, 248, 241, 255))
+        d = ImageDraw.Draw(img)
+        for x in range(0, W, 54):
+            d.line([(x, 0), (x, H)], fill=(236, 230, 216), width=2)
+        for y in range(0, H, 54):
+            d.line([(0, y), (W, y)], fill=(236, 230, 216), width=2)
+        return img
     yy = np.linspace(0, 1, H)[:, None]
     top = np.array([12, 20, 48]); bot = np.array([4, 8, 20])
     grad = top * (1 - yy[..., None]) + bot * yy[..., None]
@@ -239,10 +259,10 @@ def text_layer(spec, t, total):
     while d.textlength(ttl, font=tf) > W - 120 and size > 60:
         size -= 6
         tf = ImageFont.truetype(ANTON, size)
-    d.text(((W - d.textlength(ttl, font=tf)) / 2, 245 - (1 - a_in) * 30), ttl, font=tf, fill=(255, 255, 255, int(255 * a_in)))
+    d.text(((W - d.textlength(ttl, font=tf)) / 2, 245 - (1 - a_in) * 30), ttl, font=tf, fill=TXT(a_in))
     if spec.get("subtitle"):
         st = spec["subtitle"]
-        d.text(((W - d.textlength(st, font=sf)) / 2, 245 + size + 20), st, font=sf, fill=LIME + (int(255 * a_in),))
+        d.text(((W - d.textlength(st, font=sf)) / 2, 245 + size + 20), st, font=sf, fill=ACC(a_in))
     # facts: each appears in its time slot
     facts = spec.get("facts", [])
     end_t = total - 3.0
@@ -266,15 +286,15 @@ def text_layer(spec, t, total):
         lines.append(cur)
         hgt = len(lines) * 64 + 36
         x = 80 + (1 - a) * 60
-        d.rounded_rectangle([x, yy, W - 80, yy + hgt], radius=28, fill=(255, 255, 255, int(28 * a)), outline=LIME + (int(200 * a),), width=3)
-        d.ellipse([x + 26, yy + hgt / 2 - 12, x + 50, yy + hgt / 2 + 12], fill=LIME + (int(255 * a),))
+        d.rounded_rectangle([x, yy, W - 80, yy + hgt], radius=28, fill=(255, 255, 255, int((240 if LIGHT else 28) * a)), outline=(NAVY + (int(255 * a),)) if LIGHT else (LIME + (int(200 * a),)), width=4 if LIGHT else 3)
+        d.ellipse([x + 26, yy + hgt / 2 - 12, x + 50, yy + hgt / 2 + 12], fill=ACC(a))
         for j, ln in enumerate(lines):
-            d.text((x + 76, yy + 18 + j * 64), ln, font=ff, fill=(255, 255, 255, int(255 * a)))
+            d.text((x + 76, yy + 18 + j * 64), ln, font=ff, fill=TXT(a))
         yy += hgt + 22
     # end card
     if t > end_t:
         a = ease((t - end_t) / 0.6)
-        ov = Image.new("RGBA", (W, H), (4, 8, 20, int(200 * a)))
+        ov = Image.new("RGBA", (W, H), ((251, 248, 241, int(235 * a)) if LIGHT else (4, 8, 20, int(200 * a))))
         lay = Image.alpha_composite(lay, ov)
         d = ImageDraw.Draw(lay)
         try:
@@ -296,18 +316,18 @@ def text_layer(spec, t, total):
                 lines.append(cur); cur = w_
         lines.append(cur)
         for j, ln in enumerate(lines):
-            d.text(((W - d.textlength(ln, font=ef)) / 2, 1130 + j * 110), ln, font=ef, fill=(255, 255, 255, int(255 * a)))
+            d.text(((W - d.textlength(ln, font=ef)) / 2, 1130 + j * 110), ln, font=ef, fill=TXT(a))
         hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 60)
-        d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, 1160 + len(lines) * 110), "@phd.route_", font=hf, fill=LIME + (int(255 * a),))
+        d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, 1160 + len(lines) * 110), "@phd.route_", font=hf, fill=ACC(a))
     hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 34)
-    d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, H - 120), "@phd.route_", font=hf, fill=(255, 255, 255, 160))
+    d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, H - 120), "@phd.route_", font=hf, fill=TXT(0.65))
     return lay
 
 
 def render_frame(bg, atoms, bonds, t, total, spec, particles):
     img = bg.copy()
     d = ImageDraw.Draw(img)
-    for (px, py, ps, sp) in particles:  # drifting particles
+    for (px, py, ps, sp) in (particles if not LIGHT else []):  # drifting particles
         yy = (py - t * sp * 40) % H
         d.ellipse([px - ps, yy - ps, px + ps, yy + ps], fill=(120, 180, 255, 70))
     pos = np.array([a[1] for a in atoms], dtype=np.float64)
@@ -327,7 +347,7 @@ def render_frame(bg, atoms, bonds, t, total, spec, particles):
     # bonds (draw behind atoms; depth-faded), sorted by mean depth
     for i, j in sorted(bonds, key=lambda b: (P[b[0], 2] + P[b[1], 2])):
         z = ((P[i, 2] + P[j, 2]) / 2 - zmin) / (zmax - zmin)
-        c = int(110 + 120 * z)
+        c = int(150 - 60 * z) if LIGHT else int(110 + 120 * z)
         ld.line([(sx[i], sy[i]), (sx[j], sy[j])], fill=(c, c + 10, min(255, c + 40), 255), width=int(10 + 8 * z))
     img.alpha_composite(lay)
     for k in order:
@@ -421,6 +441,10 @@ def _write_wav(path, audio, sr):
 
 def main(spec_path, out_path):
     spec = json.load(open(spec_path))
+    global LIGHT
+    LIGHT = spec.get("theme", "light") == "light"
+    if LIGHT:
+        COLORS["H"] = (196, 205, 220)
     atoms, bonds = LIB[spec["molecule"]]()
     total = float(spec.get("seconds", 20))
     frames = int(total * FPS)
@@ -496,6 +520,9 @@ def main(spec_path, out_path):
 if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "--frame":  # preview one frame: --frame spec.json t
         spec = json.load(open(sys.argv[2]))
+        LIGHT = spec.get("theme", "light") == "light"
+        if LIGHT:
+            COLORS["H"] = (196, 205, 220)
         atoms, bonds = LIB[spec["molecule"]]()
         rng = random.Random(1)
         parts = [(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(1.5, 4), rng.uniform(0.5, 1.5)) for _ in range(70)]

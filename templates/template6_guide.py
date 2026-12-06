@@ -247,7 +247,7 @@ def panel(img, p, box):
     if k == "stats":
         items = p["items"][:6]
         n = len(items)
-        cols = 3 if n > 4 else n
+        cols = 3 if n > 4 else (2 if n == 4 else n)
         rows = math.ceil(n / cols)
         cw, rh = (cx1 - cx0) / cols, (cy1 - cy0) / rows
         rad = int(min(cw, rh) * 0.42)
@@ -266,6 +266,23 @@ def panel(img, p, box):
             d.text((cx, ty + hv / 2), lv[0], font=fv, fill=WHITE, anchor="mm")
             for q, l in enumerate(ll):
                 d.text((cx, ty + hv + 6 + fl.size * 1.15 * (q + 0.5)), l, font=fl, fill=WHITE, anchor="mm")
+    elif k == "timeline" and (cy1 - cy0) > 380:
+        items = p["items"][:5]
+        n = len(items)
+        rh = (cy1 - cy0) / n
+        lx = cx0 + 46
+        d.line([(lx, cy0 + rh / 2), (lx, cy1 - rh / 2)], fill=NAVY, width=5)
+        for j, it in enumerate(items):
+            cy = cy0 + rh * (j + 0.5)
+            r = min(38, rh * 0.36)
+            d.ellipse([lx - r, cy - r, lx + r, cy + r], fill=BUBBLES[j % 6], outline=WHITE, width=5)
+            d.text((lx, cy), str(j + 1), font=F("ixb", int(r * 0.95)), fill=WHITE, anchor="mm")
+            fw, lw_ = fit(d, it["when"], "ib", 34, 230, 1, 18)
+            d.text((lx + 70, cy), lw_[0], font=fw, fill=GREEN, anchor="lm")
+            ft, lt = fit(d, it["what"], "isb", 32, cx1 - (lx + 320), 2, 18)
+            th = len(lt) * ft.size * 1.2
+            for q, l in enumerate(lt):
+                d.text((lx + 320, cy - th / 2 + ft.size * 1.2 * (q + 0.5)), l, font=ft, fill=NAVY, anchor="lm")
     elif k == "timeline":
         items = p["items"][:5]
         n = len(items)
@@ -274,13 +291,13 @@ def panel(img, p, box):
         step = (cx1 - cx0 - 80) / max(n - 1, 1)
         for j, it in enumerate(items):
             cx = cx0 + 40 + step * j if n > 1 else (cx0 + cx1) / 2
-            d.ellipse([cx - 30, ly - 30, cx + 30, ly + 30], fill=BUBBLES[j % 6], outline=WHITE, width=5)
-            d.text((cx, ly), str(j + 1), font=F("ixb", 28), fill=WHITE, anchor="mm")
-            fw, lw_ = fit(d, it["when"], "ib", 30, step * 0.95 if n > 1 else 300, 1, 16)
-            d.text((cx, ly - 66), lw_[0], font=fw, fill=GREEN, anchor="mm")
-            ft, lt = fit(d, it["what"], "isb", 26, step * 0.95 if n > 1 else 300, 3, 15)
+            d.ellipse([cx - 40, ly - 40, cx + 40, ly + 40], fill=BUBBLES[j % 6], outline=WHITE, width=6)
+            d.text((cx, ly), str(j + 1), font=F("ixb", 36), fill=WHITE, anchor="mm")
+            fw, lw_ = fit(d, it["when"], "ib", 34, step * 0.95 if n > 1 else 300, 1, 16)
+            d.text((cx, ly - 80), lw_[0], font=fw, fill=GREEN, anchor="mm")
+            ft, lt = fit(d, it["what"], "isb", 30, step * 0.98 if n > 1 else 300, 4, 15)
             for q, l in enumerate(lt):
-                d.text((cx, ly + 58 + q * ft.size * 1.25), l, font=ft, fill=NAVY, anchor="mm")
+                d.text((cx, ly + 76 + q * ft.size * 1.25), l, font=ft, fill=NAVY, anchor="mm")
     elif k == "checklist":
         items = p["items"][:5]
         n = len(items)
