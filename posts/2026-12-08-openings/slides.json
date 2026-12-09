@@ -1,0 +1,8 @@
+[
+ {"type": "cover", "kicker": "Fresh this week", "big": "PhD\nOPENINGS", "line": "Verified positions, one field per slide", "tab": ["Dec 4 – Dec 8", "Swipe to see all"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "POLYMER\nBIOMATERIALS", "lines": ["Dr Oommen Varghese", "Uppsala University, Sweden", "Topic: Bioactive hydrogels for bone scaffolds"], "tab": ["Deadline", "11 December 2026"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CHEMICAL\nBIOLOGY", "lines": ["Dr Christos Pliotas", "University of Manchester, UK", "Topic: Polymers stabilising membrane proteins in nanodiscs"], "tab": ["Deadline", "18 December 2026"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CATALYSIS", "lines": ["Prof. Vladimir Strezov", "Macquarie University, Australia", "Topic: Catalysts turning glycerol into polymers"], "tab": ["Deadline", "18 December 2026"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "PHOTO-\nCHEMISTRY", "lines": ["Dr Stefano Crespi", "Uppsala University, Sweden", "Topic: Phosphorus-based photoswitches and molecular motors"], "tab": ["Deadline", "31 December 2026"]},
+ {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "Tag a friend who is applying", "tab": ["Follow @phd.route_", "New openings every Tue & Fri"]}
+]
