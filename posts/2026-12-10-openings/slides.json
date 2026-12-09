@@ -1,0 +1,10 @@
+[
+ {"type": "cover", "kicker": "Fresh this week", "big": "PhD\nOPENINGS", "line": "Verified positions, one field per slide", "tab": ["Dec 4 – Dec 8", "Swipe to see all"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "ELECTRO-\nCHEMISTRY", "lines": ["Dr Tom Burdyny", "TU Delft, Netherlands", "Topic: Stable copper electrodes for CO2 electrolysis"], "tab": ["Deadline", "3 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "SOLAR\nMATERIALS", "lines": ["Dr Michael Debije", "TU Eindhoven, Netherlands", "Topic: Lego-like luminescent solar concentrator blocks"], "tab": ["Deadline", "3 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "ORGANIC\nMATERIALS", "lines": ["Prof. Paul McGonigal", "University of Oxford, UK", "Topic: Dynamic processes in organic functional materials"], "tab": ["Deadline", "6 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "POLYMER\nCATALYSIS", "lines": ["Prof. Charlotte Williams", "University of Oxford, UK", "Topic: Catalysts for CO2-based polymers"], "tab": ["Deadline", "6 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "SUSTAINABLE\nPOLYMERS", "lines": ["Prof. Željko Tomović", "TU Eindhoven, Netherlands", "Topic: PFAS-free high-performance polymers"], "tab": ["Deadline", "15 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "POLYMER\nRECYCLING", "lines": ["Dr Stephen Fielden", "University of Birmingham, UK", "Topic: Osmotic pressure to depolymerise nanoparticles"], "tab": ["Deadline", "30 January 2027"]},
+ {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "Tag a friend who is applying", "tab": ["Follow @phd.route_", "New openings every Tue & Fri"]}
+]
