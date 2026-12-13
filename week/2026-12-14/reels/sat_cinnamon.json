@@ -1,0 +1,43 @@
+{
+ "molecule": "cinnamaldehyde",
+ "kicker": "SPICE CHEMISTRY",
+ "title": "CINNAMALDEHYDE",
+ "subtitle": "C₉H₈O · the smell of cinnamon",
+ "facts": [
+  "Cinnamon's flavour comes from its oil",
+  "That oil is about 65-75% cinnamaldehyde",
+  "A benzene ring + a chain ending in C=O"
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "That cinnamon roll smell? It's one molecule."
+  },
+  {
+   "t": 3.4,
+   "text": "Cinnamon gets its flavour and aroma from an oil in the bark."
+  },
+  {
+   "t": 7.6,
+   "text": "About two thirds to three quarters of that oil is cinnamaldehyde."
+  },
+  {
+   "t": 12.2,
+   "text": "A benzene ring, plus a short chain ending in an aldehyde."
+  },
+  {
+   "t": 16.8,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route",
+  "cinnamaldehyde": "sinna-MAL-de-hide"
+ },
+ "theme": "light",
+ "zoom": 1.4
+}

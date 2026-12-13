@@ -1,0 +1,221 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "WORKING DURING",
+   "A PhD IN",
+   "CANADA"
+  ],
+  "band": 2,
+  "hl": "",
+  "sub": "Work hours, your partner and staying after you graduate",
+  "books": [
+   "24 h/week",
+   "On-campus",
+   "Partner",
+   "PGWP",
+   "3 years"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "Work Hours",
+  "icon": "clock",
+  "sub": "For full-time students with a valid study permit and a SIN.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "No limit",
+     "label": "On-campus work"
+    },
+    {
+     "value": "24 h",
+     "label": "Off-campus per week in term"
+    },
+    {
+     "value": "Unlimited",
+     "label": "Off-campus in scheduled breaks"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "people",
+    "label": "TA"
+   },
+   {
+    "icon": "flask",
+    "label": "RA"
+   },
+   {
+    "icon": "laptop",
+    "label": "Off-campus job"
+   },
+   {
+    "icon": "calendar",
+    "label": "Breaks"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "Remote work for an employer outside Canada doesn't count toward 24 h"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Bring Your Partner",
+  "icon": "people",
+  "sub": "Partners of doctoral students may get an open work permit.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "Your partner can work for almost any employer",
+    "Usually valid as long as your study permit",
+    "Needs: enrolment letter, your permit, proof of relationship"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "passport",
+    "label": "Open permit"
+   },
+   {
+    "icon": "doc",
+    "label": "Enrolment letter"
+   },
+   {
+    "icon": "shield",
+    "label": "Relationship proof"
+   },
+   {
+    "icon": "calendar",
+    "label": "Same end date"
+   }
+  ],
+  "pill": {
+   "icon": "calendar",
+   "text": "This rule has applied since 21 January 2025"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "After You Graduate",
+  "icon": "cap",
+  "sub": "The Post-Graduation Work Permit (PGWP).",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "3 yrs",
+     "label": "PGWP for programs of 2+ years"
+    },
+    {
+     "value": "Exempt",
+     "label": "PhDs skip the field-of-study rule"
+    },
+    {
+     "value": "CLB 7",
+     "label": "English level for uni grads"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "Completion letter"
+   },
+   {
+    "icon": "chat",
+    "label": "Language test"
+   },
+   {
+    "icon": "clock",
+    "label": "Apply on time"
+   },
+   {
+    "icon": "passport",
+    "label": "PGWP"
+   }
+  ],
+  "pill": {
+   "icon": "clock",
+   "text": "In Canada: apply within 90 days of your completion letter"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Plan Ahead",
+  "icon": "calendar",
+  "sub": "Small steps now save stress in your final year.",
+  "panel": {
+   "kind": "timeline",
+   "items": [
+    {
+     "when": "Arrival",
+     "what": "Get your SIN before you work"
+    },
+    {
+     "when": "Each term",
+     "what": "Track off-campus hours"
+    },
+    {
+     "when": "Final year",
+     "what": "Book an approved language test"
+    },
+    {
+     "when": "Completion",
+     "what": "Apply for your PGWP"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "SIN"
+   },
+   {
+    "icon": "clock",
+    "label": "Hours log"
+   },
+   {
+    "icon": "chat",
+    "label": "CELPIP / IELTS"
+   },
+   {
+    "icon": "cap",
+    "label": "PGWP"
+   }
+  ],
+  "pill": {
+   "icon": "shield",
+   "text": "Rules change often: check the official government site first"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Save These",
+  "hl": "4 Rules",
+  "post": "for Your\nCanada PhD!",
+  "rows": [
+   {
+    "icon": "clock",
+    "text": "24 h off-campus in term"
+   },
+   {
+    "icon": "people",
+    "text": "Partner can work"
+   },
+   {
+    "icon": "cap",
+    "text": "3-year PGWP"
+   },
+   {
+    "icon": "chat",
+    "text": "CLB 7 test"
+   }
+  ],
+  "button": "SAVE this post",
+  "button2": "& follow @phd.route_ for weekly guides"
+ }
+]

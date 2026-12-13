@@ -1,0 +1,70 @@
+[
+ {
+  "type": "cover",
+  "title": "Learn Python\nwith AI as\nyour tutor.",
+  "hl": "tutor.",
+  "body": "Turn messy lab data into **clean plots**.",
+  "mood": "wave",
+  "prop": "paper",
+  "kicker": "AI SKILLS"
+ },
+ {
+  "type": "list",
+  "title": "Start small.",
+  "hl": "small.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "Pick **one real task**: plot a UV-Vis spectrum or average triplicate data."
+   },
+   {
+    "icon": "question",
+    "text": "Ask AI to **explain each line**, not just write the code."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Learn by doing.",
+  "hl": "doing.",
+  "rows": [
+   {
+    "icon": "pencil",
+    "text": "Type the code **yourself**, change one thing, and predict what happens."
+   },
+   {
+    "icon": "check",
+    "text": "When it breaks, paste the **error** and ask why, not just for a fix."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Level up.",
+  "hl": "Level up.",
+  "rows": [
+   {
+    "icon": "list",
+    "text": "**pandas** for tables, **matplotlib** for plots."
+   },
+   {
+    "icon": "flask",
+    "text": "**RDKit** for molecules: weights, structures, similarity."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "title": "One golden rule.",
+  "hl": "golden rule.",
+  "body": "AI can write code that **runs but is wrong**.\n\nCheck results against a value you know, and **never upload unpublished data** to tools your lab hasn't approved."
+ },
+ {
+  "type": "cta",
+  "title": "Save this and\nstart today.",
+  "hl": "start today.",
+  "body": "What's the first lab task you'd automate? Tell us below.\n\nFollow **@phd.route_** for AI skills every Saturday.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

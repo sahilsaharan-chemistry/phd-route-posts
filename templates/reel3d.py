@@ -13,6 +13,7 @@ If Kokoro is not installed the reel is rendered MUSIC ONLY (it never falls back 
 spec = {"molecule": "C60", "kicker": "MOLECULE IN 3D", "title": "Buckminsterfullerene",
         "subtitle": "C60", "facts": ["60 carbon atoms", "..."], "seconds": 20, "end": "Follow for more 3D chemistry"}
 Molecules in the library: C60, benzene, methane, water, CO2, ammonia, SF6, ethanol, NaCl, diamond, graphene, caffeine
++ SMILES-built (needs rdkit): menthol, vanillin, cinnamaldehyde, aspirin, capsaicin, or any SMILES string as "molecule"
 """
 import json, math, os, subprocess, sys, random, wave, struct
 import numpy as np
@@ -222,6 +223,34 @@ LIB = {"C60": mol_C60, "benzene": mol_benzene, "methane": mol_methane, "water": 
        "ammonia": mol_ammonia, "SF6": mol_SF6, "ethanol": mol_ethanol, "NaCl": mol_NaCl, "diamond": mol_diamond,
        "graphene": mol_graphene, "caffeine": mol_caffeine}
 
+# Extra molecules built from SMILES with RDKit (pip install rdkit); 3D coordinates from ETKDG + MMFF.
+SMILES = {"menthol": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",            # (-)-menthol (1R,2S,5R)
+          "vanillin": "COc1cc(C=O)ccc1O",
+          "cinnamaldehyde": "O=C/C=C/c1ccccc1",                    # trans-cinnamaldehyde
+          "aspirin": "CC(=O)Oc1ccccc1C(=O)O", "capsaicin": "COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O"}
+
+
+def mol_from_smiles(smi):
+    from rdkit import Chem
+    from rdkit.Chem import AllChem
+    m = Chem.AddHs(Chem.MolFromSmiles(smi))
+    AllChem.EmbedMolecule(m, randomSeed=7)
+    AllChem.MMFFOptimizeMolecule(m)
+    pos = m.GetConformer().GetPositions()
+    pos = pos - pos.mean(axis=0)
+    # align longest axis horizontally (PCA) so the molecule fills a portrait frame nicely
+    u, sv, vt = np.linalg.svd(pos, full_matrices=False)
+    pos = pos @ vt.T
+    atoms = [(a.GetSymbol(), tuple(pos[a.GetIdx()])) for a in m.GetAtoms()]
+    bonds = [(b.GetBeginAtomIdx(), b.GetEndAtomIdx()) for b in m.GetBonds()]
+    return atoms, bonds
+
+
+def get_mol(name):
+    if name in LIB:
+        return LIB[name]()
+    return mol_from_smiles(SMILES.get(name, name))
+
 
 # ---------------- rendering ----------------
 _sprite_cache = {}
@@ -382,7 +411,7 @@ def render_frame(bg, atoms, bonds, t, total, spec, particles):
     pos = np.array([a[1] for a in atoms], dtype=np.float64)
     pos -= pos.mean(axis=0)
     extent = np.max(np.linalg.norm(pos, axis=1)) + 0.6
-    scale = 330 / extent * (0.85 + 0.15 * ease(t / 1.2))
+    scale = 330 * float(spec.get("zoom", 1.0)) / extent * (0.85 + 0.15 * ease(t / 1.2))
     R = rot(t * 0.75, 0.35 + 0.25 * math.sin(t * 0.5))
     P = pos @ R.T
     cam = 9.0
@@ -494,7 +523,7 @@ def main(spec_path, out_path):
     LIGHT = spec.get("theme", "light") == "light"
     if LIGHT:
         COLORS["H"] = (196, 205, 220)
-    atoms, bonds = LIB[spec["molecule"]]()
+    atoms, bonds = get_mol(spec["molecule"])
     total = float(spec.get("seconds", 20))
     frames = int(total * FPS)
     bg = background()
@@ -573,7 +602,7 @@ if __name__ == "__main__":
         globals()["LIGHT"] = LIGHT
         if LIGHT:
             COLORS["H"] = (196, 205, 220)
-        atoms, bonds = LIB[spec["molecule"]]()
+        atoms, bonds = get_mol(spec["molecule"])
         rng = random.Random(1)
         parts = [(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(1.5, 4), rng.uniform(0.5, 1.5)) for _ in range(70)]
         t = float(sys.argv[3])

@@ -1,0 +1,70 @@
+[
+ {
+  "type": "cover",
+  "title": "An AI agent\ncaught a 2017\nchemistry error.",
+  "hl": "AI agent",
+  "body": "Plus: an AI that names **mystery molecules**.",
+  "mood": "excited",
+  "prop": "flask",
+  "kicker": "AI IN CHEMISTRY"
+ },
+ {
+  "type": "list",
+  "title": "Meet SpecDeck.",
+  "hl": "SpecDeck.",
+  "rows": [
+   {
+    "icon": "search",
+    "text": "An **AI agent** framework from Oxford chemists that analyses **raw lab data** such as NMR spectra."
+   },
+   {
+    "icon": "check",
+    "text": "Tested on **593 unpublished** raw measurements."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "What it found.",
+  "hl": "found.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "Re-read data from a **2017 thesis**: the OH group sits on **carbon 7**, not carbon 6."
+   },
+   {
+    "icon": "flask",
+    "text": "Turned a 5-compound mixture into a **50-compound** reaction network. **9** products were confirmed."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "title": "Why it matters.",
+  "hl": "matters.",
+  "body": "The corrected molecule is a **taxane**, the family of the cancer drug Taxol. An enzyme had added the same **C-7 OH** that Taxol has.\n\nIt's a preprint, so **not peer-reviewed yet**."
+ },
+ {
+  "type": "list",
+  "title": "Also this week.",
+  "hl": "Also",
+  "rows": [
+   {
+    "icon": "star",
+    "text": "**ICEBERG 2.0** from MIT predicts how molecules **break apart** in a mass spectrometer."
+   },
+   {
+    "icon": "check",
+    "text": "The right molecule is in its **top 10** picks up to **92%** of the time."
+   }
+  ]
+ },
+ {
+  "type": "cta",
+  "title": "Which one would\nyou use first?",
+  "hl": "use first?",
+  "body": "Tell us below.\n\nFollow **@phd.route_** for AI in chemistry every Friday.",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "STUDENT VISA",
+   "FOR A PhD IN",
+   "AUS & NZ"
+  ],
+  "band": 2,
+  "hl": "",
+  "sub": "Fees, work rights and your partner: late-2026 update",
+  "books": [
+   "Subclass 500",
+   "AUD 2,500",
+   "Work",
+   "OSHC",
+   "Partner"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "Visa Fees",
+  "icon": "money",
+  "sub": "Australia: student visa (subclass 500), main applicant.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "AUD 2,500",
+     "label": "Visa fee since 1 Jul 2026"
+    },
+    {
+     "value": "+AUD 1,500",
+     "label": "If you apply inside Australia"
+    },
+    {
+     "value": "OSHC",
+     "label": "Health cover required"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "passport",
+    "label": "Subclass 500"
+   },
+   {
+    "icon": "doc",
+    "label": "CoE from uni"
+   },
+   {
+    "icon": "shield",
+    "label": "OSHC"
+   },
+   {
+    "icon": "money",
+    "label": "Fee"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "ASEAN and some Pacific passports pay a lower fee"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Work Rights",
+  "icon": "clock",
+  "sub": "Australia: check your own conditions in VEVO.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "0 h",
+     "label": "Before your course starts"
+    },
+    {
+     "value": "Unlimited",
+     "label": "PhD, once your course starts"
+    },
+    {
+     "value": "48 h",
+     "label": "Per fortnight for most other students"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "flask",
+    "label": "RA work"
+   },
+   {
+    "icon": "people",
+    "label": "Tutoring"
+   },
+   {
+    "icon": "laptop",
+    "label": "Part-time job"
+   },
+   {
+    "icon": "check",
+    "label": "VEVO check"
+   }
+  ],
+  "pill": {
+   "icon": "star",
+   "text": "PhD and master's by research students get unlimited hours"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "NZ: Partners",
+  "icon": "people",
+  "sub": "New Zealand: Partner of a Student Work Visa.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "A PhD (level 10) qualifies your partner",
+    "No NZ job offer needed",
+    "Usually as long as your student visa",
+    "Partner needs at least NZD 4,200"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "people",
+    "label": "Partner"
+   },
+   {
+    "icon": "plane",
+    "label": "Move together"
+   },
+   {
+    "icon": "passport",
+    "label": "Work visa"
+   },
+   {
+    "icon": "calendar",
+    "label": "Same length"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "Children apply separately, after the partner's visa"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Your Checklist",
+  "icon": "check",
+  "sub": "Australia, step by step.",
+  "panel": {
+   "kind": "timeline",
+   "items": [
+    {
+     "when": "Offer",
+     "what": "Offer + CoE from your university"
+    },
+    {
+     "when": "Health",
+     "what": "Buy OSHC health cover"
+    },
+    {
+     "when": "Visa",
+     "what": "Apply for subclass 500"
+    },
+    {
+     "when": "Arrive",
+     "what": "Check work conditions in VEVO"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "doc",
+    "label": "CoE"
+   },
+   {
+    "icon": "shield",
+    "label": "OSHC"
+   },
+   {
+    "icon": "laptop",
+    "label": "Apply online"
+   },
+   {
+    "icon": "check",
+    "label": "VEVO"
+   }
+  ],
+  "pill": {
+   "icon": "money",
+   "text": "Applying from outside Australia avoids the AUD 1,500 onshore charge"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Save These",
+  "hl": "4 Facts",
+  "post": "for Your\nAus/NZ PhD!",
+  "rows": [
+   {
+    "icon": "money",
+    "text": "AUD 2,500 fee"
+   },
+   {
+    "icon": "clock",
+    "text": "PhD: no hour cap"
+   },
+   {
+    "icon": "shield",
+    "text": "Get OSHC"
+   },
+   {
+    "icon": "people",
+    "text": "NZ partner visa"
+   }
+  ],
+  "button": "SAVE this post",
+  "button2": "& follow @phd.route_ for weekly guides"
+ }
+]

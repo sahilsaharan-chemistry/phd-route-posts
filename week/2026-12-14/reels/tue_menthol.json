@@ -1,0 +1,43 @@
+{
+ "molecule": "menthol",
+ "kicker": "CANDY CANE CHEMISTRY",
+ "title": "MENTHOL",
+ "subtitle": "C₁₀H₂₀O · from peppermint",
+ "facts": [
+  "Switches on TRPM8, your cold sensor",
+  "The same sensor that fires in real cold",
+  "Feels icy, with no drop in temperature"
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Why does a candy cane feel cold in your mouth?"
+  },
+  {
+   "t": 3.6,
+   "text": "Meet menthol, the molecule in peppermint."
+  },
+  {
+   "t": 6.8,
+   "text": "It switches on T R P M 8, the same sensor your nerves use to detect cold."
+  },
+  {
+   "t": 12.0,
+   "text": "So your brain feels a chill, but the temperature never changes."
+  },
+  {
+   "t": 16.8,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route",
+  "T R P M 8": "T R P M eight"
+ },
+ "theme": "light",
+ "zoom": 1.3
+}

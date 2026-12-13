@@ -1,0 +1,42 @@
+{
+ "molecule": "vanillin",
+ "kicker": "COOKIE CHEMISTRY",
+ "title": "VANILLIN",
+ "subtitle": "C₈H₈O₃ · the taste of vanilla",
+ "facts": [
+  "The main flavour molecule of vanilla",
+  "Under 1% of vanilla flavour comes from the orchid",
+  "Most vanillin is made in factories"
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Your holiday cookies probably never met a vanilla bean."
+  },
+  {
+   "t": 3.8,
+   "text": "This is vanillin, the main flavour molecule of vanilla."
+  },
+  {
+   "t": 7.6,
+   "text": "Less than one percent of vanilla flavour comes from real vanilla orchids."
+  },
+  {
+   "t": 12.4,
+   "text": "Most vanillin is made by chemists, and it is the same molecule."
+  },
+  {
+   "t": 17.0,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route"
+ },
+ "theme": "light",
+ "zoom": 1.35
+}

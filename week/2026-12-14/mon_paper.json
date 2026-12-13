@@ -1,0 +1,63 @@
+[
+ {
+  "type": "cover",
+  "kicker": "PAPER OF THE WEEK",
+  "title": "AI THAT NAMES\nMYSTERY MOLECULES",
+  "sub": "NATURE METHODS · DEC 2026\nMASS SPECTROMETRY + AI"
+ },
+ {
+  "type": "text",
+  "title": "THE BIG IDEA",
+  "title2": "MOST ARE UNKNOWN",
+  "body": "Mass spectrometry breaks molecules into fragments. But many molecules in our bodies and in the environment are missing from reference libraries, so their fragment patterns have nothing to match.",
+  "close": "SO WHAT ARE THEY?",
+  "doodles": [
+   "magnifier",
+   "molecule"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "HOW THEY DID IT",
+  "title2": "SIMULATE, THEN MATCH",
+  "body": "MIT's ICEBERG 2.0 predicts how a candidate structure will break apart in a tandem mass spectrometer. It then ranks the candidates by how well their predicted fragments match the real spectrum.",
+  "close": "AI PLAYS DETECTIVE",
+  "doodles": [
+   "laptop",
+   "flask"
+  ]
+ },
+ {
+  "type": "points",
+  "title": "KEY FINDINGS",
+  "points": [
+   "Right molecule in its top 10 picks up to 92% of the time",
+   "First-guess accuracy up 15% thanks to the upgrades",
+   "Beat existing methods, including a commercial tool",
+   "Pays extra attention to small fragments"
+  ]
+ },
+ {
+  "type": "text",
+  "title": "WHY IT MATTERS",
+  "title2": "BIOMARKERS + POLLUTANTS",
+  "body": "The team used it to identify biomarkers linked to depression and tuberculous meningitis, and a new product formed when a pesticide breaks down in water.",
+  "close": "FASTER DRUG + POLLUTION WORK",
+  "doodles": [
+   "tubes",
+   "beaker"
+  ]
+ },
+ {
+  "type": "cite",
+  "title": "READ IT YOURSELF",
+  "card_title": "Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry",
+  "card_lines": [
+   "Wang, R. et al. (C. W. Coley group)",
+   "Massachusetts Institute of Technology",
+   "Nature Methods (2026)"
+  ],
+  "close": "NEW PAPER EVERY MONDAY",
+  "cta": "SAVE • SHARE • FOLLOW"
+ }
+]

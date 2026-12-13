@@ -378,7 +378,7 @@ def topic(s, i, n):
     if has_icon:
         top = 128 + (y - 128) / 2
         paste_icon(img, s["icon"], 900, top, 150)
-    y += 18
+    y += 34  # room for descenders (g, y, p) before the subtitle
     sf, sl = fit(d, s.get("sub", ""), "im", 36, 900, 2, 24)
     for l in sl:
         d.text((88, y), l, font=sf, fill=NAVY)

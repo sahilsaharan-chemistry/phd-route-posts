@@ -1,0 +1,70 @@
+[
+ {
+  "type": "cover",
+  "title": "Your PhD CV\nin 6 sections.",
+  "hl": "6 sections.",
+  "body": "Clear, honest and **easy to scan**.",
+  "mood": "wave",
+  "prop": "cv",
+  "kicker": "APPLICATION SKILLS"
+ },
+ {
+  "type": "list",
+  "title": "Start strong.",
+  "hl": "strong.",
+  "rows": [
+   {
+    "icon": "user",
+    "text": "**Contact + education**: degree, university, dates, GPA if it helps."
+   },
+   {
+    "icon": "flask",
+    "text": "**Research experience**: lab, supervisor, your project, the techniques you used."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Show your work.",
+  "hl": "work.",
+  "rows": [
+   {
+    "icon": "doc",
+    "text": "**Publications & posters**: accepted work only, in one citation style."
+   },
+   {
+    "icon": "star",
+    "text": "**Awards & scholarships**: name, year, and how selective if you know."
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "title": "Round it out.",
+  "hl": "Round",
+  "rows": [
+   {
+    "icon": "pencil",
+    "text": "**Skills**: instruments (NMR, HPLC), software, coding."
+   },
+   {
+    "icon": "cap",
+    "text": "**Teaching & outreach**: TA roles, tutoring, mentoring."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "title": "Avoid these.",
+  "hl": "Avoid",
+  "body": "Listing every course. **Vague bullets** like \"helped with research\". Typos. Mixed fonts.\n\nUse **action verbs** and numbers: \"synthesised 12 ligands\"."
+ },
+ {
+  "type": "cta",
+  "title": "Save this before\nyou update yours.",
+  "hl": "Save this",
+  "body": "Which section is hardest for you? Tell us below.\n\nShare with a friend applying now. Follow **@phd.route_**",
+  "mood": "excited",
+  "prop": "heart"
+ }
+]

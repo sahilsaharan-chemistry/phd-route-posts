@@ -1,0 +1,218 @@
+[
+ {
+  "type": "cover",
+  "lines": [
+   "MARIE CURIE",
+   "PhD JOBS",
+   "IN EUROPE"
+  ],
+  "band": 1,
+  "hl": "",
+  "sub": "EU-funded PhD positions open to any nationality",
+  "books": [
+   "Any nationality",
+   "Salary",
+   "Mobility",
+   "Secondments",
+   "Training"
+  ]
+ },
+ {
+  "type": "topic",
+  "title": "What Is It?",
+  "icon": "globe",
+  "sub": "MSCA Doctoral Networks: PhD jobs run by networks of universities and companies.",
+  "panel": {
+   "kind": "stats",
+   "items": [
+    {
+     "value": "36 mo",
+     "label": "Max standard fellowship"
+    },
+    {
+     "value": "48 mo",
+     "label": "Max Joint Doctorate"
+    },
+    {
+     "value": "Any",
+     "label": "Nationality"
+    },
+    {
+     "value": "Contract",
+     "label": "Job with social security"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "cap",
+    "label": "Universities"
+   },
+   {
+    "icon": "flask",
+    "label": "Companies"
+   },
+   {
+    "icon": "plane",
+    "label": "Secondments"
+   },
+   {
+    "icon": "book",
+    "label": "Training"
+   }
+  ],
+  "pill": {
+   "icon": "bulb",
+   "text": "Industrial Doctorates: at least 50% of your time outside academia"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "Eligibility",
+  "icon": "check",
+  "sub": "Check these before you write a single cover letter.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "No doctoral degree yet when you start",
+    "Any nationality",
+    "Not lived or worked in the host country >12 months in the last 3 years",
+    "Enrol in a PhD programme"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "cap",
+    "label": "No PhD yet"
+   },
+   {
+    "icon": "passport",
+    "label": "Any passport"
+   },
+   {
+    "icon": "globe",
+    "label": "Move country"
+   },
+   {
+    "icon": "doc",
+    "label": "Enrol"
+   }
+  ],
+  "pill": {
+   "icon": "pin",
+   "text": "The 12-month rule is about where you lived, not your passport"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "The Pay",
+  "icon": "money",
+  "sub": "Paid as a researcher, not a student.",
+  "panel": {
+   "kind": "checklist",
+   "items": [
+    "Living allowance, adjusted for each country's costs",
+    "Mobility allowance for moving countries",
+    "Family allowance if you have a family",
+    "Tuition fees must not be charged to you"
+   ]
+  },
+  "cards": [
+   {
+    "icon": "money",
+    "label": "Living"
+   },
+   {
+    "icon": "plane",
+    "label": "Mobility"
+   },
+   {
+    "icon": "people",
+    "label": "Family"
+   },
+   {
+    "icon": "shield",
+    "label": "Social security"
+   }
+  ],
+  "pill": {
+   "icon": "doc",
+   "text": "The job ad must state the gross salary"
+  }
+ },
+ {
+  "type": "topic",
+  "title": "How to Find Them",
+  "icon": "pin",
+  "sub": "Vacancies must be advertised internationally.",
+  "panel": {
+   "kind": "timeline",
+   "items": [
+    {
+     "when": "Step 1",
+     "what": "Search EURAXESS for MSCA jobs"
+    },
+    {
+     "when": "Step 2",
+     "what": "Check the 12-month mobility rule"
+    },
+    {
+     "when": "Step 3",
+     "what": "Apply exactly as the ad asks"
+    },
+    {
+     "when": "Step 4",
+     "what": "Interview with the network"
+    }
+   ]
+  },
+  "cards": [
+   {
+    "icon": "laptop",
+    "label": "EURAXESS"
+   },
+   {
+    "icon": "doc",
+    "label": "CV"
+   },
+   {
+    "icon": "mail",
+    "label": "Cover letter"
+   },
+   {
+    "icon": "chat",
+    "label": "Interview"
+   }
+  ],
+  "pill": {
+   "icon": "plane",
+   "text": "Secondments: up to 1/3 of your time, anywhere in the world"
+  }
+ },
+ {
+  "type": "cta",
+  "pre": "Use These",
+  "hl": "4 Steps",
+  "post": "to Land a\nMarie Curie PhD!",
+  "rows": [
+   {
+    "icon": "laptop",
+    "text": "Search EURAXESS"
+   },
+   {
+    "icon": "check",
+    "text": "Check the 12-month rule"
+   },
+   {
+    "icon": "doc",
+    "text": "Tailor your CV"
+   },
+   {
+    "icon": "calendar",
+    "text": "Apply early"
+   }
+  ],
+  "button": "SAVE this post",
+  "button2": "& follow @phd.route_ for weekly guides"
+ }
+]
