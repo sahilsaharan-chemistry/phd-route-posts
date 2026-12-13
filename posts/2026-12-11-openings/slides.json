@@ -1,0 +1,9 @@
+[
+ {"type": "cover", "kicker": "Fresh this week", "big": "PhD\nOPENINGS", "line": "Verified positions, one field per slide", "tab": ["Dec 9 – Dec 11", "Swipe to see all"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CHEMICAL\nBIOLOGY", "lines": ["Prof. Daniel Wüstner", "Univ. of Southern Denmark, Denmark", "Topic: New antifungal polyene macrolides"], "tab": ["Deadline", "15 December 2026"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "PHYSICAL\nCHEMISTRY", "lines": ["Dr Ute Resch-Genger", "BAM Berlin, Germany", "Topic: NIR/SWIR luminescent materials"], "tab": ["Deadline", "17 December 2026"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "SUPRAMOLECULAR\nCHEMISTRY", "lines": ["Prof. Harry Anderson", "University of Oxford, UK", "Topic: New molecular carbon allotropes"], "tab": ["Deadline", "6 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "BIOPHYSICAL\nCHEMISTRY", "lines": ["Prof. Magnus Andersson", "Umeå University, Sweden", "Topic: Cryo-EM of membrane ion transporters"], "tab": ["Deadline", "10 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "MATERIALS\nCHEMISTRY", "lines": ["Dr Dominik Farka", "Univ. of South Bohemia, Czechia", "Topic: Self-assembled monolayers for OLEDs"], "tab": ["Deadline", "Open until filled"]},
+ {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "Tag a friend who is applying", "tab": ["Follow @phd.route_", "New openings every Tue & Fri"]}
+]
