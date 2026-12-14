@@ -1,0 +1,180 @@
+<title>phd.route_ approvals</title>
+<meta name="claude:search" content="An approvals desk for the @phd.route_ Instagram account. It lists each week's batch of posts and reels and each PhD openings sheet, with previews, and the owner approves items or asks for changes with one click. It looks like a tidy review queue with status chips and a tally strip at the top.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a review queue for one person
+   IDEA an editor's approval desk: proofs laid out per issue, stamped approved or sent back
+   PICTURE tally strip of every item by status, then the proofs themselves
+   COLOUR white ground, ink, ultramarine lead, green approved, amber pending, red change
+   TYPE Spectral 600 titles + Inter
+   LAYOUT tabs for the two desks; batch header with one big action; item rows with preview beside text; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d5a66,#a4a2b4);--line:light-dark(#e4e2ea,#2a2b3c);--card:light-dark(#fafafc,#151627);--blue:light-dark(#1d2bd8,#8d96ff);--ok:light-dark(#0f7a43,#5fd39a);--wait:light-dark(#a35f00,#f2b64c);--chg:light-dark(#c0262d,#ff8a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font:600 clamp(32px,4.4vw,46px)/1.05 Spectral,Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+h2{font:600 26px/1.15 Spectral,Georgia,serif;margin:0}
+.lede{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-bottom:20px}
+.t{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.t b{display:block;font:600 34px/1.1 Spectral,Georgia,serif;font-variant-numeric:tabular-nums}
+.t span{color:var(--mute);font-size:14px}
+.t.wait b{color:var(--wait)}.t.ok b{color:var(--ok)}.t.chg b{color:var(--chg)}
+.bar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--line);margin-bottom:26px}
+.bar i{display:block;height:100%}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:18px}
+.tabs button{font:600 15px Inter,sans-serif;border:0;background:none;color:var(--mute);padding:10px 14px;border-bottom:3px solid transparent;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--blue)}
+.tabs .n{font-weight:500;color:var(--wait);margin-left:6px}
+.batch{border:1px solid var(--line);border-radius:14px;margin-bottom:22px;overflow:hidden}
+.bh{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:16px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+.bh p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.btn{font:600 14px Inter,sans-serif;border-radius:9px;padding:10px 14px;min-height:42px;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.item{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:14px 18px;padding:16px 18px;border-top:1px solid var(--line);align-items:start}
+.item:first-of-type{border-top:0}
+.prev{width:150px;aspect-ratio:4/5;border-radius:8px;background:var(--line);overflow:hidden;display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center}
+.prev img,.prev video{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.when{font-size:14px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.topic{font-weight:600;margin:2px 0 4px}
+.meta{font-size:14px;color:var(--mute)}
+.meta a{color:var(--blue)}
+.note{font-size:14px;margin-top:6px;padding:8px 10px;border-left:3px solid var(--chg);background:color-mix(in srgb,var(--chg) 8%,transparent)}
+.chip{display:inline-block;font:600 12px Inter,sans-serif;padding:3px 9px;border-radius:99px;margin-left:8px;vertical-align:2px}
+.chip.pending{background:color-mix(in srgb,var(--wait) 16%,transparent);color:var(--wait)}
+.chip.approved,.chip.published{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
+.chip.change{background:color-mix(in srgb,var(--chg) 16%,transparent);color:var(--chg)}
+.acts{display:flex;flex-direction:column;gap:8px;min-width:150px}
+.acts textarea{font:16px Inter,sans-serif;width:100%;min-height:70px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:28px 20px;color:var(--mute)}
+.empty b{color:var(--ink)}
+.status{font-size:14px;color:var(--mute);margin:-8px 0 18px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,560px)}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img,dialog video{width:100%;max-height:86vh;object-fit:contain;border-radius:8px;background:#000}
+@media(max-width:700px){.item{grid-template-columns:96px minmax(0,1fr)}.prev{width:96px}.acts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;min-width:0}.acts .btn{flex:1}}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>Approvals</h1>
+  <p class="lede">Everything waiting for your yes before it goes on @phd.route_. Approve here or in the chat; nothing is published until it shows approved.</p>
+  <div class="tally" id="tally">
+    <div class="t wait"><b id="cWait">–</b><span>waiting for you</span></div>
+    <div class="t chg"><b id="cChg">–</b><span>changes requested</span></div>
+    <div class="t ok"><b id="cOk">–</b><span>approved or live</span></div>
+  </div>
+  <div class="bar" id="bar" aria-hidden="true"></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-weekly" aria-selected="true" data-s="weekly">Sunday batch<span class="n" id="nWeekly"></span></button>
+    <button role="tab" id="tab-openings" aria-selected="false" data-s="openings">PhD openings sheet<span class="n" id="nOpen"></span></button>
+  </div>
+  <p class="status" id="status">Loading approvals…</p>
+  <div id="list"></div>
+</div></div>
+<dialog id="zoom"></dialog>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+let items = [], batches = {}, tab = "weekly", owner = false, db = null, busy = new Set();
+const KIND = {carousel:"Carousel", reel:"Reel", sheet:"Sheet row"};
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => (typeof u === "string" && (u.startsWith("https://") || u.startsWith("/_blob/"))) ? u : "";
+const fmtDate = d => { if (!d) return ""; const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd).toLocaleDateString(undefined,{weekday:"short", day:"numeric", month:"short"}); };
+const ok = s => s === "approved" || s === "published";
+
+function render(){
+  const w = items.filter(i => i.status === "pending").length, c = items.filter(i => i.status === "change").length, a = items.filter(i => ok(i.status)).length;
+  $("#cWait").textContent = w; $("#cChg").textContent = c; $("#cOk").textContent = a;
+  const tot = Math.max(1, w + c + a);
+  $("#bar").innerHTML = `<i style="width:${a/tot*100}%;background:var(--ok)"></i><i style="width:${c/tot*100}%;background:var(--chg)"></i><i style="width:${w/tot*100}%;background:var(--wait)"></i>`;
+  const pend = s => items.filter(i => i.section === s && i.status === "pending").length;
+  $("#nWeekly").textContent = pend("weekly") ? pend("weekly") + " waiting" : "";
+  $("#nOpen").textContent = pend("openings") ? pend("openings") + " waiting" : "";
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.s === tab));
+  const mine = items.filter(i => i.section === tab);
+  const ids = [...new Set(mine.map(i => i.batch))].sort().reverse();
+  if (!ids.length){
+    $("#list").innerHTML = tab === "weekly"
+      ? `<div class="empty"><b>No weekly batch yet.</b> Every Sunday afternoon the next week's posts and reels appear here.</div>`
+      : `<div class="empty"><b>No openings sheet waiting.</b> New PhD openings are collected every Tuesday and Friday, and the Scout list every 3 days. Each row lands here with its posting link for you to approve.</div>`;
+    return;
+  }
+  $("#list").innerHTML = ids.map(id => {
+    const b = batches[id] || {}, rows = mine.filter(i => i.batch === id).sort((x,y) => (x.order||0)-(y.order||0));
+    const waiting = rows.filter(r => r.status === "pending").length;
+    return `<section class="batch"><div class="bh"><div><h2>${esc(b.title || id)}</h2><p>${esc(b.note || "")} ${rows.length} items · ${waiting} waiting</p></div>
+      ${owner && waiting ? `<button class="btn primary" data-all="${esc(id)}">Approve all ${waiting} waiting</button>` : ""}</div>
+      ${rows.map(row).join("")}</section>`;
+  }).join("");
+}
+
+function row(i){
+  const u = safeUrl(i.preview), link = safeUrl(i.link);
+  const prev = !u ? `<div class="prev">no preview</div>` : i.previewType === "video"
+    ? `<div class="prev"><video src="${esc(u)}" muted playsinline preload="metadata" data-zoom="${esc(u)}" data-v="1"></video></div>`
+    : `<div class="prev"><img src="${esc(u)}" alt="" loading="lazy" data-zoom="${esc(u)}"></div>`;
+  const st = i.status === "change" ? "change" : i.status;
+  const label = {pending:"waiting", approved:"approved", published:"live", change:"change asked"}[st] || st;
+  const dis = busy.has(i.id) ? "disabled" : "";
+  const acts = !owner || ok(i.status) ? "" : `<div class="acts">
+      ${i.status !== "approved" ? `<button class="btn primary" data-ok="${esc(i.id)}" ${dis}>Approve</button>` : ""}
+      <textarea id="note-${esc(i.id)}" placeholder="What should change?" aria-label="Change request for ${esc(i.topic)}"></textarea>
+      <button class="btn" data-chg="${esc(i.id)}" ${dis}>Request change</button></div>`;
+  return `<div class="item">${prev}<div>
+      <div class="when">${esc(fmtDate(i.date))}${i.time ? " · " + esc(i.time) + " ET" : ""} · ${esc(KIND[i.kind] || i.kind || "")}<span class="chip ${esc(st)}">${esc(label)}</span></div>
+      <div class="topic">${esc(i.topic)}</div>
+      ${i.detail ? `<div class="meta">${esc(i.detail)}</div>` : ""}
+      ${link ? `<div class="meta"><a href="${esc(link)}" target="_blank" rel="noopener">Open original posting</a></div>` : ""}
+      ${i.note ? `<div class="note">${esc(i.note)}</div>` : ""}
+    </div>${acts}</div>`;
+}
+
+async function decide(ids, status, note){
+  if (!db) return;
+  for (const id of ids){
+    busy.add(id); render();
+    try { await db.doc("items/" + id).update({status, note: note || "", decidedAt: new Date().toISOString()}); }
+    catch(e){ $("#status").textContent = "Could not save that: " + (e && e.code || "error") + ". You can also reply in the chat."; }
+    busy.delete(id);
+  }
+  render();
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button,[data-zoom]"); if (!t) return;
+  if (t.dataset.s){ tab = t.dataset.s; render(); return; }
+  if (t.dataset.ok) return decide([t.dataset.ok], "approved");
+  if (t.dataset.chg){ const v = (document.getElementById("note-" + t.dataset.chg)?.value || "").trim(); if (!v){ document.getElementById("note-" + t.dataset.chg)?.focus(); return; } return decide([t.dataset.chg], "change", v); }
+  if (t.dataset.all){ const ids = items.filter(i => i.batch === t.dataset.all && i.section === tab && i.status === "pending").map(i => i.id); return decide(ids, "approved"); }
+  if (t.dataset.zoom){ const u = safeUrl(t.dataset.zoom), d = $("#zoom"); if (!u) return;
+    d.innerHTML = t.dataset.v ? `<video src="${esc(u)}" controls autoplay playsinline></video>` : `<img src="${esc(u)}" alt="">`;
+    d.showModal(); }
+});
+$("#zoom").addEventListener("click", e => { if (e.target.id === "zoom"){ e.target.close(); e.target.innerHTML = ""; } });
+
+(async () => {
+  const timer = setTimeout(() => { if (!items.length) $("#status").textContent = "Still connecting… if this stays, open the page again."; }, 10000);
+  try {
+    const user = await window.claude?.use?.("user");
+    owner = (await user?.isOwner()) ?? false;
+    db = await window.claude?.use?.("db");
+    if (!db){ clearTimeout(timer); $("#status").textContent = "Sign in to see approvals."; render(); return; }
+    db.collection("batches").onSnapshot(s => { batches = {}; s.docs.forEach(d => batches[d.id] = d.data()); render(); }, () => {});
+    db.collection("items").onSnapshot(s => {
+      clearTimeout(timer);
+      items = s.docs.map(d => ({id: d.id, ...d.data()}));
+      $("#status").textContent = owner ? "Your clicks save instantly; Claude picks them up at the next job run." : "View only: only the account owner can approve.";
+      render();
+    }, e => { clearTimeout(timer); $("#status").textContent = "Could not load approvals (" + (e && e.code || "error") + ")."; });
+  } catch(e){ clearTimeout(timer); $("#status").textContent = "Could not load approvals."; }
+})();
+render();
+}
+</script>
