@@ -1,0 +1,85 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN THE USA",
+   "say": "Most US chemistry PhDs are fully funded. Here's what you actually get.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "FULLY",
+     "FUNDED?"
+    ],
+    "tag": "WHAT YOU REALLY GET",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "THE PACKAGE",
+   "say": "Usually: tuition waived, a monthly stipend, and health insurance.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Tuition waived",
+     "Monthly stipend",
+     "Health insurance"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "TA OR RA?",
+   "say": "Year one, you often teach. Later, your advisor's grants pay you to do research.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "TA",
+     "items": [
+      "Teach labs or classes",
+      "About 20 h a week",
+      "Common in year 1"
+     ]
+    },
+    "right": {
+     "head": "RA",
+     "items": [
+      "Paid from your advisor's grants",
+      "Your own research",
+      "Usually after year 1"
+     ]
+    },
+    "lcolor": "blue"
+   }
+  },
+  {
+   "kw": "THE BEST: FELLOWSHIPS",
+   "say": "A fellowship pays you with no teaching, so you can focus on research.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Stipend with no TA or RA duties",
+     "More time for research",
+     "Looks great on your CV"
+    ],
+    "color": "orange"
+   }
+  },
+  {
+   "kw": "DON'T RUSH TO SAY YES",
+   "say": "And at participating schools, you can wait until April 15 to accept. Save this and follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "APR 15",
+    "label": "reply date for funding offers",
+    "sub": "at universities that signed the April 15 Resolution",
+    "color": "blue",
+    "count": false
+   }
+  }
+ ],
+ "respell": {
+  "TA": "T A",
+  "RA": "R A",
+  "April 15": "April fifteenth"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "scenes": [
+  {
+   "kw": "SUBMITTED. NOW WHAT?",
+   "say": "Applications in? Here are 5 things to do over the holidays while you wait.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "5 THINGS",
+     "TO DO NOW"
+    ],
+    "tag": "OVER THE HOLIDAYS",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "1. CHECK EVERY PORTAL",
+   "say": "One: check every portal. Did all your letters and transcripts arrive?",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "All letters received?",
+     "Transcripts + scores in?",
+     "Fix missing items fast"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "2. PREP FOR INTERVIEWS",
+   "say": "Two: prep a two-minute research story and three questions per professor.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Your 2-minute research story",
+     "3 questions per professor",
+     "Read their recent papers"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "3. TRACK EVERYTHING",
+   "say": "Three: track every program, its status and reply dates in one sheet.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Program + status",
+     "Interview dates",
+     "Offer reply dates"
+    ],
+    "color": "orange"
+   }
+  },
+  {
+   "kw": "4. KEEP DOING RESEARCH",
+   "say": "Four: keep doing research. A real new result is worth an update email.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Finish that project",
+     "New paper or poster? Update your CV",
+     "Email updates only if they matter"
+    ],
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "5. LOOK AFTER YOU",
+   "say": "Five: look after yourself. Waiting is the hard part. Save this and follow P H D route!",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "BREATHE."
+    ],
+    "tag": "WAITING IS THE HARD PART",
+    "color": "mint",
+    "mascot": true
+   }
+  }
+ ],
+ "respell": {}
+}

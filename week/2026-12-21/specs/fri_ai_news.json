@@ -1,0 +1,85 @@
+{
+ "scenes": [
+  {
+   "kw": "AI FOUND A SUPERCONDUCTOR",
+   "say": "An AI said this material would superconduct at 2.93 kelvin. The lab measured 2.98.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "AI SAID",
+     "items": [
+      "2.93 K"
+     ]
+    },
+    "right": {
+     "head": "LAB GOT",
+     "items": [
+      "2.98 K"
+     ]
+    },
+    "lcolor": "violet",
+    "rcolor": "green",
+    "big": true
+   }
+  },
+  {
+   "kw": "THE CLUE",
+   "say": "Cornell's model found one big clue: the electron affinity gap between neighbouring atoms.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Reads each atom's neighbours",
+     "Top clue: electron-affinity difference",
+     "Gives a prediction + uncertainty"
+    ],
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "THE SCALE",
+   "say": "It screened 185,000 structures and flagged over 1,000 new candidates.",
+   "vis": {
+    "kind": "stat",
+    "value": "1,000+",
+    "label": "new candidates above 10 K",
+    "sub": "from about 185,000 structures screened",
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "A NEW FAMILY",
+   "say": "Its pick, PtPb3Bi, opened a new family of superconductors.",
+   "vis": {
+    "kind": "card",
+    "head": "Nature Materials · Dec 2026",
+    "title": "PtPb₃Bi: a new superconductor family found with AI",
+    "lines": [
+     "Cornell, with MIT, Princeton + Penn",
+     "Peer-reviewed"
+    ],
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "AI PICKS, LAB CHECKS",
+   "say": "Would you trust AI to pick your next material? Follow P H D route for AI news every Friday!",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "AI PICKS.",
+     "LAB CHECKS."
+    ],
+    "tag": "AI IN CHEMISTRY",
+    "color": "violet",
+    "mascot": true
+   }
+  }
+ ],
+ "respell": {
+  "2.93": "two point nine three",
+  "2.98": "two point nine eight",
+  "185,000": "a hundred and eighty-five thousand",
+  "1,000": "a thousand",
+  "PtPb3Bi": "P T, P B 3, B I"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN CANADA",
+   "say": "PhD in Canada? Many programs want a supervisor before you apply.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "FIND A",
+     "SUPERVISOR"
+    ],
+    "tag": "BEFORE YOU APPLY",
+    "color": "coral",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "WHY FIRST?",
+   "say": "At UBC, McGill and Alberta, many programs expect early contact.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "UBC: you might need one before applying",
+     "McGill: some departments expect contact first",
+     "Alberta: may be required before a decision"
+    ],
+    "color": "coral",
+    "size": 40
+   }
+  },
+  {
+   "kw": "THE EMAIL",
+   "say": "Name their papers, the program, your best project. Attach your CV.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Name 1–2 of their papers",
+     "Say which program",
+     "Your best project in 2 lines",
+     "Attach CV + transcript"
+    ],
+    "color": "mint"
+   }
+  },
+  {
+   "kw": "NO REPLY?",
+   "say": "No reply? Follow up once after two weeks, then move on.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "DAY 0",
+      "what": "Send one tailored email"
+     },
+     {
+      "when": "~2 WEEKS",
+      "what": "One polite follow-up"
+     },
+     {
+      "when": "THEN",
+      "what": "Move on to the next lab"
+     }
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "THE FUNDING",
+   "say": "And UBC now guarantees PhD students at least 40,000 dollars a year. Save this and follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "$40,000",
+    "label": "UBC minimum PhD funding a year",
+    "sub": "Canadian dollars, first 4 years, from Sept 2026",
+    "color": "coral"
+   }
+  }
+ ],
+ "respell": {
+  "UBC": "U B C",
+  "40,000": "forty thousand"
+ }
+}

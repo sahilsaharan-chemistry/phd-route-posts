@@ -1,0 +1,82 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN GERMANY",
+   "say": "A PhD in Germany usually means zero tuition. Here are two ways in.",
+   "vis": {
+    "kind": "stat",
+    "value": "€0",
+    "label": "tuition at most public universities",
+    "sub": "for PhD students",
+    "color": "green",
+    "count": false
+   }
+  },
+  {
+   "kw": "ROUTE 1: INDIVIDUAL",
+   "say": "Route one: find a professor to supervise you, and shape your own topic.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Find a professor to supervise you",
+     "Shape your own topic",
+     "Usually 3 to 5 years"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "ROUTE 2: STRUCTURED",
+   "say": "Route two: join a structured graduate school with a cohort, usually for three years.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Apply to a graduate school",
+     "Start with a cohort",
+     "Most last about 3 years"
+    ],
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "HOW YOU GET PAID",
+   "say": "Most chemistry PhDs are paid jobs, often a part-time E13 contract. Or try a DAAD scholarship.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "JOB",
+     "items": [
+      "TV-L E13 contract",
+      "Often 65% part-time",
+      "Typically 3 years"
+     ]
+    },
+    "right": {
+     "head": "SCHOLARSHIP",
+     "items": [
+      "DAAD is the biggest provider",
+      "Check each call's rules"
+     ]
+    },
+    "lcolor": "blue"
+   }
+  },
+  {
+   "kw": "YOU STILL PAY THIS",
+   "say": "You'll still pay a semester fee, about 70 to 330 euros. Save this and follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "€70–330",
+    "label": "semester contribution",
+    "sub": "per semester, varies by university",
+    "color": "orange",
+    "count": false
+   }
+  }
+ ],
+ "respell": {
+  "E13": "E thirteen",
+  "DAAD": "D A A D",
+  "330": "three hundred and thirty"
+ }
+}

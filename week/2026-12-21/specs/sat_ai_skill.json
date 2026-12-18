@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "kw": "AI SKILL OF THE WEEK",
+   "say": "Holiday break? Use it to rehearse your PhD interviews with AI.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "MOCK",
+     "INTERVIEW"
+    ],
+    "tag": "WITH AI, IN 3 STEPS",
+    "color": "blue",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "STEP 1: CONTEXT",
+   "say": "Paste the program and your research summary. Ask for one question at a time.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Paste the program + lab description",
+     "Paste your research summary",
+     "Ask: one question at a time"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "STEP 2: SAY IT OUT LOUD",
+   "say": "Answer out loud, with a timer. Ask for harder follow-ups.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Speak, don't type",
+     "2-minute timer",
+     "Ask for tougher follow-ups"
+    ],
+    "color": "orange"
+   }
+  },
+  {
+   "kw": "STEP 3: FEEDBACK",
+   "say": "Then ask: was I clear, and did I say what I did?",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Was my answer clear?",
+     "Did I say what I did?",
+     "What jargon can I cut?"
+    ],
+    "color": "mint"
+   }
+  },
+  {
+   "kw": "THE RULES",
+   "say": "Never memorise AI scripts or paste unpublished data. Save this and follow P H D route!",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "DON'T",
+     "items": [
+      "Memorise AI scripts",
+      "Paste unpublished data"
+     ]
+    },
+    "right": {
+     "head": "DO",
+     "items": [
+      "Practise in your own words",
+      "Check lab facts yourself"
+     ]
+    }
+   }
+  }
+ ],
+ "respell": {}
+}

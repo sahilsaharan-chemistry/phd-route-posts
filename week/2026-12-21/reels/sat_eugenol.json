@@ -1,0 +1,43 @@
+{
+ "molecule": "COc1cc(CC=C)ccc1O",
+ "kicker": "SPICE CHEMISTRY",
+ "title": "EUGENOL",
+ "subtitle": "C₁₀H₁₂O₂ · the smell of cloves",
+ "facts": [
+  "Most of clove oil is eugenol",
+  "Dentists use it in temporary fillings",
+  "Also in nutmeg, basil and bay leaf"
+ ],
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Mulled wine and the dentist smell the same. Here's why."
+  },
+  {
+   "t": 4.0,
+   "text": "Meet eugenol, the main aroma molecule in cloves."
+  },
+  {
+   "t": 7.8,
+   "text": "Dentists mix it with zinc oxide for soothing temporary fillings."
+  },
+  {
+   "t": 12.4,
+   "text": "You'll also find it in nutmeg, basil and bay leaf."
+  },
+  {
+   "t": 16.8,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "respell": {
+  "P H D route": "P H D route",
+  "eugenol": "YOO-jen-ol"
+ },
+ "zoom": 1.45,
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light"
+}

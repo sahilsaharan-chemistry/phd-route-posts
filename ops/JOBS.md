@@ -14,6 +14,17 @@ re-schedules its own next run. Turn the paused tasks back on only if the owner a
 | Daily subject PhD-opening reel (Template 3 look, 1 position) | trig_01Tu2896MPF3Vt5gxvrqp236 | daily 17:13 | +1 day |
 | Sunday weekly batch | trig_01NaQZMQbbXrMMuvn9uswEEg | Sun 15:23 | +7 days |
 
+## ALL POSTS ARE REELS from 2026-12-21 (owner's request, 2026-12-17)
+The owner asked for every post in reel format (Dec 2026 analytics: reels 56-1,332 views each, carousels 0-10).
+- Rows at 08:17 (Paper of the Week) and 09:41 (daily post) now have kind "reel". Their publish jobs keep their
+  times but publish like the reel jobs: video = week/<week-folder>/reels/<key>.mp4, caption = captions.json[<key>],
+  raw.githubusercontent.com URL pinned to the full commit hash, Windsor.ai create_video_post (instagram,
+  account 17841430976833587) as a normal reel. If a row's kind is "carousel" (older weeks), publish it as before.
+- Weekly batch: make the 08:17 and 09:41 items as info reels with templates/reel_info.py (spec JSON in
+  week/<Monday>/specs/<key>.json, see that script's docstring), plus the usual 3D and fun-fact reels. No carousels.
+- Seasonal decor: export REEL_THEME=christmas before rendering adds twinkling string lights to every reel
+  (used for the week of Dec 21; drop it after the holidays unless the owner wants it kept).
+
 ## How to run a job in this chat
 1. Read the paused task's stored prompt (mcp__claude-code-remote__list_triggers, enabled=false) and follow it,
    with these overrides:

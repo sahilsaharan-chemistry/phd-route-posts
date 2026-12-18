@@ -1,0 +1,78 @@
+{
+ "scenes": [
+  {
+   "kw": "PAPER OF THE WEEK",
+   "say": "This plastic just got up to 90 times stickier.",
+   "vis": {
+    "kind": "stat",
+    "value": "90×",
+    "label": "stickier polyethylene",
+    "sub": "Nature, December 2026",
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "THE PROBLEM",
+   "say": "Polyethylene is everywhere, but glue and paint slide right off it.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Bags, bottles, films",
+     "Surface is only C–H bonds",
+     "Glue and paint won't grip"
+    ],
+    "color": "coral"
+   }
+  },
+  {
+   "kw": "THE FIX: AN IRON CATALYST",
+   "say": "Berkeley chemists used an iron catalyst to put ketone groups on its surface.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "BEFORE",
+     "items": [
+      "C–H bonds",
+      "Oily surface",
+      "Nothing sticks"
+     ]
+    },
+    "right": {
+     "head": "AFTER",
+     "items": [
+      "C=O ketones",
+      "Polar surface",
+      "Glue grips"
+     ]
+    }
+   }
+  },
+  {
+   "kw": "UP TO 90× STICKIER",
+   "say": "Only the surface changes, and it grips glass, steel and nylon up to 90 times better.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Only the surface changes",
+     "Up to 90× better grip on glass, steel, nylon",
+     "Over 4× better than other treatments"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "WHY IT MATTERS",
+   "say": "That could make plastics easier to recycle. Follow P H D route for a paper every Monday!",
+   "vis": {
+    "kind": "card",
+    "head": "Nature · 2026",
+    "title": "Selective catalytic oxidation of polyethylene surfaces",
+    "lines": [
+     "Woroch et al. · Hartwig group",
+     "Berkeley Lab + UC Berkeley"
+    ]
+   }
+  }
+ ],
+ "respell": {}
+}

@@ -1,0 +1,43 @@
+{
+ "molecule": "Cn1cnc2c1c(=O)[nH]c(=O)n2C",
+ "kicker": "KEEP CHOCOLATE FROM DOGS",
+ "title": "THEOBROMINE",
+ "subtitle": "C₇H₈N₄O₂ · the chocolate molecule",
+ "facts": [
+  "Caffeine's cousin: one methyl group less",
+  "Dogs clear it slowly: half-life ~17.5 h",
+  "Dark chocolate has far more than milk"
+ ],
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Why is chocolate dangerous for dogs? This molecule."
+  },
+  {
+   "t": 3.8,
+   "text": "Theobromine is caffeine's cousin, with one less methyl group."
+  },
+  {
+   "t": 8.2,
+   "text": "Dogs break it down very slowly, so it builds up in their body."
+  },
+  {
+   "t": 12.6,
+   "text": "And dark chocolate has far more of it than milk chocolate."
+  },
+  {
+   "t": 16.8,
+   "text": "Share this with a dog owner!"
+  }
+ ],
+ "respell": {
+  "P H D route": "P H D route",
+  "Theobromine": "Theo-BRO-meen"
+ },
+ "zoom": 1.35,
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light"
+}

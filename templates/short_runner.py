@@ -14,6 +14,34 @@ from reel_short_ice import background, keyword, caption, end_strip, ease, font, 
 from reel_explainer_ice import build_audio  # noqa: E402
 
 
+XMAS = [(220, 40, 50), (30, 150, 80), (250, 190, 30), (40, 120, 230), (240, 120, 30)]
+
+
+def christmas_lights(img, tg):
+    """Seasonal decor (REEL_THEME=christmas): twinkling string lights across the top + small holly by the handle."""
+    import math
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    pts = []
+    for i in range(61):
+        x = -20 + i * (W + 40) / 60
+        u = (i % 20) / 20
+        pts.append((x, 40 + 70 * math.sin(math.pi * u)))
+    d.line(pts, fill=(40, 70, 50, 255), width=5)
+    for k in range(1, 60, 4):
+        x, y = pts[k]
+        c = XMAS[(k // 4) % len(XMAS)]
+        on = 0.55 + 0.45 * math.sin(tg * 4 + k * 1.7)
+        d.ellipse([x - 34, y - 16, x + 34, y + 54], fill=c + (int(70 * on),))
+        d.rounded_rectangle([x - 7, y, x + 7, y + 12], 3, fill=(90, 100, 90, 255))
+        d.ellipse([x - 13, y + 8, x + 13, y + 42], fill=tuple(int(v * (0.7 + 0.3 * on)) for v in c) + (255,))
+        d.ellipse([x - 6, y + 13, x + 1, y + 22], fill=(255, 255, 255, int(160 * on)))
+    img.alpha_composite(lay)
+
+
+DECOR = christmas_lights if os.environ.get("REEL_THEME") == "christmas" else None
+
+
 def run(SCENES, S, out_path, preview=None, respell=None, loop_len=1.4):
     lines = []
     for s in SCENES:
@@ -38,6 +66,8 @@ def run(SCENES, S, out_path, preview=None, respell=None, loop_len=1.4):
 
     def frame(tg):
         img = bg.copy()
+        if DECOR:
+            DECOR(img, tg)
         if has_loop and tg >= acc:
             t = tg - acc
             lay = Image.new("RGBA", img.size, (0, 0, 0, 0))

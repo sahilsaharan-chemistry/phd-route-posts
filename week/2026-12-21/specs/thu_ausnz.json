@@ -1,0 +1,74 @@
+{
+ "scenes": [
+  {
+   "kw": "A CHRISTMAS GIFT: A PAID PhD",
+   "say": "In Australia, a PhD scholarship pays at least 34,315 dollars a year.",
+   "vis": {
+    "kind": "stat",
+    "value": "A$34,315",
+    "label": "minimum RTP stipend, 2026",
+    "sub": "per year, full-time study",
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "WHAT RTP COVERS",
+   "say": "The RTP can cover tuition, a stipend and allowances, even for international students.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Tuition fees",
+     "A living stipend",
+     "Extra allowances",
+     "Open to international students"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "MANY PAY MORE",
+   "say": "Many universities pay more than the minimum, so compare.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Sydney: A$42,754",
+     "Melbourne: A$39,500",
+     "UNSW: A$39,206",
+     "UQ: A$37,500"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "NEW ZEALAND",
+   "say": "In New Zealand, international PhD students pay domestic fees.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Domestic tuition fees",
+     "Kids join state schools as locals",
+     "No limit on work hours",
+     "Partner can get an open work visa"
+    ],
+    "color": "mint",
+    "size": 40
+   }
+  },
+  {
+   "kw": "NZ SCHOLARSHIPS",
+   "say": "And Auckland's scholarship pays 35,468 dollars a year, plus fees. Save this and follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "NZ$35,468",
+    "label": "Auckland Doctoral Scholarship",
+    "sub": "per year in 2026, plus tuition fees",
+    "color": "violet"
+   }
+  }
+ ],
+ "respell": {
+  "34,315": "thirty-four thousand, three hundred and fifteen",
+  "35,468": "thirty-five thousand, four hundred and sixty-eight",
+  "RTP": "R T P"
+ }
+}

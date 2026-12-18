@@ -22,3 +22,10 @@ panel (`stats`, `timeline`, `checklist`, `compare`), four icon cards and a mint 
 Cover: heavy headline with blue band + mascot at a desk with labelled books. CTA: icon rows,
 mascot, navy "SAVE this post" pill. No website links or screenshots. Example: `examples/template6.json`.
 Template 1 stays for Sunday application-skills posts (and Fri/Sat AI posts).
+
+## From 2026-12-21: every post is a reel (owner's request)
+**Info reel** (`reel_info.py`): admissions guides, Paper of the Week, AI news/skills and application tips as native
+9:16 kinetic-text reels in the fun-fact style (cream grid, Anton keyword, subtitle pill, Kokoro voice, -16 LUFS,
+loops to the opening). Spec JSON = scenes of {kw, say, vis}; visuals: title, stat, list, compare (with "big"), steps, card.
+Scene 1 starts mid-animation so frame 1 (the thumbnail) already shows the hook. Aim for 25-35 s, 5-6 scenes, <=15 words per line.
+`REEL_THEME=christmas` adds twinkling string lights to info, fun-fact and 3D reels.

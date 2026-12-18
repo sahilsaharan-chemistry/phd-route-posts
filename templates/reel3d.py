@@ -404,6 +404,12 @@ def text_layer(spec, t, total):
 
 def render_frame(bg, atoms, bonds, t, total, spec, particles):
     img = bg.copy()
+    if LIGHT and os.environ.get("REEL_THEME") == "christmas":  # seasonal string lights (same as short reels)
+        from short_runner import christmas_lights
+        mode = img.mode
+        img = img.convert("RGBA")
+        christmas_lights(img, t)
+        img = img.convert(mode)
     d = ImageDraw.Draw(img)
     for (px, py, ps, sp) in (particles if not LIGHT else []):  # drifting particles
         yy = (py - t * sp * 40) % H

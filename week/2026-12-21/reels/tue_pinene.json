@@ -1,0 +1,43 @@
+{
+ "molecule": "CC1=CCC2CC1C2(C)C",
+ "kicker": "CHRISTMAS TREE CHEMISTRY",
+ "title": "ALPHA-PINENE",
+ "subtitle": "C₁₀H₁₆ · the scent of pine",
+ "facts": [
+  "One of the main molecules in pine scent",
+  "Main part of turpentine",
+  "Also found in rosemary"
+ ],
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "That Christmas tree smell? Meet alpha-pinene."
+  },
+  {
+   "t": 3.6,
+   "text": "It's one of the main molecules behind the scent of pine and fir."
+  },
+  {
+   "t": 8.2,
+   "text": "It's the main part of turpentine, and it's in rosemary too."
+  },
+  {
+   "t": 12.6,
+   "text": "Two rings, ten carbons, made by the tree itself."
+  },
+  {
+   "t": 16.8,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "respell": {
+  "P H D route": "P H D route",
+  "alpha-pinene": "alpha PIE-neen"
+ },
+ "zoom": 1.5,
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light"
+}
