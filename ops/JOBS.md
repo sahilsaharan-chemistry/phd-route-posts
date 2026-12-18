@@ -11,8 +11,7 @@ re-schedules its own next run. Turn the paused tasks back on only if the owner a
 | Daily carousel publish | trig_01VNY8SR15r1gN23J4G5WF5V | daily 09:41 | +1 day |
 | Fun-fact reel publish | trig_01U6Nun3RGMdRP9kVdckTww8 | Mon/Wed/Fri/Sun 12:37 | next of Mon/Wed/Fri/Sun |
 | 3D reel publish | trig_01351hcYyNniWpLSGLsr3i4T | Tue/Thu/Sat 13:07 | next of Tue/Thu/Sat |
-| PhD openings Excel sheet + T3 post | trig_01KcZmoGvjYNhjTkanm8297L | Tue/Fri 17:13 | next of Tue/Fri |
-| PhD openings (Scout list) every 3 days | trig_01SZpBZAUkn2uqvRXhq4grj5 | day-of-month 1,4,7,…,31 at 14:23 | next day-of-month ≡ 1 (mod 3) |
+| Daily subject PhD-opening reel (Template 3 look, 1 position) | trig_01Tu2896MPF3Vt5gxvrqp236 | daily 17:13 | +1 day |
 | Sunday weekly batch | trig_01NaQZMQbbXrMMuvn9uswEEg | Sun 15:23 | +7 days |
 
 ## How to run a job in this chat
@@ -43,3 +42,12 @@ re-schedules its own next run. Turn the paused tasks back on only if the owner a
 - New weekly batch / openings sheet: upload previews (contact sheet per carousel, reels as mp4; openings: one item
   per sheet row with `link` = posting URL, kind "sheet") with Artifact asset upload (files must be inside the repo),
   then write batch + items with one ArtifactData batch, status "pending".
+
+## Changes 2026-12-17 (owner's request)
+- Old openings jobs STOPPED (reminders disabled): Tue/Fri Excel sheet + T3 post, and Scout list every 3 days.
+  The Scout Google Sheet is stale (all rows from Dec 2025-Feb 2026).
+- New: one PhD-opening reel per day, a different subject each day (Mon Chemistry, Tue Biology, Wed Astronomy,
+  Thu Physics, Fri CS & AI, Sat Engineering, Sun Earth & Climate). One position per reel = soonest deadline.
+  Template: templates/reel_openings.py (Template 3 slides on a 1080x1920 page + voice + subtitles).
+  Queue: data/openings_reels.tsv. Each run publishes today's approved reel, then drafts tomorrow's.
+  Its reminder chain lives in session_01VvSix6kAsqY6a424Twdrtr (the chat where the owner set it up).
