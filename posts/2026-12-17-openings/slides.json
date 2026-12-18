@@ -1,0 +1,12 @@
+[
+ {"type": "cover", "kicker": "Fresh this week", "big": "PhD\nOPENINGS", "line": "Verified positions, one field per slide", "tab": ["December 2026", "Swipe to see all"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "MACHINE\nLEARNING", "lines": ["Dr Ekta Vats", "Uppsala University, Sweden", "Topic: Trustworthy multimodal AI for zebrafish"], "tab": ["Deadline", "4 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "NEURO-\nSCIENCE", "lines": ["Prof. Christian Henneberger", "University of Bonn, Germany", "Topic: How astrocytes shape synaptic signalling"], "tab": ["Deadline", "10 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CONDENSED\nMATTER PHYSICS", "lines": ["Dr Nicolas Ubrig", "Univ. of Southern Denmark, Denmark", "Topic: Quantum phases in 2D magnetic materials"], "tab": ["Deadline", "15 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "REGENERATIVE\nBIOLOGY", "lines": ["Prof. Barbara Treutlein", "ETH Zurich, Switzerland", "Topic: Genomics of nervous system regeneration"], "tab": ["Deadline", "15 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "MATHEMATICS", "lines": ["Prof. Kathlén Kohn", "KTH Stockholm, Sweden", "Topic: Algebraic geometry of neural networks"], "tab": ["Deadline", "15 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "EARTH\nSCIENCE", "lines": ["Prof. Kim Senger", "UNIS Svalbard, Norway", "Topic: Methane beneath Arctic glaciers and permafrost"], "tab": ["Deadline", "15 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "CLIMATE\nSCIENCE", "lines": ["Prof. Ali Torabi Haghighi", "University of Oulu, Finland", "Topic: Cascading climate risks in the Arctic"], "tab": ["Deadline", "20 January 2027"]},
+ {"type": "opening", "kicker": "New PhD opening", "big": "MECHANICAL\nENGINEERING", "lines": ["Prof. Magnus Ekh", "Chalmers University, Sweden", "Topic: ML to predict railway crossing wear"], "tab": ["Deadline", "31 January 2027"]},
+ {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "Tag a friend who is applying", "tab": ["Follow @phd.route_", "New openings every 3 days"]}
+]
