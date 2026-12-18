@@ -1,0 +1,10 @@
+{
+ "post_date": "2026-12-19", "day": "Sat", "next_subject": "Earth & Climate",
+ "subject": "Engineering", "subject_spoken": "engineering",
+ "field": "FLUID\nDYNAMICS",
+ "name": "Prof. Håkan Nilsson", "name_spoken": "Professor Hokan Nilsson",
+ "university": "Chalmers University", "country": "Sweden",
+ "topic": "Hydropower turbine CFD",
+ "about": "Simulating how cavitation erodes water turbines in renewable hydropower",
+ "deadline": "24 January 2027", "deadline_iso": "2027-01-24", "deadline_spoken": "January 24th"
+}

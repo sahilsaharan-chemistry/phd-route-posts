@@ -1,10 +1,10 @@
 {
  "post_date": "2026-12-18", "day": "Fri", "next_subject": "Engineering",
  "subject": "Computer Science & AI", "subject_spoken": "computer science and AI",
- "field": "MACHINE\nLEARNING",
- "name": "Dr Ekta Vats", "name_spoken": "Doctor Ekta Vats",
- "university": "Uppsala University", "country": "Sweden",
- "topic": "Vision-language AI",
- "about": "Building trustworthy AI that reads images and text together, to study zebrafish",
- "deadline": "4 January 2027", "deadline_iso": "2027-01-04", "deadline_spoken": "January 4th"
+ "field": "CYBER-\nSECURITY",
+ "name": "Dr Lilika Markatou", "name_spoken": "Doctor Lilika Markatou",
+ "university": "TU Delft", "country": "Netherlands",
+ "topic": "Privacy-enhancing tech",
+ "about": "Designing privacy tools and secure computation that protect data in the cloud",
+ "deadline": "15 January 2027", "deadline_iso": "2027-01-15", "deadline_spoken": "January 15th"
 }

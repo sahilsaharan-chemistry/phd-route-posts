@@ -120,7 +120,7 @@ def run(data, out_path, preview=None):
     total = acc + loop_len
     print("scene lengths", [round(x, 1) for x in scene_len], "total", round(total, 1))
     bases = [render_slide(s, i + 1).convert("RGBA") for i, s in enumerate(slides(data))]
-    subs = voice(data)
+    subs = voice({**data, "name_spoken": data["name"]})  # subtitles show the written name
 
     def zoomed(im, z):
         w, h = int(W / z), int(H / z)
