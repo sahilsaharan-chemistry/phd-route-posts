@@ -63,3 +63,9 @@ The owner asked for every post in reel format (Dec 2026 analytics: reels 56-1,33
   Template: templates/reel_openings.py (Template 3 slides on a 1080x1920 page + voice + subtitles).
   Queue: data/openings_reels.tsv. Each run publishes today's approved reel, then drafts tomorrow's.
   Its reminder chain lives in session_01VvSix6kAsqY6a424Twdrtr (the chat where the owner set it up).
+
+## Weekly approval (owner, 2026-12-18/19)
+- The owner approves the whole week ONCE, on Sunday. Daily openings-reel runs (17:13, chain in session_01VvSix6kAsqY6a424Twdrtr)
+  only publish rows marked "approved" and never ask. Week of Dec 21-27: all 7 openings reels made and approved on 2026-12-19.
+- TODO (must be done from the main chat, owner to ask there): add the 7 weekly openings reels (PART 2 of
+  trig_01Tu2896MPF3Vt5gxvrqp236) to the Sunday weekly batch reminder so they join the single Sunday approval.

@@ -1,0 +1,17 @@
+{
+ "post_date": "2026-12-25",
+ "day": "Fri",
+ "next_subject": "Engineering",
+ "subject": "Computer Science & AI",
+ "subject_spoken": "computer science and AI",
+ "field": "MACHINE\nLEARNING",
+ "name": "Dr Golnaz Taheri",
+ "name_spoken": "Doctor Golnaz Taheri",
+ "university": "KTH Stockholm",
+ "country": "Sweden",
+ "topic": "AI for cancer genomics",
+ "about": "Building graph-based AI to find the genes and pathways behind cancer relapse",
+ "deadline": "7 January 2027",
+ "deadline_iso": "2027-01-07",
+ "deadline_spoken": "January 7th"
+}
