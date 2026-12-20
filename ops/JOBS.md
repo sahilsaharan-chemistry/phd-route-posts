@@ -23,7 +23,8 @@ The owner asked for every post in reel format (Dec 2026 analytics: reels 56-1,33
 - Weekly batch: make the 08:17 and 09:41 items as info reels with templates/reel_info.py (spec JSON in
   week/<Monday>/specs/<key>.json, see that script's docstring), plus the usual 3D and fun-fact reels. No carousels.
 - Seasonal decor: export REEL_THEME=christmas before rendering adds twinkling string lights to every reel
-  (used for the week of Dec 21; drop it after the holidays unless the owner wants it kept).
+  Owner (2026-12-19): keep it ON for the week of Dec 21 AND the New Year week (Dec 28 - Jan 3); New Year hooks welcome.
+  Switch it off from the week of Jan 4, 2027 unless the owner asks to keep it.
 
 ## How to run a job in this chat
 1. Read the paused task's stored prompt (mcp__claude-code-remote__list_triggers, enabled=false) and follow it,
