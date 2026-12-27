@@ -1,0 +1,78 @@
+{
+ "scenes": [
+  {
+   "kw": "WHY CAN YOU SEE IT?",
+   "say": "Why can you see your breath on a cold day?",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "WINTER",
+     "BREATH"
+    ],
+    "tag": "A TINY CLOUD",
+    "color": "blue",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "WARM + MOIST",
+   "say": "Your breath is warm and full of water vapour, which is invisible.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Warm air from your lungs",
+     "Full of water vapour",
+     "Vapour is invisible"
+    ],
+    "color": "coral"
+   }
+  },
+  {
+   "kw": "COLD AIR HOLDS LESS",
+   "say": "Cold air can hold less water vapour. When your breath mixes with it, the vapour condenses.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Breathe",
+      "what": "Warm, moist air out"
+     },
+     {
+      "when": "Mix",
+      "what": "Cools in cold air"
+     },
+     {
+      "when": "Condense",
+      "what": "Tiny droplets form"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "IT'S A CLOUD",
+   "say": "Those tiny liquid droplets are what you see. It's a mini cloud, not steam.",
+   "vis": {
+    "kind": "stat",
+    "value": "Droplets",
+    "label": "not steam, not vapour",
+    "sub": "a short-lived cloud",
+    "color": "blue",
+    "count": false
+   }
+  },
+  {
+   "kw": "THEN IT'S GONE",
+   "say": "As it spreads out, the droplets evaporate again. Follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Breath spreads out",
+     "Droplets evaporate",
+     "The cloud disappears"
+    ],
+    "color": "mint"
+   }
+  }
+ ],
+ "respell": {}
+}

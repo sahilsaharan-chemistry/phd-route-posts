@@ -1,0 +1,82 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN AUSTRALIA",
+   "say": "A PhD in Australia works differently. Here's what to expect.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "HOW IT",
+     "WORKS"
+    ],
+    "tag": "AUSTRALIA",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "MOSTLY RESEARCH",
+   "say": "It's mostly research from day one, usually three to four years full time, with little formal coursework.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Research from day 1",
+     "3–4 years full time",
+     "Little formal coursework"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "2 EXAMINERS",
+   "say": "Your thesis goes to at least two external examiners. At ANU there's usually no oral defence.",
+   "vis": {
+    "kind": "stat",
+    "value": "2+",
+    "label": "external examiners read your thesis",
+    "sub": "no viva usually at ANU",
+    "color": "blue",
+    "count": false
+   }
+  },
+  {
+   "kw": "BUT MELBOURNE...",
+   "say": "But Melbourne now requires a viva for PhD students who started in 2025 or later.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "ANU",
+     "items": [
+      "Usually no viva",
+      "Thesis examined"
+     ]
+    },
+    "right": {
+     "head": "Melbourne",
+     "items": [
+      "Viva required",
+      "From 2025 starters"
+     ]
+    },
+    "lcolor": "coral"
+   }
+  },
+  {
+   "kw": "THESIS BY PAPERS",
+   "say": "Many universities also let you include your published papers in the thesis. Follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Thesis by publication",
+     "Include your published papers",
+     "Check your university's rules"
+    ],
+    "color": "orange"
+   }
+  }
+ ],
+ "respell": {
+  "ANU": "A N U",
+  "viva": "vye-va"
+ }
+}

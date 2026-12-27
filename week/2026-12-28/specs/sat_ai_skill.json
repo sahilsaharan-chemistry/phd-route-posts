@@ -1,0 +1,78 @@
+{
+ "scenes": [
+  {
+   "kw": "AI SKILLS",
+   "say": "New year, new applications. Build your PhD tracker with AI in ten minutes.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "2027 PhD",
+     "TRACKER"
+    ],
+    "tag": "BUILD IT WITH AI",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "THE COLUMNS",
+   "say": "Ask AI for a sheet with program, deadline, status, letters, fee and notes.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Program + professor",
+     "Deadline + status",
+     "Letters + fee + notes"
+    ],
+    "color": "green"
+   }
+  },
+  {
+   "kw": "ADD FORMULAS",
+   "say": "Then ask for a formula that counts the days left, and colours anything under two weeks red.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Days left",
+      "what": "Deadline minus today"
+     },
+     {
+      "when": "Red",
+      "what": "Under 14 days"
+     },
+     {
+      "when": "Sort",
+      "what": "Soonest first"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "CHECK IT",
+   "say": "Test it with one date you know. AI formulas can look right and still be wrong.",
+   "vis": {
+    "kind": "stat",
+    "value": "1 test",
+    "label": "check one row by hand",
+    "sub": "before you trust the sheet",
+    "color": "coral",
+    "count": false
+   }
+  },
+  {
+   "kw": "KEEP IT PRIVATE",
+   "say": "Keep passwords and personal details out of the chat. Save this and follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "No passwords",
+     "No personal ID numbers",
+     "Update it every week"
+    ],
+    "color": "mint"
+   }
+  }
+ ],
+ "respell": {}
+}

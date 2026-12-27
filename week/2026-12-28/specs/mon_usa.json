@@ -1,0 +1,81 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN THE USA",
+   "say": "Your first year of a US PhD might start with lab rotations. Here's how they work.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "LAB",
+     "ROTATIONS"
+    ],
+    "tag": "YEAR 1, EXPLAINED",
+    "color": "blue",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "TRY BEFORE YOU JOIN",
+   "say": "In many programs you spend a few weeks in two or three labs before picking your advisor.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "2 to 3 labs in year 1",
+     "About 4 to 12 weeks each",
+     "Then you choose your advisor"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "REAL EXAMPLES",
+   "say": "Harvard chemistry: three four-week rotations. Caltech: at least two one-month rotations in the fall.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "Harvard",
+     "items": [
+      "Three 4-week rotations",
+      "Join a group by June 30"
+     ]
+    },
+    "right": {
+     "head": "Caltech",
+     "items": [
+      "At least two 1-month rotations",
+      "Join by end of spring"
+     ]
+    },
+    "lcolor": "coral"
+   }
+  },
+  {
+   "kw": "NO ROTATIONS?",
+   "say": "Some programs, like Berkeley chemistry, skip rotations. You meet faculty and choose in your first semester.",
+   "vis": {
+    "kind": "stat",
+    "value": "1st semester",
+    "label": "Berkeley: pick a lab after meeting faculty",
+    "sub": "no rotations",
+    "color": "green",
+    "count": false
+   }
+  },
+  {
+   "kw": "ASK IN INTERVIEWS",
+   "say": "So ask every program: how do students join a lab here? Save this and follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "How many rotations?",
+     "How long is each one?",
+     "When must I pick a lab?"
+    ],
+    "color": "mint"
+   }
+  }
+ ],
+ "respell": {
+  "Caltech": "Cal tech"
+ }
+}

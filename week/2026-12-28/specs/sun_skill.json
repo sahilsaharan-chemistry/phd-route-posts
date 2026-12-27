@@ -1,0 +1,80 @@
+{
+ "scenes": [
+  {
+   "kw": "APPLICATION SKILLS",
+   "say": "Waitlisted for a PhD? It's not a no. Here's what to do.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "WAIT-",
+     "LISTED?"
+    ],
+    "tag": "WHAT IT MEANS",
+    "color": "orange",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "WHAT IT MEANS",
+   "say": "You're qualified, but the program is waiting to hear back from admitted students.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "You're qualified",
+     "They're waiting on replies",
+     "Spots can open up"
+    ],
+    "color": "orange"
+   }
+  },
+  {
+   "kw": "WHY APRIL 15",
+   "say": "Many US schools let admitted students decide by April fifteenth, so waitlist offers often come around then.",
+   "vis": {
+    "kind": "stat",
+    "value": "APR 15",
+    "label": "common US reply date",
+    "sub": "at schools that follow the April 15 Resolution",
+    "color": "blue",
+    "count": false
+   }
+  },
+  {
+   "kw": "WHAT TO DO",
+   "say": "Send one short email: you're still very interested, plus any real update since you applied.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Email",
+      "what": "Still interested"
+     },
+     {
+      "when": "Update",
+      "what": "New result or award"
+     },
+     {
+      "when": "Plan B",
+      "what": "Keep other offers"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "DON'T SPAM",
+   "say": "One email, then wait. And keep your other options open. Follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "One email, not ten",
+     "Be polite and brief",
+     "Keep your other offers"
+    ],
+    "color": "mint"
+   }
+  }
+ ],
+ "respell": {
+  "April fifteenth": "April fifteenth"
+ }
+}

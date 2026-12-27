@@ -1,0 +1,43 @@
+{
+ "molecule": "capsaicin",
+ "kicker": "SPICY CHEMISTRY",
+ "title": "CAPSAICIN",
+ "subtitle": "C₁₈H₂₇NO₃ · why chili is hot",
+ "facts": [
+  "TRPV1: your heat sensor",
+  "16 million Scoville units",
+  "Milk beats water"
+ ],
+ "zoom": 1.2,
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Why does chili burn when it isn't hot?"
+  },
+  {
+   "t": 3.4,
+   "text": "Meet capsaicin."
+  },
+  {
+   "t": 5.4,
+   "text": "It switches on T R P V 1, the sensor your nerves use to detect heat."
+  },
+  {
+   "t": 10.6,
+   "text": "It's oily, so milk helps more than water."
+  },
+  {
+   "t": 14.8,
+   "text": "Pure capsaicin scores sixteen million Scoville units. Follow P H D route!"
+  }
+ ],
+ "seconds": 22,
+ "end": "Follow for more 3D chemistry",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route",
+  "T R P V 1": "T R P V one"
+ },
+ "theme": "light"
+}

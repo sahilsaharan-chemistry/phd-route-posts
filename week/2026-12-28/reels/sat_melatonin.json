@@ -1,0 +1,43 @@
+{
+ "molecule": "COc1ccc2[nH]cc(CCNC(C)=O)c2c1",
+ "kicker": "RESET YOUR SLEEP",
+ "title": "MELATONIN",
+ "subtitle": "C₁₃H₁₆N₂O₂ · the hormone of darkness",
+ "facts": [
+  "Made in the dark",
+  "Blue light switches it off",
+  "Made from tryptophan"
+ ],
+ "zoom": 1.2,
+ "voiceover": [
+  {
+   "t": 0.4,
+   "text": "Holiday sleep schedule ruined? Meet melatonin."
+  },
+  {
+   "t": 4.0,
+   "text": "Your pineal gland makes it in the dark."
+  },
+  {
+   "t": 7.6,
+   "text": "Bright and blue light switch it off."
+  },
+  {
+   "t": 11.0,
+   "text": "It tells your body when it's night. It's a clock signal, not a knockout pill."
+  },
+  {
+   "t": 16.6,
+   "text": "Follow P H D route!"
+  }
+ ],
+ "seconds": 20,
+ "end": "Follow for more 3D chemistry",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "respell": {
+  "P H D route": "P H D route",
+  "T R P V 1": "T R P V one"
+ },
+ "theme": "light"
+}

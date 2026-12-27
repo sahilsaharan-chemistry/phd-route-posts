@@ -1,0 +1,70 @@
+{
+ "scenes": [
+  {
+   "kw": "HAPPY NEW YEAR!",
+   "say": "Happy New Year! Where do champagne bubbles actually come from?",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "CHAMPAGNE",
+     "BUBBLES"
+    ],
+    "tag": "NEW YEAR CHEMISTRY",
+    "color": "orange",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "5 LITRES OF GAS",
+   "say": "A second fermentation in the bottle traps about five litres of carbon dioxide in just point seven five litres of wine.",
+   "vis": {
+    "kind": "stat",
+    "value": "~5 L",
+    "label": "of CO2 in one 75 cl bottle",
+    "sub": "from a second fermentation in the bottle",
+    "color": "orange",
+    "count": false
+   }
+  },
+  {
+   "kw": "5–6 ATMOSPHERES",
+   "say": "That's five to six atmospheres of pressure, which is why the cork flies.",
+   "vis": {
+    "kind": "stat",
+    "value": "5–6 atm",
+    "label": "pressure inside the bottle",
+    "sub": "about 2–3x a car tyre",
+    "color": "coral",
+    "count": false
+   }
+  },
+  {
+   "kw": "BORN ON FIBRES",
+   "say": "Bubbles don't form on smooth glass. They grow inside tiny cellulose fibres stuck to the glass.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Not on smooth glass",
+     "Inside tiny cellulose fibres",
+     "Lint from the air or the towel"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "~1 MILLION",
+   "say": "About one million bubbles rise from one glass. Cheers! Follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "~1 million",
+    "label": "bubbles from one flute",
+    "sub": "estimate by Champagne researchers in Reims",
+    "color": "green",
+    "count": false
+   }
+  }
+ ],
+ "respell": {
+  "cellulose": "cell-you-lose"
+ }
+}

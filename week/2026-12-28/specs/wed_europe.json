@@ -1,0 +1,72 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN SWEDEN",
+   "say": "In Sweden, a PhD isn't a scholarship. It's a paid job.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "PAID TO",
+     "DO A PhD"
+    ],
+    "tag": "SWEDEN",
+    "color": "blue",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "IT'S A JOB",
+   "say": "You apply for an advertised position, sign an employment contract, and pay no tuition fees.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Apply like for a job",
+     "Monthly salary",
+     "No tuition fees"
+    ],
+    "color": "blue"
+   }
+  },
+  {
+   "kw": "4 YEARS",
+   "say": "It's usually four years full time. Teaching up to twenty percent can stretch it to about five.",
+   "vis": {
+    "kind": "stat",
+    "value": "4 years",
+    "label": "full-time doctoral studies (240 credits)",
+    "sub": "up to ~5 with teaching",
+    "color": "green",
+    "count": false
+   }
+  },
+  {
+   "kw": "THE SALARY",
+   "say": "For example, KTH's ladder starts at thirty four thousand three hundred kronor a month before tax, and rises as you progress.",
+   "vis": {
+    "kind": "stat",
+    "value": "SEK 34,300",
+    "label": "KTH starting monthly salary, before tax",
+    "sub": "from Oct 2026; rises with progress",
+    "color": "orange",
+    "count": false
+   }
+  },
+  {
+   "kw": "WHERE TO LOOK",
+   "say": "Positions are posted on each university's job board. Save this and follow P H D route!",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "University job boards",
+     "Lund, Uppsala, KTH, Chalmers...",
+     "Apply for a specific project"
+    ],
+    "color": "mint"
+   }
+  }
+ ],
+ "respell": {
+  "KTH": "K T H",
+  "thirty four thousand three hundred kronor": "thirty four thousand three hundred kronor"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "scenes": [
+  {
+   "kw": "PhD IN CANADA",
+   "say": "Did you know you can start a PhD in Canada straight after your bachelor's?",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "SKIP THE",
+     "MASTER'S?"
+    ],
+    "tag": "CANADA",
+    "color": "coral",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "3 ROUTES IN",
+   "say": "At the University of Toronto, chemistry has three routes: after a master's, a transfer, or direct entry from a bachelor's.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Route 1",
+      "what": "After an MSc"
+     },
+     {
+      "when": "Route 2",
+      "what": "Transfer from the MSc"
+     },
+     {
+      "when": "Route 3",
+      "what": "Direct from a BSc"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "THE TRANSFER",
+   "say": "Toronto lets you transfer during year one of the master's, with graduate courses done and your supervisor's support.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "During MSc year 1",
+     "Some grad courses done",
+     "Your supervisor's support"
+    ],
+    "color": "coral"
+   }
+  },
+  {
+   "kw": "UBC + McGILL",
+   "say": "At UBC you can transfer at the end of your first year. McGill accepts bachelor's graduates directly into its chemistry PhD.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "UBC",
+     "items": [
+      "Transfer after MSc year 1",
+      "BSc entry with a high average"
+     ]
+    },
+    "right": {
+     "head": "McGill",
+     "items": [
+      "Apply directly with a BSc",
+      "No MSc required"
+     ]
+    },
+    "lcolor": "blue"
+   }
+  },
+  {
+   "kw": "CHECK EACH PROGRAM",
+   "say": "Rules differ, so check each department's own page. Follow P H D route!",
+   "vis": {
+    "kind": "stat",
+    "value": "4–5 yrs",
+    "label": "typical full-time PhD length at Toronto",
+    "sub": "direct-entry and transfer routes take longer",
+    "color": "green",
+    "count": false
+   }
+  }
+ ],
+ "respell": {
+  "UBC": "U B C",
+  "McGill": "McGill",
+  "BSc": "B S C",
+  "MSc": "M S C"
+ }
+}

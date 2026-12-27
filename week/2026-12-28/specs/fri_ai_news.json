@@ -1,0 +1,81 @@
+{
+ "scenes": [
+  {
+   "kw": "AI IN CHEMISTRY",
+   "say": "AI just designed proteins that grow minerals into shapes nature never made.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "AI-MADE",
+     "PROTEINS"
+    ],
+    "tag": "SCIENCE · DEC 2026",
+    "color": "violet",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "PROTEIN TEMPLATES",
+   "say": "The Baker lab designed brand-new proteins that form rings, tubes and sheets. Their shape controls where minerals grow.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Rings, tubes, sheets",
+     "Designed from scratch",
+     "Shape guides mineral growth"
+    ],
+    "color": "violet"
+   }
+  },
+  {
+   "kw": "3 MATERIALS",
+   "say": "They grew bone mineral, zinc oxide, a semiconductor, and hematite, an iron oxide.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Bone",
+      "what": "Hydroxyapatite"
+     },
+     {
+      "when": "Chips",
+      "what": "Zinc oxide"
+     },
+     {
+      "when": "Iron",
+      "what": "Hematite"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "3X STIFFER",
+   "say": "Protein tubes became about three times stiffer once minerals formed inside them.",
+   "vis": {
+    "kind": "stat",
+    "value": "3×",
+    "label": "stiffer protein tubes after mineralising",
+    "sub": "nanometre scale, scale-up still a challenge",
+    "color": "orange",
+    "count": false
+   }
+  },
+  {
+   "kw": "WHAT'S NEXT",
+   "say": "Bone repair and chips are still future ideas. Scaling up is the challenge. Follow P H D route!",
+   "vis": {
+    "kind": "card",
+    "head": "Science · Dec 2026",
+    "title": "Programmed mineralization of metal oxides by de novo designed protein templates",
+    "lines": [
+     "Pyles, Saragovi et al. (D. Baker lab)",
+     "UW Institute for Protein Design + PNNL"
+    ]
+   }
+  }
+ ],
+ "respell": {
+  "hematite": "heema-tite",
+  "PNNL": "P N N L"
+ }
+}
