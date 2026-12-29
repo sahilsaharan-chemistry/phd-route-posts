@@ -1,6 +1,7 @@
 """PhD life, chat style: what your supervisor says and what you hear. Light humour, no real people.
-Usage: reel_life_says.py out.mp4 | --preview out.mp4 0.3 0.9"""
-import math
+Usage: reel_life_says.py out.mp4 | --preview out.mp4 0.3 0.9
+Other topics: add --spec topic.json {title, left, right, hook:[a,b], pairs:[[a,b] x4], steps:[6 voice lines]}"""
+import json, math, sys
 from reel_story import *  # noqa
 from penguins import mascot
 STEPS = ["What your P H D supervisor says, and what you actually hear.",
@@ -10,6 +11,10 @@ STEPS = ["What your P H D supervisor says, and what you actually hear.",
          "Quick chat? You hear: cancel your afternoon.",
          "Which one did you get this week: one, two, three or four? Send this to your lab, and follow P H D route!"]
 PAIRS = [("Interesting result!", "Repeat it. 3 times."), ("Just a few small comments.", "Rewrite chapter 2."), ("No rush at all.", "Friday."), ("Quick chat?", "Cancel your afternoon.")]
+TITLE, LEFT, RIGHT, HOOK = "PhD TRANSLATOR", "SUPERVISOR SAYS", "YOU HEAR", ("Can we talk?", "PANIC.")
+if "--spec" in sys.argv:
+    _k = sys.argv.index("--spec"); _s = json.load(open(sys.argv[_k + 1])); del sys.argv[_k:_k + 2]
+    TITLE, LEFT, RIGHT, HOOK, PAIRS, STEPS = _s["title"], _s["left"], _s["right"], _s["hook"], _s["pairs"], _s["steps"]
 BG = Image.new("RGBA", (W, H), (255, 214, 92)); _d = ImageDraw.Draw(BG)
 for _y in range(0, H, 60):
     for _x in range((_y // 60 % 2) * 30, W, 60): _d.ellipse([_x - 4, _y - 4, _x + 4, _y + 4], fill=(250, 196, 58))
@@ -40,14 +45,16 @@ def bubble(img, box, text, col, label, k, right=False, size=66):
 
 def draw(img, i, t, dur, tg):
     img.paste(BG); d = ImageDraw.Draw(img); u = t / dur
-    f = A(118); d.text((W / 2, 165), "PhD TRANSLATOR", font=f, fill=NAVY, anchor="ma")
+    fs = 118
+    while d.textlength(TITLE, font=A(fs)) > W - 110: fs -= 4
+    f = A(fs); d.text((W / 2, 165), TITLE, font=f, fill=NAVY, anchor="ma")
     d.rounded_rectangle([330, 318, 750, 330], 6, fill=ORANGE)
     if i == 0:
-        bubble(img, (60, 430, 800, 660), "Can we talk?", BLUE, "SUPERVISOR SAYS", 1); bubble(img, (280, 800, 1020, 1030), "PANIC.", ORANGE, "YOU HEAR", 1 + .03 * math.sin(tg * 9), True, 110)
+        bubble(img, (60, 430, 800, 660), HOOK[0], BLUE, LEFT, 1); bubble(img, (280, 800, 1020, 1030), HOOK[1], ORANGE, RIGHT, 1 + .03 * math.sin(tg * 9), True, 110)
     elif i <= 4:
         a, b = PAIRS[i - 1]
         d.ellipse([W / 2 - 38, 352, W / 2 + 38, 428], fill=NAVY); d.text((W / 2, 390), str(i), font=F(42, "ExtraBold"), fill="white", anchor="mm")
-        bubble(img, (60, 450, 860, 690), a, BLUE, "SUPERVISOR SAYS", pop(t / .35)); bubble(img, (220, 830, 1020, 1070), b, ORANGE, "YOU HEAR", pop((t - dur * .36) / .35), True, 76)
+        bubble(img, (60, 450, 860, 690), a, BLUE, LEFT, pop(t / .35)); bubble(img, (220, 830, 1020, 1070), b, ORANGE, RIGHT, pop((t - dur * .36) / .35), True, 76)
     else:
         for k, (a, b) in enumerate(PAIRS):
             q = ease((t - k * .18) / .3); y = 390 + k * 172; x = 70 - (1 - q) * 1100

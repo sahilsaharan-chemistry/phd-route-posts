@@ -13,7 +13,7 @@ The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG, session_01VvSix6kAsqY6a424T
 | Tue, Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
 | Fri 09:41 | Best science story of the week: best paper or AI result | templates/reel_info.py |
 | Tue, Thu, Sat 13:07 | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
-| Mon, Wed, Fri, Sun 13:07 | PhD life | style NOT approved yet (2026-12-29): draft none until the owner approves it |
+| Mon, Wed, Fri, Sun 13:07 | PhD life, "PhD Translator" style | templates/reel_life_says.py --spec |
 | Sun 17:13 | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
 | Sun 15:23 | Sunday batch: draft all of next week, ask for one approval | below |
 

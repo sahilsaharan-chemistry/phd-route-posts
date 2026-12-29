@@ -34,12 +34,13 @@ Scene 1 starts mid-animation so frame 1 (the thumbnail) already shows the hook. 
 Replaces the fun-fact and 3D molecule reels. Model: `reel_diagram_soap.py` ("Soap vs Grease"), shared runner `reel_story.py`.
 One labelled scene that changes as the voice explains it: two-colour title, numbered tags, white subtitle box, 25-30 s.
 Everyday topics only. No spinning molecules and no "fun fact" label. Ends with a question answerable in one word.
+Shared drawing kit: `diagram_kit.py` (panel, tags, balls). More examples: `reel_diagram_apple.py`, `reel_diagram_cake.py`.
 
 ## PhD Translator, PhD life (approved 2026-12-29)
 Model: `reel_life_says.py`, shared runner `reel_story.py`. Yellow dotted background, blue "says" and orange "you hear" bubbles, penguin.
 A separate hook pair, 4 numbered pairs, then a recap that asks viewers to reply with a number. About 25 s.
 Change STEPS, PAIRS, the hook pair, the bubble labels and the title for each topic. Kind humour only: no real people, no insults.
-Shared drawing kit: `diagram_kit.py` (panel, tags, balls). More examples: `reel_diagram_apple.py`, `reel_diagram_cake.py`.
+Other topics: `--spec topic.json` (examples in `week/2027-01-04/specs/`: wed_reviewer, fri_family, sun_plans).
 
 ## Weekly openings roundup (approved 2026-12-29)
 `reel_roundup.py spec.json out.mp4`: five funded PhDs in one reel in the Template 3 flyer look. Example: `week/2027-01-04/specs/sun_openings.json`.

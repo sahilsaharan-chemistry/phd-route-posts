@@ -1,0 +1,35 @@
+{
+ "title": "REVIEWER TRANSLATOR",
+ "left": "REVIEWER WRITES",
+ "right": "YOU READ",
+ "hook": [
+  "Just a few comments.",
+  "ALL 47."
+ ],
+ "pairs": [
+  [
+   "Minor revisions.",
+   "Goodbye, weekend."
+  ],
+  [
+   "Please clarify Figure 3.",
+   "Remake every figure."
+  ],
+  [
+   "Please cite these 5 papers.",
+   "I wrote all 5."
+  ],
+  [
+   "One small experiment.",
+   "See you in 6 months."
+  ]
+ ],
+ "steps": [
+  "What reviewers write, and what you actually read.",
+  "Minor revisions. You read: goodbye, weekend.",
+  "Please clarify figure three. You read: remake every figure.",
+  "Please cite these five papers. You read: I wrote all five.",
+  "One small experiment. You read: see you in six months.",
+  "Which one did you get: one, two, three or four? Send this to your lab, and follow P H D route!"
+ ]
+}

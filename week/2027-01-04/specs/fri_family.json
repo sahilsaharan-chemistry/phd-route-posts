@@ -1,0 +1,35 @@
+{
+ "title": "FAMILY TRANSLATOR",
+ "left": "FAMILY ASKS",
+ "right": "YOU HEAR",
+ "hook": [
+  "Still studying?",
+  "FOREVER."
+ ],
+ "pairs": [
+  [
+   "So, when do you finish?",
+   "Pick any year."
+  ],
+  [
+   "What do you actually do?",
+   "You have 10 seconds."
+  ],
+  [
+   "Is it like school?",
+   "With more crying."
+  ],
+  [
+   "You're a doctor? My back hurts.",
+   "Wrong doctor."
+  ]
+ ],
+ "steps": [
+  "What your family asks about your P H D, and what you actually hear.",
+  "So, when do you finish? You hear: pick any year.",
+  "What do you actually do? You hear: you have ten seconds.",
+  "Is it like school? You hear: with more crying.",
+  "You're a doctor? My back hurts. You hear: wrong doctor.",
+  "Which one did you get: one, two, three or four? Send this to your family, and follow P H D route!"
+ ]
+}
