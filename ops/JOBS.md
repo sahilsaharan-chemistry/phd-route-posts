@@ -21,6 +21,10 @@ versions are on the page as pending `voice2_` items: include them in the Sunday 
 Once the voice is ready, new drafts use it.
 This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
 
+**EXTRA (owner approved by card, 2026-12-29 12:49Z):** thu_jan1_plan posts Thu 2026-12-31 19:17 as a 9th reel that week, from a one-time task
+(drop it if it can't go out by January 2). mon_four_chemists fills Mon 2027-01-04 13:07. Both are silent (music only): no AI voice label,
+captions exactly as approved, no tracker line.
+
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
