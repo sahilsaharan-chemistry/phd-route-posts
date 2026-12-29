@@ -78,6 +78,9 @@ The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a 
 - **Language (owner picked voice sample A, 2026-12-29 13:34Z):** voiced PhD life reels and voiced tracker ads are in Hinglish in the owner's voice
   (Roman letters on screen; recipe /mnt/project-files/palak-team/samples/hinglish/HOW.md, or ask the "Create Palak's 10-bot content team" thread for the finished file).
   Guides, chemistry and openings stay in English. Talk to the owner in Hinglish (Roman letters).
+- **New drafts only (from Palak's team, 2026-12-29; approved reels stay as they are):** the follow line gives a reason. Chemistry: "Follow @phd.route for everyday
+  chemistry in 30 seconds." PhD life (Hinglish): "Aapka supervisor bhi yahi bolta hai? Follow @phd.route." (fit it to the joke). Guide: "New PhD guide every
+  Thursday. Follow @phd.route." The very FIRST frame shows the title. The handle is @phd.route, never the old one with an underscore at the end.
 - **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
 - **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
   `ask()` in templates/diagram_kit.py. Never a bare "cake or pancakes?".
