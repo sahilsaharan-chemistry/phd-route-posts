@@ -1,0 +1,69 @@
+{
+ "cover": {
+  "kicker": "Get paid to do a PhD",
+  "big": "5 FUNDED\nPhDs",
+  "line": "All close in January",
+  "tab": [
+   "Closing soon",
+   "Save this list"
+  ],
+  "say": "Get paid to do a PhD! Five funded openings, all closing this month."
+ },
+ "openings": [
+  {
+   "field": "CANCER\nBIOLOGY",
+   "name": "Prof. Magdalena Sznurkowska",
+   "place": "University of Basel, Switzerland",
+   "perk": "How cancer spreads",
+   "deadline": "20 January 2027",
+   "say": "Cancer biology in Basel, Switzerland: study how tumours spread."
+  },
+  {
+   "field": "WIND\nTURBINES",
+   "name": "Dr Doga Ceylan",
+   "place": "TU Eindhoven, Netherlands",
+   "perk": "From €3,204 a month",
+   "deadline": "21 January 2027",
+   "say": "Engineering in Eindhoven: design wind turbines that need fewer rare materials."
+  },
+  {
+   "field": "PLASTIC\nRECYCLING",
+   "name": "Dr Konstantinos Parkatzidis",
+   "place": "Stockholm University, Sweden",
+   "perk": "Up to 4 years, salaried",
+   "deadline": "22 January 2027",
+   "say": "Chemistry in Stockholm: turn plastic waste into useful chemicals."
+  },
+  {
+   "field": "CLEANER\nSOILS",
+   "name": "Dr Thilo Behrends",
+   "place": "Utrecht University, Netherlands",
+   "perk": "From €3,204 a month",
+   "deadline": "22 January 2027",
+   "say": "Earth science in Utrecht: find out how pollution breaks down in soil."
+  },
+  {
+   "field": "AI THAT\nLEARNS",
+   "name": "Prof. Atsuto Maki",
+   "place": "KTH, Stockholm, Sweden",
+   "perk": "Includes a year in Tokyo",
+   "deadline": "29 January 2027",
+   "say": "And AI at KTH in Stockholm, with about a year in Tokyo!"
+  }
+ ],
+ "cta": {
+  "kicker": "Don't miss out",
+  "big": "SAVE &\nSHARE",
+  "line": "5 new openings every Sunday",
+  "tab": [
+   "Follow @phd.route",
+   "New list next Sunday"
+  ],
+  "say": "Save this list, and follow P H D route for five more next Sunday!"
+ },
+ "respell": {
+  "KTH": "K T H",
+  "AI": "A I",
+  "Utrecht": "Yootrekt"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "kw": "WHICH PAYS MORE?",
+   "say": "A forty thousand dollar PhD offer can leave you with less than a thirty-four thousand one.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "$40K OR",
+     "$34K?"
+    ],
+    "tag": "2 PhD OFFERS",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "DO THE MATH",
+   "say": "Here's an example. Subtract living costs, and the smaller offer leaves twice as much.",
+   "vis": {
+    "kind": "compare",
+    "left": {
+     "head": "Offer A",
+     "items": [
+      "$40k stipend",
+      "$36k costs",
+      "$4k left"
+     ]
+    },
+    "right": {
+     "head": "Offer B",
+     "items": [
+      "$34k stipend",
+      "$26k costs",
+      "$8k left"
+     ]
+    }
+   }
+  },
+  {
+   "kw": "FIND THE COSTS",
+   "say": "For US cities, MIT's free Living Wage Calculator estimates basic costs by county.",
+   "vis": {
+    "kind": "stat",
+    "value": "FREE",
+    "label": "Living Wage Calculator",
+    "sub": "by MIT, for US counties",
+    "color": "blue",
+    "count": false
+   }
+  },
+  {
+   "kw": "THEN ASK",
+   "say": "Then ask each program: is summer funded, which fees do I pay, and how many years are guaranteed?",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Summer funding?",
+     "Fees you pay?",
+     "Years guaranteed?"
+    ],
+    "color": "mint"
+   }
+  },
+  {
+   "kw": "GET IT IN WRITING",
+   "say": "Get the answers by email before you accept. Save this and follow P H D route!",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Subtract",
+      "what": "Stipend minus living costs"
+     },
+     {
+      "when": "Ask",
+      "what": "Summer, fees, years"
+     },
+     {
+      "when": "Confirm",
+      "what": "In writing"
+     }
+    ]
+   }
+  }
+ ],
+ "respell": {
+  "MIT": "M I T"
+ }
+}

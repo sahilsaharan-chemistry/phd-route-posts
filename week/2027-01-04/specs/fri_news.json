@@ -1,0 +1,82 @@
+{
+ "scenes": [
+  {
+   "kw": "PLASTIC FROM AIR",
+   "say": "Chemists just made plastic out of thin air. Literally.",
+   "vis": {
+    "kind": "title",
+    "lines": [
+     "PLASTIC",
+     "FROM CO2"
+    ],
+    "tag": "NEW IN SCIENCE",
+    "color": "green",
+    "mascot": true
+   }
+  },
+  {
+   "kw": "JUST ADD CO2",
+   "say": "Mix two nitrogen compounds, bubble in carbon dioxide, and a plastic forms within seconds. No heat, no catalyst.",
+   "vis": {
+    "kind": "steps",
+    "items": [
+     {
+      "when": "Mix",
+      "what": "Amines + guanidines"
+     },
+     {
+      "when": "Bubble",
+      "what": "CO2 in"
+     },
+     {
+      "when": "Seconds",
+      "what": "Solid plastic"
+     }
+    ]
+   }
+  },
+  {
+   "kw": "EVEN FROM AIR",
+   "say": "It even forms from ordinary air, which is only about point zero four five percent CO2. That takes a few hours.",
+   "vis": {
+    "kind": "stat",
+    "value": "0.045%",
+    "label": "CO2 in ordinary air",
+    "sub": "enough to make the plastic, in a few hours",
+    "color": "blue",
+    "count": false
+   }
+  },
+  {
+   "kw": "IT STIFFENS WHEN HIT",
+   "say": "Hit it, and it stiffens six times more than a commercial material made for impacts.",
+   "vis": {
+    "kind": "list",
+    "items": [
+     "Stiffens on impact",
+     "6x a commercial material",
+     "Stable up to 140 °C"
+    ],
+    "color": "orange"
+   }
+  },
+  {
+   "kw": "RECYCLE = STORE CO2",
+   "say": "To recycle it, the CO2 gets locked away as calcium carbonate, like limestone. Follow P H D route!",
+   "vis": {
+    "kind": "card",
+    "head": "Science · Dec 2026",
+    "title": "Supramolecular plastics from carbon dioxide",
+    "lines": [
+     "Hong et al. (T. Aida group)",
+     "RIKEN CEMS & University of Tokyo"
+    ]
+   }
+  }
+ ],
+ "respell": {
+  "CO2": "C O 2",
+  "RIKEN": "Riken",
+  "140 degrees Celsius": "one hundred forty degrees Celsius"
+ }
+}

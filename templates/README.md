@@ -39,3 +39,7 @@ Everyday topics only. No spinning molecules and no "fun fact" label. Ends with a
 Model: `reel_life_says.py`, shared runner `reel_story.py`. Yellow dotted background, blue "says" and orange "you hear" bubbles, penguin.
 A separate hook pair, 4 numbered pairs, then a recap that asks viewers to reply with a number. About 25 s.
 Change STEPS, PAIRS, the hook pair, the bubble labels and the title for each topic. Kind humour only: no real people, no insults.
+Shared drawing kit: `diagram_kit.py` (panel, tags, balls). More examples: `reel_diagram_apple.py`, `reel_diagram_cake.py`.
+
+## Weekly openings roundup (approved 2026-12-29)
+`reel_roundup.py spec.json out.mp4`: five funded PhDs in one reel in the Template 3 flyer look. Example: `week/2027-01-04/specs/sun_openings.json`.
