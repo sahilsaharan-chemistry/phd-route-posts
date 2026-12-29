@@ -29,3 +29,8 @@ Template 1 stays for Sunday application-skills posts (and Fri/Sat AI posts).
 loops to the opening). Spec JSON = scenes of {kw, say, vis}; visuals: title, stat, list, compare (with "big"), steps, card.
 Scene 1 starts mid-animation so frame 1 (the thumbnail) already shows the hook. Aim for 25-35 s, 5-6 scenes, <=15 words per line.
 `REEL_THEME=christmas` adds twinkling string lights to info, fun-fact and 3D reels.
+
+## Everyday chemistry diagram (approved 2026-12-29)
+Replaces the fun-fact and 3D molecule reels. Model: `reel_diagram_soap.py` ("Soap vs Grease"), shared runner `reel_story.py`.
+One labelled scene that changes as the voice explains it: two-colour title, numbered tags, white subtitle box, 25-30 s.
+Everyday topics only. No spinning molecules and no "fun fact" label. Ends with a question answerable in one word.
