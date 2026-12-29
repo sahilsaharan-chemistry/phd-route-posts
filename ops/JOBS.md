@@ -26,7 +26,10 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
 ## PUBLISH job (one slot)
 1. Repo: `git fetch`, checkout main, `git reset --hard origin/main` if the tree is clean (missing: add_repo with push, then clone).
 2. Copy the owner's decisions from the Approvals page `items` (below) into data/week_queue.tsv.
+   SKIP every item of batch `w2026-12-28` and every `o...` batch, and never change a `held` row: that old batch shows "approved" on the page
+   (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
 3. Find the row with today's New York date and this slot's time_et.
+   (A slot can also have a `held` row for the same date and time: ignore it.)
    - `approved`: check it is not already live (Windsor get_action_history for instagram: same video file name, succeeded). If live, only
      record it. Otherwise publish ONCE with Windsor.ai `create_video_post`, connector instagram, account 17841430976833587,
      video_url = raw.githubusercontent.com/sahilsaharan-chemistry/phd-route-posts/<full commit hash>/week/<Monday>/reels/<key>.mp4,
