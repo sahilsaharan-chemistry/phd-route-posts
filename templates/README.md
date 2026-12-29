@@ -55,6 +55,8 @@ Font: Kalam Regular and Bold (google/fonts `ofl/kalam`) in /usr/share/fonts/true
 Music, no voice, 9 to 12 seconds. One of each a week, inside the four PhD life reels. Run `script.py out.mp4`, or `script.py --preview sheet.jpg`.
 - `reel_relatable_repeat.py`: lab joke. Two short lines on top, a small scene acting it out below. Copy it for a new joke and draw a new scene.
 - `reel_drawn_plan_vs_real.py`: one idea as one hand-drawn picture that draws itself. Copy it for a new idea.
+- `reel_drawn_jan1_plan.py`: a day plan that writes itself line by line (New Year joke). Change ROWS for another day.
+- `reel_relatable_four_chemists.py`: one question, four kinds of chemist. Change Q, SAYS and the drawings for the next one.
 - `reel_silent.py`: shared runner. Handwriting font: `fonts/kalam` (OFL).
 Jokes are kind, about the work and never about a person. Words, drawings and layout are our own.
 
