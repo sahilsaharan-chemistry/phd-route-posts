@@ -52,6 +52,9 @@ Sat Engineering, Sun Earth & Climate Science. Regions: USA, Canada, Europe, UK, 
   script's docstring; topic <=4 words, about <=14 words, next_subject = following day's subject).
 - Caption (<key>.caption.txt): copy the structure of the latest one (days left, position, project, deadline, "Supervisor verified on
   the official university page.", question, weekly-subjects follow line, ~10 hashtags).
+**Fonts first:** the templates read /usr/share/fonts/truetype/google-fonts/ (Anton, Poppins, Archivo Black, Lora, Comic Relief), which a fresh
+machine may lack and setup_kokoro.sh does not install. Grep the templates for the exact file names/paths, fetch any missing ones from
+the google/fonts GitHub repository, and check a preview frame shows the right fonts before rendering.
 **Quality, both halves:** run templates/setup_kokoro.sh first; verify every fact on the web and drop what can't be confirmed; no links,
 URLs or website names on a reel, and none in openings captions; look at preview frames of every reel and fix overlaps/cut-offs;
 about -16 LUFS; strong first second; never the owner's personal info.
