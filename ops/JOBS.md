@@ -38,7 +38,7 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
 3. Find the row with today's New York date and this slot's time_et.
    (A slot can also have a `held` row for the same date and time: ignore it.)
-   - Voice version: if page item `voice2_<key>` exists and is approved by the owner, copy /mnt/project-files/palak-team/revoiced/<key>.mp4
+   - Voice version: if page item `voice2_<key>` exists and is approved by the owner, copy /mnt/project-files/weekly-review/voice2/<key>.mp4
      (only if its sha256 equals the item's `sha256`; otherwise publish the approved computer-voice version) to week/<Monday>/reels/<key>_voice.mp4, commit,
      push, and publish THAT file instead, with the same caption. Otherwise publish the already approved version. Never publish both: before posting,
      check the action history for <key>.mp4 AND <key>_voice.mp4. Afterwards set both page items to "published".
