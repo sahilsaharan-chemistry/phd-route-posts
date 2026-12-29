@@ -479,7 +479,7 @@ def soundtrack(path, seconds):
         else:
             out[a:b] += 0.03 * np.random.default_rng(k).standard_normal(b - a) * np.exp(-st * 40)
     fade = np.minimum(1, np.minimum(tt / 1.5, (seconds - tt) / 1.5))
-    out = np.clip(out * fade, -1, 1)
+    out = np.clip(out * fade * float(os.environ.get("REEL_MUSIC", "1")), -1, 1)  # REEL_MUSIC=0: voice only
     with wave.open(path, "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((out * 32000).astype(np.int16).tobytes())
