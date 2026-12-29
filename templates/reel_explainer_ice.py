@@ -7,7 +7,7 @@ Scenes (each timed to its narration line):
  3 liquid      jostling water molecules packed close, flickering H-bonds
  4 ice         rotating hexagonal ice (ice Ih) lattice with dashed hydrogen bonds — open cages
  5 density     density bars 0.917 vs 1.000 g/cm3 + floating ice cube (about 9/10 below the surface)
- 6 matters     lakes freeze from the top; end card with mascot and @phd.route_
+ 6 matters     lakes freeze from the top; end card with mascot and @phd.route
 """
 import math, os, random, subprocess, sys, wave
 import numpy as np
@@ -291,7 +291,7 @@ def end_card(img, a):
     for j, ln in enumerate(["Follow for more", "chemistry explained"]):
         d.text(((W - d.textlength(ln, font=ef)) / 2, 1130 + j * 110), ln, font=ef, fill=(255, 255, 255, int(255 * a)))
     hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 60)
-    d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, 1380), "@phd.route_", font=hf, fill=LIME + (int(255 * a),))
+    d.text(((W - d.textlength("@phd.route", font=hf)) / 2, 1380), "@phd.route", font=hf, fill=LIME + (int(255 * a),))
 
 
 def build_audio(out, total, starts, wavs):
@@ -354,11 +354,11 @@ def main(out_path, preview=None):
         img.alpha_composite(layer)
         header(img, f"WHY DOES ICE FLOAT?  ·  {si + 1}/6" if si else "CHEMISTRY EXPLAINED", title, a)
         if tg >= starts[si] - 0.2:
-            caption(img, text.replace("P H D route", "@phd.route_"), a)
+            caption(img, text.replace("P H D route", "@phd.route"), a)
         if si == len(SCENES) - 1 and t > scene_len[si] - 3.2:
             end_card(img, ease((t - (scene_len[si] - 3.2)) / 0.6))
         hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 34)
-        ImageDraw.Draw(img).text(((W - ImageDraw.Draw(img).textlength("@phd.route_", font=hf)) / 2, H - 120), "@phd.route_", font=hf, fill=(255, 255, 255, 150))
+        ImageDraw.Draw(img).text(((W - ImageDraw.Draw(img).textlength("@phd.route", font=hf)) / 2, H - 120), "@phd.route", font=hf, fill=(255, 255, 255, 150))
         return img.convert("RGB")
 
     if preview:

@@ -1,4 +1,4 @@
-"""TEMPLATE 5 — "Year Wrapped" for @phd.route_ (music-recap parody, no third-party logos).
+"""TEMPLATE 5 — "Year Wrapped" for @phd.route (music-recap parody, no third-party logos).
 
 Look: black background, glowing neon ribbons (lime / purple / orange / pink) flowing across corners,
 lime sound-wave badge top-left, lime italic kicker with a dash, huge white italic headline, lime
@@ -13,7 +13,7 @@ Slides (type):
   player   {"kicker": "YOUR MOST PLAYED TRACK", "file": "SOP_final_FINAL_v7", "note": "final?!", "title": "...", "line": "..."}
   top5     {"kicker": "YOUR TOP 5 TRACKS", "sub": "...", "rows": [["globe", "Lab websites", "412 visits"], ...], "line": "..."}
   list     {"kicker": "YOUR 2027 PLAYLIST", "head": "...", "rows": ["...", ...], "line": "..."}
-  cta      {"head": "...", "line": "...", "tag": "Follow @phd.route_"}
+  cta      {"head": "...", "line": "...", "tag": "Follow @phd.route"}
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -191,7 +191,7 @@ def base(seed):
 def handle(img):
     d = ImageDraw.Draw(img)
     f = ImageFont.truetype(INTER + "Inter-Bold.otf", 30)
-    t = "@phd.route_"
+    t = "@phd.route"
     d.text((W - 60 - d.textlength(t, font=f), 88), t, font=f, fill=WHITE)
 
 

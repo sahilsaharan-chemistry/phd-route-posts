@@ -1,9 +1,9 @@
-"""3D CHEMISTRY REEL for @phd.route_ — rotating, shaded ball-and-stick molecules rendered in code.
+"""3D CHEMISTRY REEL for @phd.route — rotating, shaded ball-and-stick molecules rendered in code.
 
 1080x1920, 30 fps MP4 with a soft generated ambient soundtrack (no copyrighted music).
 Look: deep navy gradient with drifting particles, glossy 3D atoms (depth-sorted, perspective, specular
 highlight), depth-faded bonds, kicker + title at top, facts that slide in one by one at the bottom,
-@phd.route_ and the penguin badge at the end.
+@phd.route and the penguin badge at the end.
 
 Usage:  python3 reel3d.py spec.json out.mp4
 AUDIO: narration with Kokoro TTS — spec "voice_engine": "kokoro" (default), "voice": "af_heart" | "bm_george" | "am_michael",
@@ -396,9 +396,9 @@ def text_layer(spec, t, total):
         for j, ln in enumerate(lines):
             d.text(((W - d.textlength(ln, font=ef)) / 2, 1130 + j * 110), ln, font=ef, fill=TXT(a))
         hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 60)
-        d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, 1160 + len(lines) * 110), "@phd.route_", font=hf, fill=ACC(a))
+        d.text(((W - d.textlength("@phd.route", font=hf)) / 2, 1160 + len(lines) * 110), "@phd.route", font=hf, fill=ACC(a))
     hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 34)
-    d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, H - 120), "@phd.route_", font=hf, fill=TXT(0.65))
+    d.text(((W - d.textlength("@phd.route", font=hf)) / 2, H - 120), "@phd.route", font=hf, fill=TXT(0.65))
     return lay
 
 

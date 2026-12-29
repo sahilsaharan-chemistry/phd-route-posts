@@ -234,7 +234,7 @@ def draw(s, i, N):
         assert y < H - 140, f"slide {i} overflows: {y}"
     d = ImageDraw.Draw(img)
     hf = lora(32, "SemiBold")
-    tag = "@phd.route_"
+    tag = "@phd.route"
     d.text(((W - d.textlength(tag, font=hf)) / 2, H - 95), tag, font=hf, fill=INK)
     return img
 

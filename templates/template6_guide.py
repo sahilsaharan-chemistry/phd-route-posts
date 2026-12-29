@@ -13,7 +13,7 @@ Slides (JSON list):
   "cards":[{"icon":"doc","label":"SOP","cap":"optional small caption"} x4],
   "pill":{"icon":"bulb","text":"Key tip in one line"}}
  {"type":"cta","pre":"Use These","hl":"5 Steps","post":"to Build a Stronger\nPhD Application!",
-  "rows":[{"icon":"doc","text":"Shortlist"}...],"button":"SAVE this","button2":"& follow @phd.route_ for more"}
+  "rows":[{"icon":"doc","text":"Shortlist"}...],"button":"SAVE this","button2":"& follow @phd.route for more"}
 Panel kinds:
  stats:     {"items":[{"value":"5-6 yrs","label":"Duration"}...]}  (up to 6 bubbles)
  timeline:  {"items":[{"when":"Aug-Sep","what":"Shortlist labs"}...]} (3-5 steps)
@@ -218,7 +218,7 @@ def header(img, i, n, dark_counter=True):
     m = penguins.mascot("happy", "none")
     head = m.crop((0, 0, m.height, m.height)).resize((74, 63), Image.LANCZOS)
     img.alpha_composite(head, (70, 34))
-    d.text((152, 44), "phd.route_", font=F("pb", 30), fill=NAVY)
+    d.text((152, 44), "phd.route", font=F("pb", 30), fill=NAVY)
     d.text((153, 82), "PhD ADMISSIONS GUIDE", font=F("isb", 14), fill=NAVY)
     d.line([(400, 68), (900, 68)], fill=NAVY, width=4)
     d.rounded_rectangle([912, 40, 1030, 96], 28, fill="#3B3B3B")
@@ -518,7 +518,7 @@ def cta(s, i, n):
     d.rounded_rectangle([40, y0, 1040, y1], 70, fill=NAVY)
     paste_icon(img, "chat", 130, (y0 + y1) / 2, 92, ink=NAVY)
     f1, l1 = fit(d, s.get("button", "SAVE this post"), "ixb", 52, 780, 1, 28)
-    f2, l2 = fit(d, s.get("button2", "& follow @phd.route_ for weekly guides"), "isb", 32, 780, 1, 20)
+    f2, l2 = fit(d, s.get("button2", "& follow @phd.route for weekly guides"), "isb", 32, 780, 1, 20)
     d.text((200, y0 + 28), l1[0], font=f1, fill=YEL)
     d.text((200, y0 + 32 + f1.size + 6), l2[0], font=f2, fill=WHITE)
     return img

@@ -1,10 +1,10 @@
-"""TEMPLATE 4 — "Sticker mascot on photo-style background" for @phd.route_.
+"""TEMPLATE 4 — "Sticker mascot on photo-style background" for @phd.route.
 
 Look: soft-focus scene background painted in code (library shelves, chalkboard with equations,
 lab bench, warm bookshelves), a dark translucent text box, a bold yellow handwritten title,
 white letter-spaced handwritten notes with yellow labels (Build / Tools / Learn ...), the official
 Chibi scholar penguin mascot cut out as a sticker with a thick white outline, a white
-"Swipe !!" note and a paper-plane + @phd.route_ tag. The last slide has a round penguin avatar with
+"Swipe !!" note and a paper-plane + @phd.route tag. The last slide has a round penguin avatar with
 curved "PhD Route" text, a question, like/comment/share/save icons and a follow line.
 
 Usage:  python3 template4_sticker.py slides.json outdir prefix
@@ -14,7 +14,7 @@ Slides:
   {"type": "item", "bg": "chalkboard", "title": "1- Python for Chemistry",
    "rows": [["Build", "..."], ["Tools", "..."], ["Learn", "..."]], "mood": "point", "prop": "paper", "side": "left"}
   {"type": "end", "bg": "shelves", "question": "Which one will you learn first?", "save": "Save this post for later",
-   "follow": "Follow @phd.route_ for more PhD tips"}
+   "follow": "Follow @phd.route for more PhD tips"}
 bg: library | chalkboard | lab | shelves      side: left | right (where the penguin stands)
 """
 import json, math, os, random, sys
@@ -172,7 +172,7 @@ def plane_tag(img, x, y):
     d.line([(x + 52, y), (x + 22, y + 28), (x + 30, y + 40)], fill=WHITE, width=4)
     for k in range(3):
         d.line([(x - 30 + k * 10, y + 34), (x - 24 + k * 10, y + 34)], fill=WHITE, width=3)
-    spaced(d, (x + 66, y), "@phd.route_", F(38), WHITE, 1)
+    spaced(d, (x + 66, y), "@phd.route", F(38), WHITE, 1)
 
 
 def box(img, x0, y0, x1, y1, alpha=150):

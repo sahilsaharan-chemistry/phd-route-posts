@@ -1,4 +1,4 @@
-"""TEMPLATE 5 — "Paper of the Week" (pastel sticker-notes style) for @phd.route_.
+"""TEMPLATE 5 — "Paper of the Week" (pastel sticker-notes style) for @phd.route.
 
 Look: pale blue-lavender paper, soft watercolor wisps at the sides, lavender/blue brush-stroke
 highlights behind titles, tall bubbly ALL-CAPS lettering with thick outlines (white fill + violet,
@@ -387,7 +387,7 @@ def draw(s, i, N):
         bottom_row(img, s.get("doodles", ["magnifier", "tubes"]))
     d = ImageDraw.Draw(img)
     hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 28)
-    d.text((W - 60 - d.textlength("@phd.route_", font=hf), 60), "@phd.route_", font=hf, fill=VIOLET)
+    d.text((W - 60 - d.textlength("@phd.route", font=hf), 60), "@phd.route", font=hf, fill=VIOLET)
     return img.convert("RGB")
 
 

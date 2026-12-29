@@ -1,4 +1,7 @@
-# @phd.route_ jobs: all run in ONE project thread (owner's request, 2026-12-29)
+# @phd.route jobs: all run in ONE project thread (owner's request, 2026-12-29)
+
+**HANDLE (owner approved 2026-12-29): the account is @phd.route, no underscore.** Templates and unposted captions are updated. Reel mp4s
+rendered before 2026-12-29 still show @phd.route_ on screen: RE-RENDER any of them before publishing.
 
 **PAUSED 2026-12-29 (owner: "Switch off everything from all schedule"). Every scheduled task is off. Publish and draft nothing,
 including rows already marked approved, until the owner asks to start again. Then remove this note and turn the tasks back on.**

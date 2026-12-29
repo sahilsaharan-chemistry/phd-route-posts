@@ -1,8 +1,8 @@
-"""TEMPLATE 2 — "Handwritten notebook notes" for @phd.route_.
+"""TEMPLATE 2 — "Handwritten notebook notes" for @phd.route.
 
 Look: ruled blue-lavender notebook paper, red double margin line, spiral punch holes on the left,
 red handwritten headings with arrows and underlines, navy handwritten body text, red boxed equations,
-red check-boxes, simple hand-drawn diagrams, @phd.route_ tag top-right. Slight slant and per-word
+red check-boxes, simple hand-drawn diagrams, @phd.route tag top-right. Slight slant and per-word
 wobble so the text reads as handwriting.
 
 Fonts: Comic Relief (handwriting stand-in) with per-character fallback to DejaVu Sans Oblique for
@@ -138,7 +138,7 @@ def paper():
         e = e.rotate(ang, resample=Image.BICUBIC)
         img.paste(e, (ax - 45, ay - 45), e)
     d.ellipse([ax - 7, ay - 7, ax + 7, ay + 7], fill=RED)
-    write(img, ax + 50, ay - 26, "@phd.route_", 34, NAVY, 300, bold=True)
+    write(img, ax + 50, ay - 26, "@phd.route", 34, NAVY, 300, bold=True)
     return img
 
 

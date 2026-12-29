@@ -1,4 +1,4 @@
-"""WINTER TEMPLATE for @phd.route_ (no mascot by default; set "mascot": true on a slide to add the lab-coat penguin).
+"""WINTER TEMPLATE for @phd.route (no mascot by default; set "mascot": true on a slide to add the lab-coat penguin).
 Winter-theme carousel (light blue sky, snow, white cards) with an original penguin mascot in a graduation cap.
 Usage: python3 make_carousel_winter.py slides.json outdir date
 Slide keys: kicker?, title, body?, tip?, mood (happy|think|excited|wave|point), prop (envelope|paper|cv|question|clock|globe|check|heart|none)
@@ -257,7 +257,7 @@ def draw(s, i, N):
     if mascot:
         m = penguin(s.get("mood", "happy"), s.get("prop", "none"))
         img.paste(m, (W - m.width + 20, 1250 - m.height + 30), m)
-    d.text((M, 1262), "@phd.route_", font=font("Inter-Bold.otf", 34), fill=NAVY)
+    d.text((M, 1262), "@phd.route", font=font("Inter-Bold.otf", 34), fill=NAVY)
     c = f"{i}/{N}"
     cf = font("Inter-Bold.otf", 30)
     d.text((W - M - d.textlength(c, font=cf), 1268), c, font=cf, fill=BLUE)

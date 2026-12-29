@@ -48,7 +48,7 @@ def slides(d):
         {"type": "opening", "kicker": "The project", "big": "WHAT\nYOU'LL DO", "lines": [d["about"]],
          "tab": ["Apply by", d["deadline"]]},
         {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "A new field every day",
-         "tab": ["Follow @phd.route_", f"Tomorrow: {d['next_subject']}"]},
+         "tab": ["Follow @phd.route", f"Tomorrow: {d['next_subject']}"]},
     ]
 
 
@@ -143,7 +143,7 @@ def run(data, out_path, preview=None):
         twinkle(img, tg)
         if tg >= starts[si] - 0.1:
             a = ease((tg - starts[si] + 0.1) / 0.2) * (1 - ease((t - scene_len[si] + 0.2) / 0.2))
-            caption(img, subs[si].replace("P H D route", "@phd.route_"), a)
+            caption(img, subs[si].replace("P H D route", "@phd.route"), a)
         return img.convert("RGB")
 
     if preview:

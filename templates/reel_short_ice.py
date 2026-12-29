@@ -305,12 +305,12 @@ def main(out_path, preview=None):
         img.alpha_composite(layer)
         keyword(img, kw, a if si else min(1.0, a) * 1.0)
         if tg >= starts[si] - 0.1:
-            caption(img, text.replace("P H D route", "@phd.route_"), a)
+            caption(img, text.replace("P H D route", "@phd.route"), a)
         if si == len(SCENES) - 1:
             end_strip(img, ease((t - (scene_len[si] - 2.2)) / 0.4))
         hf = font(INTER + "Inter-Bold.otf", 34)
         d = ImageDraw.Draw(img)
-        d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, H - 130), "@phd.route_", font=hf, fill=(19, 37, 74, 170))
+        d.text(((W - d.textlength("@phd.route", font=hf)) / 2, H - 130), "@phd.route", font=hf, fill=(19, 37, 74, 170))
         return img.convert("RGB")
 
     if preview:

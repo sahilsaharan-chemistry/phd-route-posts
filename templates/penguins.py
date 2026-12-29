@@ -1,4 +1,4 @@
-"""Penguin mascot options for @phd.route_. Each function returns an RGBA image (about 500x560).
+"""Penguin mascot options for @phd.route. Each function returns an RGBA image (about 500x560).
 A: Classic cute   B: Professor   C: Flat modern   D: Chibi scholar
 """
 import math
@@ -208,7 +208,7 @@ if __name__ == "__main__":
 
 # ---------------- official mascot (option D, no cheeks) ----------------
 def mascot(mood="happy", prop="none"):
-    """Official @phd.route_ mascot: Chibi scholar penguin. Optional prop badge top-right."""
+    """Official @phd.route mascot: Chibi scholar penguin. Optional prop badge top-right."""
     base = penguin_d()
     W0, H0 = base.width + 160, base.height
     im = Image.new("RGBA", (W0 * S, H0 * S), (0, 0, 0, 0))

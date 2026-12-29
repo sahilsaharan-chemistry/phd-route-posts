@@ -1,16 +1,16 @@
-"""TEMPLATE 3 — "Retro flyer" for @phd.route_ PhD-opening posts.
+"""TEMPLATE 3 — "Retro flyer" for @phd.route PhD-opening posts.
 
 Look: warm cream speckled paper, navy script-style kicker, huge red-orange marquee letters with
 light-bulb dots, navy + red line-art doodles (flask, grad cap, book stack, atom, pencil), 4-point
 sparkles and stars, wavy ribbons in the corners, a navy rounded tab holding the key info
-(deadline), @phd.route_ footer. All artwork is original and drawn in code.
+(deadline), @phd.route footer. All artwork is original and drawn in code.
 
 Usage:  python3 template3_flyer.py slides.json outdir prefix
 Slide types:
   {"type": "cover", "kicker": "Fresh this week", "big": "PhD\\nOPENINGS", "line": "...", "tab": ["Dec 3 - Dec 6", "Swipe to see all"]}
   {"type": "opening", "kicker": "New PhD opening", "big": "CHEMISTRY",
    "lines": ["Prof. Jane Doe", "University of X, Country", "Topic: ..."], "tab": ["Deadline", "15 January 2027"]}
-  {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\\nSHARE", "line": "...", "tab": ["Follow @phd.route_", "New openings every 3 days"]}
+  {"type": "cta", "kicker": "Don't miss out", "big": "SAVE &\\nSHARE", "line": "...", "tab": ["Follow @phd.route", "New openings every 3 days"]}
 """
 import json, math, random, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
@@ -245,7 +245,7 @@ def draw(s, i, N, y0=150):
     img.info["content_bottom"] = y
     d = ImageDraw.Draw(img)
     ff = ImageFont.truetype(INTER + "Inter-Bold.otf", 32)
-    centered(d, "@phd.route_", H - 92, ff, NAVY)
+    centered(d, "@phd.route", H - 92, ff, NAVY)
     return img
 
 

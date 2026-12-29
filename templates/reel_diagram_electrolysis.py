@@ -352,7 +352,7 @@ def main(out_path, preview=None):
         focus = STEPS[si][1] if tg >= starts[0] else {0}
         img = D.draw(tg, focus)
         if tg >= starts[0] - 0.1:
-            caption(img, STEPS[si][0].replace("P H D route", "@phd.route_"), 1.0)
+            caption(img, STEPS[si][0].replace("P H D route", "@phd.route"), 1.0)
         if si == len(STEPS) - 1 and tg > total - 2.4:
             a = ease((tg - (total - 2.4)) / 0.4)
             m = mascot("happy", "none")
@@ -360,7 +360,7 @@ def main(out_path, preview=None):
             m.putalpha(m.split()[3].point(lambda v: int(v * a)))
             img.alpha_composite(m, (W - m.width - 30, 1590 - m.height))
         d = ImageDraw.Draw(img)
-        d.text((W / 2, H - 100), "@phd.route_", font=F("Inter-Bold.otf", 34), fill=NAVY + (180,), anchor="mm")
+        d.text((W / 2, H - 100), "@phd.route", font=F("Inter-Bold.otf", 34), fill=NAVY + (180,), anchor="mm")
         return img.convert("RGB")
 
     if preview:

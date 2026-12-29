@@ -1,4 +1,4 @@
-"""INFO REEL for @phd.route_ (from 2026-12-21 every post is a reel): admissions guides, Paper of the Week,
+"""INFO REEL for @phd.route (from 2026-12-21 every post is a reel): admissions guides, Paper of the Week,
 AI news / AI skills / application skills as native 9:16 kinetic-text reels in the light fun-fact style.
 Same look and audio as the short fun-fact reels (short_runner.py): cream grid, big navy Anton keyword with
 mint swipe, white subtitle pill, Kokoro af_heart voice, ducked ambient music, -16 LUFS, loops to scene 1.

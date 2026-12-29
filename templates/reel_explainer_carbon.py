@@ -8,7 +8,7 @@ Scenes (each timed to its narration line):
  3 diamond     rotating diamond network (a = 3.567 A, C-C 1.54 A), one tetrahedron highlighted
  4 graphite    three ABAB graphite sheets (C-C 1.42 A, 3.35 A apart), weak dashed links, top sheet slides
  5 numbers     Mohs scale bar: graphite 1-2 vs diamond 10, plus 0.142 nm vs 0.335 nm spacing diagram
- 6 matters     cutting tools vs pencils/lubricants; end card with mascot and @phd.route_
+ 6 matters     cutting tools vs pencils/lubricants; end card with mascot and @phd.route
 Sources: IAEA graphite knowledge base (structure), Physics Factbook (hypertextbook.com), LibreTexts Mineralogy
 (Mohs: graphite 1-2, diamond 10), Britannica (Mohs scale).
 """
@@ -364,7 +364,7 @@ def end_card(img, a):
     for j, ln in enumerate(["Follow for more", "chemistry explained"]):
         d.text(((W - d.textlength(ln, font=ef)) / 2, 1130 + j * 110), ln, font=ef, fill=(255, 255, 255, int(255 * a)))
     hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 60)
-    d.text(((W - d.textlength("@phd.route_", font=hf)) / 2, 1380), "@phd.route_", font=hf, fill=LIME + (int(255 * a),))
+    d.text(((W - d.textlength("@phd.route", font=hf)) / 2, 1380), "@phd.route", font=hf, fill=LIME + (int(255 * a),))
 
 
 def build_audio(out, total, starts, wavs):
@@ -427,11 +427,11 @@ def main(out_path, preview=None):
         img.alpha_composite(layer)
         header(img, f"{TOPIC}  ·  {si + 1}/6" if si else "CHEMISTRY EXPLAINED", title, a)
         if tg >= starts[si] - 0.2:
-            caption(img, text.replace("P H D route", "@phd.route_"), a)
+            caption(img, text.replace("P H D route", "@phd.route"), a)
         if si == len(SCENES) - 1 and t > scene_len[si] - 3.2:
             end_card(img, ease((t - (scene_len[si] - 3.2)) / 0.6))
         hf = ImageFont.truetype(INTER + "Inter-Bold.otf", 34)
-        ImageDraw.Draw(img).text(((W - ImageDraw.Draw(img).textlength("@phd.route_", font=hf)) / 2, H - 120), "@phd.route_", font=hf, fill=(255, 255, 255, 150))
+        ImageDraw.Draw(img).text(((W - ImageDraw.Draw(img).textlength("@phd.route", font=hf)) / 2, H - 120), "@phd.route", font=hf, fill=(255, 255, 255, 150))
         return img.convert("RGB")
 
     if preview:
