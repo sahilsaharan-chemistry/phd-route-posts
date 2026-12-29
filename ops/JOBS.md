@@ -42,6 +42,10 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 - **Lab Notes (owner approved the series 2026-12-29):** from the week of 2027-01-11, ONE of the three everyday chemistry slots each week is a
   Lab Notes reel (default Thu 13:07, templates/reel_notes_ftir.py, topics in templates/lab_notes_series.md). Part 1 is already made:
   week/2027-01-11/reels/thu_labnotes.mp4 with its caption. Add it to that week's queue and approval batch as `pending`; do not redraw it.
+- **PhD life mix (owner approved 2026-12-29):** from the week of 2027-01-11, the four PhD life reels are 2 PhD Translator (Mon, Fri) + 1 silent lab
+  joke (Wed, templates/reel_relatable_repeat.py) + 1 silent one-idea drawing (Sun, templates/reel_drawn_plan_vs_real.py), 9-12 s, music only.
+  Already made for that week, with captions: wed_joke.mp4 and sun_drawn.mp4 in week/2027-01-11/reels/. Queue them as `pending`; do not redraw.
+  The "Create Palak's 10-bot content team" thread may send up to two topic ideas each Sunday before the batch. Ideas only: use our own words and art.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
