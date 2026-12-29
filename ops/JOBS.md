@@ -1,5 +1,8 @@
 # @phd.route_ jobs: all run in ONE project thread (owner's request, 2026-12-29)
 
+**PAUSED 2026-12-29 (owner: "Switch off everything from all schedule"). Every scheduled task is off. Publish and draft nothing,
+including rows already marked approved, until the owner asks to start again. Then remove this note and turn the tasks back on.**
+
 On 2026-12-29 the owner moved the weekly posts and the PhD openings into the "PhD Route" project, to approve
 both together. ALL jobs run in that project's thread (session "PROJECT THREAD" below) from recurring scheduled tasks.
 **The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG and session_01VvSix6kAsqY6a424Twdrtr) no longer run any job.
