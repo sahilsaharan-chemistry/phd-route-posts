@@ -16,7 +16,8 @@ owner approves that version. Until then the approved Kokoro version keeps its sl
 The first set (page batch `voice2026-12-30`) was withdrawn on 2026-12-29 because the owner asked for changes: NEVER publish it. The new set will be
 items `voice2_<key>` in page batch `voice2`; `key`, date and time match the queue row; `sha256` is the exact file the owner saw.
 Approved by decision cards on 2026-12-29 (12:10Z and 12:17Z): all 8 reels of Dec 30 to Jan 3. Their files are already committed as
-week/2026-12-28/reels/<key>_voice.mp4: publish THOSE. Not yet approved in the voice version: wed_reviewer, thu_guide, sat_baking (Jan 6, 7, 9).
+week/2026-12-28/reels/<key>_voice.mp4: publish THOSE. Not yet approved in the voice version: wed_reviewer, thu_guide, sat_baking (Jan 6, 7, 9). Their voice
+versions are on the page as pending `voice2_` items: include them in the Sunday 2027-01-03 approval instead of the computer-voice ones.
 Once the voice is ready, new drafts use it.
 This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
 
@@ -53,9 +54,7 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
      "published" with mediaId, append to data/reels.tsv, commit, push.
      An error or timeout is not proof of failure: check the action history before any retry.
    - anything else, or no row: publish nothing and stay quiet. Never make a replacement post.
-4. When a reel with the tracker line or a tracker ad is live, send its media id and link to the thread "Create Palak's 10-bot content team"
-   (cmsg_01WdKrR1C29BXPvrpKy714tBHVG71dAFazsnvWHjCXyhxp), which answers TRACKER comments.
-5. Tell the owner only if something failed.
+4. Tell the owner only if something failed.
 
 ## SUNDAY BATCH job (ONE approval for the week)
 Skip any slot that already has a row for next week. Files go in week/<next Monday>/ (specs/, reels/, captions.json); copy the latest week.
@@ -73,12 +72,15 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 - **Tracker ads (owner, 2026-12-29: "constantly make ads of our tracker sheet in reel or caption"):** from the week of 2027-01-04, each week:
   1. One reel is a FRESH ad for the PhD Application Tracker (Excel, INR 99). It takes the Friday 13:07 PhD life slot, so the total stays 11 (3 PhD life
      + 1 ad). New hook and angle each time (deadlines, supervisor follow-ups, missing letters, comparing offers). Only claim what the sheet does:
-     see /mnt/project-files/palak-team/tracker-for-sale/sales-text.md. No promise of admission; label example data. First ad: reels/promo/2026-12-29-tracker.mp4.
+     see /mnt/project-files/palak-team/tracker-for-sale/sales-text.md. No promise of admission; label example data. Ideas, one a week in order: "Tracker ad ideas"
+     in /mnt/project-files/palak-team/research/ideas.md. Say INR 99 only (no free offer), comment TRACKER, link in bio. First ad: reels/promo/2026-12-29-tracker.mp4.
   2. One short tracker line in the captions of the PhD guides, PhD life reels and the openings roundup (not chemistry or news). Approved wording:
      "📋 Applying for a PhD? Track every deadline in one Excel sheet, ₹99. Link in bio or comment TRACKER."
   The wed_reviewer and thu_guide captions (Jan 6, 7) were approved WITHOUT the line: show the new captions in the Sunday approval, and publish them
   with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. The 5 PhD captions of Dec 30 to Jan 3 have
   the line (owner's yes, 2026-12-29 12:27Z). Never share the Excel file or its download link.
+  Munna (Palak's team) reads comments on every reel since 2026-12-29, so no message is needed after publishing.
+  Keep drafting in English: a Hinglish sample is with the owner, and new reel ideas from Palak's team wait for the owner's picks.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
