@@ -85,6 +85,10 @@ The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a 
 - **New drafts only (from Palak's team, 2026-12-29; approved reels stay as they are):** the follow line gives a reason. Chemistry: "Follow @phd.route for everyday
   chemistry in 30 seconds." PhD life (Hinglish): "Aapka supervisor bhi yahi bolta hai? Follow @phd.route." (fit it to the joke). Guide: "New PhD guide every
   Thursday. Follow @phd.route." The very FIRST frame shows the title. The handle is @phd.route, never the old one with an underscore at the end.
+- **One-week test, week of 2027-01-11 (owner's card, 2026-12-29 15:53Z):** ONE of the three chemistry reels is in the old "fun fact" or "3D molecule" style
+  (templates/reel_short_*.py or reel3d.py), with the title on the FIRST frame. Default slot Tue 2027-01-12 13:07; Thu is Lab Notes, Sat stays a diagram. Total stays
+  11. New topic only. Include it in the 2027-01-03 approval; it is not approved yet. This lifts the ban on that style for this one reel only. Compare its
+  views and follows with the diagram reels afterwards. A numbered lab-technique sample may also come from Palak's team: use it only if the owner wants it.
 - **Handle check** before the approval is sent: same comparison as in the PUBLISH job, for every reel and caption in the batch.
 - **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
 - **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
