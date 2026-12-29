@@ -490,6 +490,14 @@ def kokoro_lines(lines, voice, speed, out_path):
     Supports the `kokoro` package (KPipeline) or `kokoro_onnx` (needs kokoro-v1.0.onnx + voices-v1.0.bin in
     templates/models/ or the paths in KOKORO_MODEL / KOKORO_VOICES)."""
     out = []
+    if os.environ.get("VOICE_REF"):  # owner's voice, see voice_clone.py; stops on failure so the default voice can't slip in
+        import tempfile
+        out = [f"{out_path}.vo{k}.wav" for k in range(len(lines))]
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as jf:
+            json.dump({"lines": list(lines), "out": out}, jf)
+        subprocess.check_call([os.environ.get("VOICE_PY", "python3"), os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice_clone.py"), jf.name])
+        os.remove(jf.name)
+        return out
     try:
         from kokoro import KPipeline  # type: ignore
         pipe = KPipeline(lang_code="a" if voice.startswith("a") else "b")
