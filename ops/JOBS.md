@@ -15,6 +15,7 @@ it and re-voices the 11 approved reels. New versions go on the Approvals page as
 owner approves that version. Until then the approved Kokoro version keeps its slot.
 The first set (page batch `voice2026-12-30`) was withdrawn on 2026-12-29 because the owner asked for changes: NEVER publish it. The new set will be
 items `voice2_<key>` in page batch `voice2`; `key`, date and time match the queue row; `sha256` is the exact file the owner saw.
+Approved so far (decision card, 2026-12-29 12:10Z): wed_supervisor. Its file is already committed as week/2026-12-28/reels/wed_supervisor_voice.mp4: publish that one.
 Once the voice is ready, new drafts use it.
 This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
 
