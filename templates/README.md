@@ -44,3 +44,9 @@ Other topics: `--spec topic.json` (examples in `week/2027-01-04/specs/`: wed_rev
 
 ## Weekly openings roundup (approved 2026-12-29)
 `reel_roundup.py spec.json out.mp4`: five funded PhDs in one reel in the Template 3 flyer look. Example: `week/2027-01-04/specs/sun_openings.json`.
+
+## Lab Notes series, FT-IR first (approved 2026-12-29, one reel a week)
+`reel_notes_ftir.py`: notebook-style labelled reel that draws itself, runner `reel_story.py`. Part 1 is "Acetone or ethanol?".
+New part: change STEPS, the title and the draw scenes. Keep the "simplified sketch" label on any curve that isn't measured data.
+Topics 2 to 6, sources and quiz answers: `lab_notes_series.md` (topics 2 to 6 still need a fact-check).
+Font: Kalam Regular and Bold (google/fonts `ofl/kalam`) in /usr/share/fonts/truetype/google-fonts/ofl/kalam/.

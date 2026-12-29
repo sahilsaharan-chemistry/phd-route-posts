@@ -39,13 +39,16 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 - **Length:** 25-35 s; the roundup up to 40 s. About -16 LUFS. End with a question answerable in one word, then "Follow".
 - **Facts:** open the source itself for every fact and drop what can't be confirmed. Label invented examples as examples.
 - **Everyday chemistry:** everyday topic, one continuous labelled scene. No "fun fact" label, no spinning molecules. Used topics: see the queue.
+- **Lab Notes (owner approved the series 2026-12-29):** from the week of 2027-01-11, ONE of the three everyday chemistry slots each week is a
+  Lab Notes reel (default Thu 13:07, templates/reel_notes_ftir.py, topics in templates/lab_notes_series.md). Part 1 is already made:
+  week/2027-01-11/reels/thu_labnotes.mp4 with its caption. Add it to that week's queue and approval batch as `pending`; do not redraw it.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
 - **Captions:** hook, 3-5 value lines, the question, follow line, at most 5 hashtags. No links or website names on a reel or in openings captions.
 - **Look at preview frames of every reel** and fix overlaps and cut-offs. Never use the owner's personal info.
 - **Setup on a fresh machine:** templates/setup_kokoro.sh, rdkit, and the fonts the templates read from
-  /usr/share/fonts/truetype/google-fonts/ (Anton, Archivo Black, Comic Relief, Lora; fetch from the google/fonts GitHub repository).
+  /usr/share/fonts/truetype/google-fonts/ (Anton, Archivo Black, Comic Relief, Lora, Kalam; fetch from the google/fonts GitHub repository).
 - **Queue + approval:** add the rows as `pending`, commit (mp4s included), push. Put them on the Approvals page in ONE batch `w<Monday>`,
   section "weekly". Then ask ONCE in the project thread, listing day, time and topic, with the page link. Only the owner's approval sets
   `approved`. Changes: fix, re-show, keep `pending`. Never ask on other days.
