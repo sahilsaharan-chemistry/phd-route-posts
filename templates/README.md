@@ -34,3 +34,8 @@ Scene 1 starts mid-animation so frame 1 (the thumbnail) already shows the hook. 
 Replaces the fun-fact and 3D molecule reels. Model: `reel_diagram_soap.py` ("Soap vs Grease"), shared runner `reel_story.py`.
 One labelled scene that changes as the voice explains it: two-colour title, numbered tags, white subtitle box, 25-30 s.
 Everyday topics only. No spinning molecules and no "fun fact" label. Ends with a question answerable in one word.
+
+## PhD Translator, PhD life (approved 2026-12-29)
+Model: `reel_life_says.py`, shared runner `reel_story.py`. Yellow dotted background, blue "says" and orange "you hear" bubbles, penguin.
+A separate hook pair, 4 numbered pairs, then a recap that asks viewers to reply with a number. About 25 s.
+Change STEPS, PAIRS, the hook pair, the bubble labels and the title for each topic. Kind humour only: no real people, no insults.
