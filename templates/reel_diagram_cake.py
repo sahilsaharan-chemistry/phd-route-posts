@@ -2,12 +2,12 @@
 Usage: reel_diagram_cake.py out.mp4 | --preview out.mp4 0.3 0.9"""
 from diagram_kit import *  # noqa
 import random
-STEPS = ["A cake rises because it fills up with gas. That gas comes from a spoon of white powder.",
+STEPS = ["A cake rises because gas builds up inside it. That gas comes from a spoon of white powder.",
          "Baking powder is baking soda plus dry acids. While it stays dry, they don't react.",
          "Add wet batter, and the first acid reacts with the soda. That makes bubbles of carbon dioxide.",
          "In the hot oven, a second acid starts to react. More gas, so the cake rises again.",
          "Then the batter sets around the bubbles, so the cake stays fluffy.",
-         "Pancakes rise the same way! So, which one would you rather eat: cake, or pancakes? Comment one or two, and follow P H D route!"]
+         "Pancakes rise the same way! Which one would you rather eat: cake, or pancakes? Follow P H D route!"]
 WARM = panel("WHY CAKE ", "RISES", (255, 206, 128), (226, 122, 62), (150, 70, 20), (214, 60, 50))
 COOL = panel("WHY CAKE ", "RISES", (206, 232, 255), (128, 176, 226), (150, 70, 20), (214, 60, 50))
 SODA, AC1, AC2 = (60, 130, 235), (244, 150, 30), (222, 60, 70)

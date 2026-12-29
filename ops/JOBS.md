@@ -66,6 +66,9 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
 ## SUNDAY BATCH job (ONE approval for the week)
 Goal set by the owner (2026-12-29): 200 followers by 2027-01-31. The mix may change weekly: the project's coordinator picks it, the owner approves every reel.
 The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a Sunday is 2027-01-11.
+- **Language (owner picked voice sample A, 2026-12-29 13:34Z):** voiced PhD life reels and voiced tracker ads are in Hinglish in the owner's voice
+  (Roman letters on screen; recipe /mnt/project-files/palak-team/samples/hinglish/HOW.md, or ask the "Create Palak's 10-bot content team" thread for the finished file).
+  Guides, chemistry and openings stay in English. Talk to the owner in Hinglish (Roman letters).
 - **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
 - **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
   `ask()` in templates/diagram_kit.py. Never a bare "cake or pancakes?".
@@ -92,7 +95,7 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
   with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. The 5 PhD captions of Dec 30 to Jan 3 have
   the line (owner's yes, 2026-12-29 12:27Z). Never share the Excel file or its download link.
   Munna (Palak's team) reads comments on every reel since 2026-12-29, so no message is needed after publishing.
-  Keep drafting in English: a Hinglish sample is with the owner, and new reel ideas from Palak's team wait for the owner's picks.
+  New reel ideas from Palak's team wait for the owner's picks.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
