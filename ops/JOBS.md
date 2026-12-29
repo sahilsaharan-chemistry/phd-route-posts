@@ -29,10 +29,10 @@ in place as week/2026-12-28/reels/<key>_voice.mp4 (same name). Done for all 8 (c
 (drop it if it can't go out by January 2). mon_four_chemists fills Mon 2027-01-04 13:07. Both are silent (music only): no AI voice label,
 captions exactly as approved, no tracker line.
 
-**WEEK OF 2027-01-04 (page batch w2027-01-04, drafted 2026-12-29):** the batch's items are the ONLY ones that count for these keys. The owner's page decisions on
-the older `voice2_` items: wed_reviewer and thu_guide approved (so those rows stay `approved`; the new items only ask for the music-free file and the tracker line:
-if the owner does not approve them, publish weekly-review/voice2/<key>.mp4 with the caption WITHOUT the tracker line), sat_baking "change: ending not clear", fixed in the new item
-(row `pending`). sun_student (Hinglish, voice A) is made by the "Create Palak's 10-bot content team" thread and still needs its page item and approval.
+**WEEK OF 2027-01-04 (page batch w2027-01-04): all 11 reels approved by the owner** (mon_four_chemists 2026-12-29 12:49Z; the other 10 by decision card 13:55Z,
+with the captions in week/2027-01-04/captions.json incl. the tracker line). Files: <key>_voice.mp4 for wed_reviewer, thu_guide and sat_baking, <key>.mp4 for the rest.
+AI label (`is_ai_generated: true`): tue_popcorn, wed_reviewer, thu_guide, thu_salt, sat_baking, sun_student, sun_openings2. Silent, no label: mon_four_chemists, tue_two_kinds,
+fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
 
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
