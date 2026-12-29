@@ -23,7 +23,7 @@ This repo is PUBLIC: never commit the voice recording, voice samples or any voic
 
 **NO MUSIC (owner said yes, 2026-12-29 13:14Z):** the 8 voice reels of Dec 30 to Jan 3 post WITHOUT background music. Same picture, same voice, same caption.
 Music-free files come from /mnt/project-files/palak-team/revoiced/no-music/<key>.mp4. Check that the video stream is identical to the approved one, then put the file
-in place as week/2026-12-28/reels/<key>_voice.mp4 (same name). Done: wed_supervisor. If one is not ready in time, post the approved file. Silent reels keep their music.
+in place as week/2026-12-28/reels/<key>_voice.mp4 (same name). Done for all 8 (checked: identical video stream). Silent reels keep their music.
 
 **EXTRA (owner approved by card, 2026-12-29 12:49Z):** thu_jan1_plan posts Thu 2026-12-31 19:17 as a 9th reel that week, from a one-time task
 (drop it if it can't go out by January 2). mon_four_chemists fills Mon 2027-01-04 13:07. Both are silent (music only): no AI voice label,

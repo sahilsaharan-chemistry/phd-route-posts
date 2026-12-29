@@ -1,0 +1,19 @@
+{
+ "cover": {"kicker": "Get paid to study", "big": "WHALES\nOR PLANETS", "line": "5 funded PhDs, all in Europe", "tab": ["Closing soon", "Save this list"],
+  "say": "Get paid to study whales, planets, or stained glass! Five funded P H D openings."},
+ "openings": [
+  {"field": "WHALE\nSOUNDS", "name": "Prof. Ana Širović", "place": "NTNU, Trondheim, Norway", "perk": "3 years, funded", "deadline": "31 January 2027",
+   "say": "Marine biology in Norway: study whales and their prey, using sound."},
+  {"field": "STARS &\nPLANETS", "name": "Several PhD projects", "place": "University of Amsterdam, Netherlands", "perk": "From €3,204 a month", "deadline": "25 January 2027",
+   "say": "Astronomy in Amsterdam: from stars and galaxies to planets around other suns."},
+  {"field": "STAINED\nGLASS", "name": "Prof. Wendy Meulebroeck", "place": "VUB, Brussels, Belgium", "perk": "Up to 4 years, funded", "deadline": "31 January 2027",
+   "say": "Physics in Brussels: use light to study historic stained glass windows."},
+  {"field": "ANALYTICAL\nCHEMISTRY", "name": "Prof. Anneli Kruve", "place": "Stockholm University, Sweden", "perk": "Up to 4 years, salaried", "deadline": "22 January 2027",
+   "say": "Chemistry in Stockholm: link a molecule's structure to how instruments see it."},
+  {"field": "CANCER &\nIMMUNITY", "name": "Dr Joseph Tintelnot", "place": "UKE Hamburg, Germany", "perk": "3 years, 65% paid contract", "deadline": "31 January 2027",
+   "say": "And immunology in Hamburg: how food and gut microbes affect cancer treatment."}
+ ],
+ "cta": {"kicker": "Don't miss out", "big": "SAVE &\nSHARE", "line": "5 new openings every Sunday", "tab": ["Follow @phd.route", "New list next Sunday"],
+  "say": "Save this list, and follow P H D route for five more next Sunday!"},
+ "respell": {}
+}
