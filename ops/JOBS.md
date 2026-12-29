@@ -12,7 +12,8 @@ The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG, session_01VvSix6kAsqY6a424T
 
 **VOICE (owner, 2026-12-29):** the owner wants an AI copy of their own voice in every reel. The "Create Palak's 10-bot content team" thread makes
 it and re-voices the 11 approved reels. New versions go on the Approvals page as NEW `pending` items; swap one into the queue only after the
-owner approves that version. Until then the approved Kokoro version keeps its slot. Once the voice is ready, new drafts use it.
+owner approves that version. Until then the approved Kokoro version keeps its slot. They are items `voice2026-12-30_<key>`
+in page batch `voice2026-12-30`; `key`, date and time match the queue row; files: /mnt/project-files/palak-team/revoiced/<key>.mp4. Once the voice is ready, new drafts use it.
 This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
 
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
@@ -35,10 +36,15 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
 3. Find the row with today's New York date and this slot's time_et.
    (A slot can also have a `held` row for the same date and time: ignore it.)
+   - Voice version: if page item `voice2026-12-30_<key>` is approved by the owner, copy its file to week/<Monday>/reels/<key>_voice.mp4, commit,
+     push, and publish THAT file instead, with the same caption. Otherwise publish the already approved version. Never publish both: before posting,
+     check the action history for <key>.mp4 AND <key>_voice.mp4. Afterwards set both page items to "published".
    - `approved`: check it is not already live (Windsor get_action_history for instagram: same video file name, succeeded). If live, only
      record it. Otherwise publish ONCE with Windsor.ai `create_video_post`, connector instagram, account 17841430976833587,
      video_url = raw.githubusercontent.com/sahilsaharan-chemistry/phd-route-posts/<full commit hash>/week/<Monday>/reels/<key>.mp4,
-     caption = captions.json[<key>] in that week folder. Then set `published` + media_id in the queue, set the page item to
+     caption = captions.json[<key>] in that week folder. ALWAYS set `is_ai_generated: true` for a
+     reel with any voiceover (Kokoro or the owner's AI voice): Instagram requires the label for realistic AI voiceovers (help.instagram.com/
+     761121959519495) and it can only be set at creation. Then set `published` + media_id in the queue, set the page item to
      "published" with mediaId, append to data/reels.tsv, commit, push.
      An error or timeout is not proof of failure: check the action history before any retry.
    - anything else, or no row: publish nothing and stay quiet. Never make a replacement post.
