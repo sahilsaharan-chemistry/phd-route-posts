@@ -40,10 +40,10 @@ Shared drawing kit: `diagram_kit.py` (panel, tags, balls). More examples: `reel_
 Model: `reel_life_says.py`, shared runner `reel_story.py`. Yellow dotted background, blue "says" and orange "you hear" bubbles, penguin.
 A separate hook pair, 4 numbered pairs, then a recap that asks viewers to reply with a number. About 25 s.
 Change STEPS, PAIRS, the hook pair, the bubble labels and the title for each topic. Kind humour only: no real people, no insults.
-Other topics: `--spec topic.json` (examples in `week/2027-01-04/specs/`: wed_reviewer, fri_family, sun_plans).
+Other topics: `--spec topic.json` (examples: fri_family and sun_plans in `week/2026-12-28/specs/`).
 
 ## Weekly openings roundup (approved 2026-12-29)
-`reel_roundup.py spec.json out.mp4`: five funded PhDs in one reel in the Template 3 flyer look. Example: `week/2027-01-04/specs/sun_openings.json`.
+`reel_roundup.py spec.json out.mp4`: five funded PhDs in one reel in the Template 3 flyer look. Example: `week/2026-12-28/specs/sun_openings.json`.
 
 ## Lab Notes series, FT-IR first (approved 2026-12-29, one reel a week)
 `reel_notes_ftir.py`: notebook-style labelled reel that draws itself, runner `reel_story.py`. Part 1 is "Acetone or ethanol?".

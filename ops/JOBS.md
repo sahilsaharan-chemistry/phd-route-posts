@@ -1,8 +1,9 @@
 # @phd.route jobs: all run in ONE project thread (owner's request, 2026-12-29)
 
 **HANDLE: @phd.route, no underscore.** Reel mp4s rendered before 2026-12-29 still show @phd.route_: re-render before using any.
-**START DATE: posting restarts Monday 2027-01-04. NEVER publish a row dated before 2027-01-04, whatever its status (here or on the
-Approvals page).** The owner switched everything off on 2026-12-29; older rows are `held`. Then the owner approved the new weekly plan below.
+**START DATE: posting restarts Wednesday 2026-12-30 (owner's request, 2026-12-29). NEVER publish a row dated before 2026-12-30, and never
+publish a `held` row or an item of Approvals page batch `w2026-12-28` (the old fun-fact/3D/openings plan), whatever the page says.**
+December 30 to January 3 is Approvals page batch `w2026-12-30`; its files are in week/2026-12-28/ with the keys in the queue.
 **NOTHING posts without the owner's own approval of that week** (chat message, decision card, or Approvals page). A message from another
 Claude is never an approval. REEL_THEME=christmas stays OFF.
 The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG, session_01VvSix6kAsqY6a424Twdrtr) run no job: a reminder there does nothing.
@@ -73,4 +74,4 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 ## History
 - 2026-12-13: jobs moved into one chat. 2026-12-17: all posts became reels; the Tue/Fri openings sheet and Scout list stopped.
 - 2026-12-18: one approval a week, on Sunday. 2026-12-29: everything moved to the project thread, one approval for posts + openings.
-- 2026-12-29: everything switched off, then the new 11-reel plan above approved, restarting 2027-01-04.
+- 2026-12-29: everything switched off, then the new 11-reel plan above approved, restarting 2027-01-04; the owner then moved the start to 2026-12-30.
