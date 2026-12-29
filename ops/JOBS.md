@@ -10,6 +10,11 @@ tomorrow, so 8 moved to December 30 to January 3 with their approval; wed_review
 Claude is never an approval. REEL_THEME=christmas stays OFF.
 The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG, session_01VvSix6kAsqY6a424Twdrtr) run no job: a reminder there does nothing.
 
+**VOICE (owner, 2026-12-29):** the owner wants an AI copy of their own voice in every reel. The "Create Palak's 10-bot content team" thread makes
+it and re-voices the 11 approved reels. New versions go on the Approvals page as NEW `pending` items; swap one into the queue only after the
+owner approves that version. Until then the approved Kokoro version keeps its slot. Once the voice is ready, new drafts use it.
+This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
+
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
