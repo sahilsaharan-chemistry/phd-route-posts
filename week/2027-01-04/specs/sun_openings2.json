@@ -1,6 +1,6 @@
 {
  "cover": {"kicker": "Get paid to study", "big": "WHALES\nOR PLANETS", "line": "5 funded PhDs, all in Europe", "tab": ["Closing soon", "Save this list"],
-  "say": "Get paid to study whales, planets, or stained glass! Five funded P H D openings."},
+  "say": "Get paid to study whales, planets, or stained glass! Here are five funded P H D positions."},
  "openings": [
   {"field": "WHALE\nSOUNDS", "name": "Prof. Ana Širović", "place": "NTNU, Trondheim, Norway", "perk": "3 years, funded", "deadline": "31 January 2027",
    "say": "Marine biology in Norway: study whales and their prey, using sound."},

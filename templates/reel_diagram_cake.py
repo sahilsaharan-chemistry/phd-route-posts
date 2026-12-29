@@ -6,7 +6,8 @@ STEPS = ["A cake rises because it fills up with gas. That gas comes from a spoon
          "Baking powder is baking soda plus dry acids. While it stays dry, they don't react.",
          "Add wet batter, and the first acid reacts with the soda. That makes bubbles of carbon dioxide.",
          "In the hot oven, a second acid starts to react. More gas, so the cake rises again.",
-         "Then the batter sets around the bubbles, and it stays fluffy. Which one: cake or pancakes? Follow P H D route!"]
+         "Then the batter sets around the bubbles, so the cake stays fluffy.",
+         "Pancakes rise the same way! So, which one would you rather eat: cake, or pancakes? Comment one or two, and follow P H D route!"]
 WARM = panel("WHY CAKE ", "RISES", (255, 206, 128), (226, 122, 62), (150, 70, 20), (214, 60, 50))
 COOL = panel("WHY CAKE ", "RISES", (206, 232, 255), (128, 176, 226), (150, 70, 20), (214, 60, 50))
 SODA, AC1, AC2 = (60, 130, 235), (244, 150, 30), (222, 60, 70)
@@ -40,8 +41,22 @@ def heat(img, tg):
         x = 150 + k * 130; d.line([(x + 14 * math.sin(tg * 4 + j * .7 + k), 1455 - j * 8) for j in range(10)], fill=(255, 92, 40), width=10, joint="curve")
 
 
+def slice_(img, x, y, t):
+    d = ImageDraw.Draw(img); d.ellipse([x - 170, y + 90, x + 170, y + 150], fill=(206, 216, 232), outline=NAVY, width=5)
+    d.polygon([(x - 130, y - 40), (x + 130, y - 90), (x + 130, y + 110), (x - 130, y + 110)], fill=(238, 186, 104), outline=NAVY, width=5); d.polygon([(x - 130, y - 40), (x + 40, y - 130), (x + 130, y - 90)], fill=(160, 92, 36), outline=NAVY, width=5); d.rectangle([x - 127, y + 22, x + 127, y + 44], fill=(255, 246, 226))
+    for a, b, r in ((-80, 72, 12), (-20, 80, 9), (50, 66, 14), (95, 0, 11), (20, -20, 13), (-60, -8, 9), (90, 86, 8)): d.ellipse([x + a - r, y + b - r, x + a + r, y + b + r], fill=(252, 226, 168), outline=(180, 116, 50), width=3)
+
+
+def stack(img, x, y, t):
+    d = ImageDraw.Draw(img); d.ellipse([x - 175, y + 80, x + 175, y + 150], fill=(206, 216, 232), outline=NAVY, width=5)
+    for k in range(4):
+        yy = y + 66 - k * 44; d.rounded_rectangle([x - 135, yy - 22, x + 135, yy + 26], 24, fill=(250, 214, 140), outline=NAVY, width=5); d.ellipse([x - 135, yy - 42, x + 135, yy + 6], fill=(206, 134, 60), outline=NAVY, width=5)
+    d.ellipse([x - 90, y - 102, x + 90, y - 72], fill=(150, 76, 20)); d.rounded_rectangle([x + 44, y - 92, x + 72, y - 10], 14, fill=(150, 76, 20)); d.rounded_rectangle([x - 34, y - 122, x + 30, y - 84], 8, fill=(255, 236, 120), outline=NAVY, width=4)
+
+
 def draw(img, i, t, dur, tg):
     img.paste(WARM if i in (0, 3) else COOL); u = t / dur
+    if i == 5: ask(img, ("Which one would", "you rather eat?"), "Cake", "Pancakes", slice_, stack, t); return
     if i == 0:
         heat(img, tg); cake(img, .12 + .88 * ease(u / .85 + .08), .35 + .65 * ease(u / .7), tg, ease(u)); tag(img, "?", "Where does the gas come from?", None, 440, RED)
     if i == 1:

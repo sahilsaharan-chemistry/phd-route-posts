@@ -5,7 +5,8 @@ STEPS = ["Salt isn't hot, but it melts ice. Here's how.",
          "At zero degrees Celsius, ice and water keep swapping. Some ice melts, and some water freezes, at the same speed.",
          "Now add salt. It dissolves in the water, and gets in the way. Less water can freeze back onto the ice.",
          "But the ice keeps melting. So melting wins, and the ice shrinks.",
-         "There's a limit. Below about minus 21 degrees Celsius, table salt stops working. Do you get snow? Follow P H D route!"]
+         "There's a limit. Below about minus 21 degrees Celsius, table salt stops working.",
+         "Does it snow where you live? Comment one for yes, two for no, and follow P H D route!"]
 BASE = panel("SALT ", "VS ICE", (20, 74, 140), (70, 160, 220), AMBER, BLUE)
 ICE, WAT, NA, CL = (206, 236, 255), (60, 150, 240), (150, 90, 220), (40, 175, 100)
 
@@ -37,8 +38,23 @@ def thermo(img, x, y0, y1, val):  # -30..+10
 def grain(d, x, y, s): d.rectangle([x - s, y - s, x + s, y + s], fill="white", outline=(150, 170, 200), width=3)
 
 
+def snow(img, x, y, t):
+    d = ImageDraw.Draw(img)
+    for k in range(6):
+        a = k * math.tau / 6 + t * .25; e = (x + math.cos(a) * 150, y + math.sin(a) * 150); d.line([(x, y), e], fill=(60, 150, 235), width=14)
+        for r in (75, 115):
+            for s in (-1, 1): b = a + s * .9; px, py = x + math.cos(a) * r, y + math.sin(a) * r; d.line([(px, py), (px + math.cos(b) * 42, py + math.sin(b) * 42)], fill=(60, 150, 235), width=11)
+
+
+def sun(img, x, y, t):
+    d = ImageDraw.Draw(img)
+    for k in range(12): a = k * math.tau / 12 + t * .25; d.line([(x + math.cos(a) * 105, y + math.sin(a) * 105), (x + math.cos(a) * 155, y + math.sin(a) * 155)], fill=(245, 160, 30), width=14)
+    d.ellipse([x - 85, y - 85, x + 85, y + 85], fill=(255, 206, 60), outline=NAVY, width=6)
+
+
 def draw(img, i, t, dur, tg):
     img.paste(BASE); u = t / dur
+    if i == 5: ask(img, ("Does it snow", "where you live?"), "Yes", "No", snow, sun, t); return
     if i == 0:
         d = ImageDraw.Draw(img); m = ease(u / 1.0); s = 250 - 60 * m; cx, by = 540, 1330
         d.ellipse([cx - 330 - 90 * m, by - 50, cx + 330 + 90 * m, by + 70], fill=(120, 200, 250), outline="white", width=5)

@@ -44,3 +44,16 @@ def ball(img, x, y, r, col, letter=None):
 
 def mix(a, b, k):
     k = max(0, min(1, k)); return tuple(int(p + (q - p) * k) for p, q in zip(a, b))
+
+
+def ask(img, title, a, b, art_a, art_b, t):
+    """Closing question that explains itself: a full question on top, two drawn choices, "comment 1 or 2" below."""
+    d = ImageDraw.Draw(img); d.rounded_rectangle([X0, Y0, X1, Y1], 46, fill=(255, 250, 236), outline=NAVY, width=7)
+    for k, s in enumerate(title): d.text((W / 2, 435 + k * 78), s, font=F(60, "ExtraBold"), fill=NAVY, anchor="ma")
+    for k, (x0, name, art, c) in enumerate(((90, a, art_a, BLUE), (560, b, art_b, RED))):
+        q = ease((t - .15 - .25 * k) / .3); y0 = int(640 + 40 * (1 - q)); y1 = y0 + 600; cx = x0 + 215
+        if q <= 0: continue
+        d.rounded_rectangle([x0, y0, x0 + 430, y1], 36, fill="white", outline=c, width=9); art(img, cx, y0 + 270, t); d = ImageDraw.Draw(img)
+        d.ellipse([x0 - 18, y0 - 28, x0 + 82, y0 + 72], fill=c, outline="white", width=6); d.text((x0 + 32, y0 + 22), str(k + 1), font=F(58, "ExtraBold"), fill="white", anchor="mm")
+        d.text((cx, y1 - 66), name, font=F(58, "ExtraBold"), fill=NAVY, anchor="mm")
+    if t > .9: d.rounded_rectangle([250, 1300, 830, 1410], 50, fill=NAVY); d.text((W / 2, 1355), "Comment 1 or 2", font=F(58, "ExtraBold"), fill="white", anchor="mm")

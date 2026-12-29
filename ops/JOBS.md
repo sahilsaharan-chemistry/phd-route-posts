@@ -32,8 +32,8 @@ captions exactly as approved, no tracker line.
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
-| Tue, Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
-| Fri 09:41 | Best science story of the week: best paper or AI result | templates/reel_info.py |
+| Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
+| Tue, Fri 09:41 | Silent "types of chemists" or lab joke (from 2027-01-04; before that a second guide and a news reel) | templates/reel_relatable_*.py |
 | Tue, Thu, Sat 13:07 | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
 | Mon, Wed, Fri, Sun 13:07 | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
 | Sun 17:13 | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
@@ -49,10 +49,9 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
 3. Find the row with today's New York date and this slot's time_et.
    (A slot can also have a `held` row for the same date and time: ignore it.)
-   - Voice version: if page item `voice2_<key>` exists and is approved by the owner, copy /mnt/project-files/weekly-review/voice2/<key>.mp4
-     (only if its sha256 equals the item's `sha256`; otherwise publish the approved computer-voice version) to week/<Monday>/reels/<key>_voice.mp4, commit,
-     push, and publish THAT file instead, with the same caption. Otherwise publish the already approved version. Never publish both: before posting,
-     check the action history for <key>.mp4 AND <key>_voice.mp4. Afterwards set both page items to "published".
+   - Voice version: if week/<Monday>/reels/<key>_voice.mp4 exists, publish THAT file as it is in the repo (never copy the older file with music from
+     weekly-review/voice2 over it). Never publish both versions: before posting, check the action history for <key>.mp4 AND <key>_voice.mp4.
+     Afterwards set the page items to "published".
    - `approved`: check it is not already live (Windsor get_action_history for instagram: same video file name, succeeded). If live, only
      record it. Otherwise publish ONCE with Windsor.ai `create_video_post`, connector instagram, account 17841430976833587,
      video_url = raw.githubusercontent.com/sahilsaharan-chemistry/phd-route-posts/<full commit hash>/week/<Monday>/reels/<key>.mp4,
@@ -65,6 +64,11 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
 4. Tell the owner only if something failed.
 
 ## SUNDAY BATCH job (ONE approval for the week)
+Goal set by the owner (2026-12-29): 200 followers by 2027-01-31. The mix may change weekly: the project's coordinator picks it, the owner approves every reel.
+The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a Sunday is 2027-01-11.
+- **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
+- **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
+  `ask()` in templates/diagram_kit.py. Never a bare "cake or pancakes?".
 Skip any slot that already has a row for next week. Files go in week/<next Monday>/ (specs/, reels/, captions.json); copy the latest week.
 - **Hook:** about 90% of viewers skipped guides and openings within 3 seconds, so open with what the viewer gets, never with a deadline.
 - **Length:** 25-35 s; the roundup up to 40 s. About -16 LUFS. End with a question answerable in one word, then "Follow".
@@ -116,4 +120,5 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 ## History
 - 2026-12-13: jobs moved into one chat. 2026-12-17: all posts became reels; the Tue/Fri openings sheet and Scout list stopped.
 - 2026-12-18: one approval a week, on Sunday. 2026-12-29: everything moved to the project thread, one approval for posts + openings.
+- 2026-12-29: from 2027-01-04 the Tuesday guide and Friday news became two silent chemist jokes; music removed under voices.
 - 2026-12-29: everything switched off, then the new 11-reel plan above approved, restarting 2027-01-04; the owner then moved the start to 2026-12-30.

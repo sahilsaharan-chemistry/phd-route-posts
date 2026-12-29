@@ -5,7 +5,8 @@ STEPS = ["Every popcorn kernel hides a little water. Heat turns it into a tiny p
          "The hard shell is sealed. As the kernel heats up, the water turns to steam, and the steam is trapped.",
          "At about 180 degrees Celsius, the pressure inside is about ten times normal air pressure. The shell breaks!",
          "The steam rushes out. The soft, hot starch puffs up into foam, then sets as it cools.",
-         "Kernels that don't pop? Often the shell is cracked, so the steam leaks out. Salty or sweet? Follow P H D route!"]
+         "Kernels that don't pop? Often the shell is cracked, so the steam leaks out.",
+         "How do you like your popcorn: one, salty, or two, sweet? Tell us below, and follow P H D route!"]
 BASE = panel("WHY ", "POPCORN POPS", (255, 226, 170), (240, 150, 90), RED, AMBER)
 GOLD, SHELL, STARCH = (250, 190, 50), (196, 116, 20), (255, 246, 214); CX, CY = 540, 880
 
@@ -47,8 +48,19 @@ def steam(img, x, y, r, a=190):
     l = Image.new("RGBA", (int(r * 2) + 2,) * 2); ImageDraw.Draw(l).ellipse([0, 0, r * 2, r * 2], fill=(255, 255, 255, int(max(0, a)))); img.alpha_composite(l, (int(max(0, x - r)), int(max(0, y - r))))
 
 
+def salty(img, x, y, t):
+    flake(img, x, y, .55); d = ImageDraw.Draw(img)
+    for k in range(14): a, r = k * 2.4, 34 * math.sqrt(k + 1); X, Y = x + math.cos(a) * r, y - 30 + math.sin(a) * r * .8; d.rectangle([X - 7, Y - 7, X + 7, Y + 7], fill="white", outline=(120, 140, 170), width=3)
+
+
+def sweet(img, x, y, t):
+    flake(img, x, y, .55); d = ImageDraw.Draw(img)
+    for a, b, r, l in ((-62, -86, 34, 70), (0, -104, 40, 110), (62, -84, 34, 60)): d.ellipse([x + a - r - 6, y + b - r * .7, x + a + r + 6, y + b + r * .7], fill=(176, 92, 24)); d.rounded_rectangle([x + a - 14, y + b, x + a + 14, y + b + l], 14, fill=(176, 92, 24))
+
+
 def draw(img, i, t, dur, tg):
     img.paste(BASE); u = t / dur
+    if i == 5: ask(img, ("How do you like", "your popcorn?"), "Salty", "Sweet", salty, sweet, t); return
     if i == 4:
         flake(img, 300, 920, .78); kernel(img, 780, 900, 165, True); d = ImageDraw.Draw(img)
         for k in range(7):
