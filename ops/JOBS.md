@@ -34,6 +34,10 @@ with the captions in week/2027-01-04/captions.json incl. the tracker line). File
 AI label (`is_ai_generated: true`): tue_popcorn, wed_reviewer, thu_guide, thu_salt, sat_baking, sun_student, sun_openings2. Silent, no label: mon_four_chemists, tue_two_kinds,
 fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
 
+**WINDSOR PLAN CHANGE:** the owner's Windsor.ai trial becomes the free plan on 2027-01-05 and the owner stays on free. Publishing there on the free plan is likely, not
+certain. If a publish is refused for a plan or permission reason, do not retry: tell the owner at once, with /mnt/project-files/weekly-review/backup-jan-4-to-10/ (files numbered in
+posting order + captions.md) so they can schedule in Meta Business Suite. For later weeks make the same kind of folder.
+
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
