@@ -61,6 +61,10 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    - Voice version: if week/<Monday>/reels/<key>_voice.mp4 exists, publish THAT file as it is in the repo (never copy the older file with music from
      weekly-review/voice2 over it). Never publish both versions: before posting, check the action history for <key>.mp4 AND <key>_voice.mp4.
      Afterwards set the page items to "published".
+   - Handle check (from Palak's team, 2026-12-29): read the live profile (Windsor get_data, connector instagram, fields username, biography, website) and compare
+     it with the handle, link and price in the caption and on screen. Values on 2026-12-29: phd.route, https://topmate.io/phd.route/2492705, INR 99. A changed bio
+     TEXT is fine. If the handle, link or price really differs, hold the reel and tell the owner; never edit an approved item. If the profile can't be read,
+     compare with the values above and go on.
    - `approved`: check it is not already live (Windsor get_action_history for instagram: same video file name, succeeded). If live, only
      record it. Otherwise publish ONCE with Windsor.ai `create_video_post`, connector instagram, account 17841430976833587,
      video_url = raw.githubusercontent.com/sahilsaharan-chemistry/phd-route-posts/<full commit hash>/week/<Monday>/reels/<key>.mp4,
@@ -81,6 +85,7 @@ The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a 
 - **New drafts only (from Palak's team, 2026-12-29; approved reels stay as they are):** the follow line gives a reason. Chemistry: "Follow @phd.route for everyday
   chemistry in 30 seconds." PhD life (Hinglish): "Aapka supervisor bhi yahi bolta hai? Follow @phd.route." (fit it to the joke). Guide: "New PhD guide every
   Thursday. Follow @phd.route." The very FIRST frame shows the title. The handle is @phd.route, never the old one with an underscore at the end.
+- **Handle check** before the approval is sent: same comparison as in the PUBLISH job, for every reel and caption in the batch.
 - **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
 - **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
   `ask()` in templates/diagram_kit.py. Never a bare "cake or pancakes?".
