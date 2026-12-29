@@ -62,6 +62,7 @@ Jokes are kind, about the work and never about a person. Words, drawings and lay
 Off by default. When `VOICE_REF` is set, `kokoro_lines()` in reel3d.py sends every line to `voice_clone.py` and the reel re-times itself. If a line can't be made, the render stops, so the default voice never slips in.
 Setup once: `python3 -m venv /tmp/voice/v`, then `pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0 torchaudio==2.6.0` and `pip install chatterbox-tts "setuptools<81" faster-whisper num2words`.
 Run any template with `VOICE_REF=<private reference wav> VOICE_PY=/tmp/voice/v/bin/python VOICE_CACHE=/tmp/voice/cache python3 templates/<script> ...`.
+- Style: `VOICE_EXAG` (expression), `VOICE_CFG` (lower = slower), `VOICE_PAUSE` (seconds between sentences), `VOICE_RATE` (letters per second, evens out the speed between lines). Calm: 0.4, 0.3, 0.45, 12.5. Lively: 0.75, 0.35, 0.25, 14.5.
 - About 5 s of work per second of speech. At most 2 renders at once: each needs about 5 GB of memory.
 - Read the log. `CHECK` means the transcript differs from the script: look at that line before using the reel. Very short openers ("Quick chat?") are the weak spot.
 - NEVER commit the recording, the reference wav, the cache or a model. This repo is public. Only for the owner's own reels.
