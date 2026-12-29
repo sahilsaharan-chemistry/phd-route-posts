@@ -26,7 +26,7 @@ This repo is PUBLIC: never commit the voice recording, voice samples or any voic
 | Tue, Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
 | Fri 09:41 | Best science story of the week: best paper or AI result | templates/reel_info.py |
 | Tue, Thu, Sat 13:07 | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
-| Mon, Wed, Fri, Sun 13:07 | PhD life, "PhD Translator" style | templates/reel_life_says.py --spec |
+| Mon, Wed, Fri, Sun 13:07 | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
 | Sun 17:13 | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
 | Sun 15:23 | Sunday batch: draft all of next week, ask for one approval | below |
 
@@ -64,10 +64,19 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 - **Lab Notes (owner approved the series 2026-12-29):** from the week of 2027-01-11, ONE of the three everyday chemistry slots each week is a
   Lab Notes reel (default Thu 13:07, templates/reel_notes_ftir.py, topics in templates/lab_notes_series.md). Part 1 is already made:
   week/2027-01-11/reels/thu_labnotes.mp4 with its caption. Add it to that week's queue and approval batch as `pending`; do not redraw it.
-- **PhD life mix (owner approved 2026-12-29):** from the week of 2027-01-11, the four PhD life reels are 2 PhD Translator (Mon, Fri) + 1 silent lab
+- **PhD life mix (owner approved 2026-12-29):** from the week of 2027-01-11, the four PhD life reels are 1 PhD Translator (Mon) + the tracker ad (Fri) + 1 silent lab
   joke (Wed, templates/reel_relatable_repeat.py) + 1 silent one-idea drawing (Sun, templates/reel_drawn_plan_vs_real.py), 9-12 s, music only.
   Already made for that week, with captions: wed_joke.mp4 and sun_drawn.mp4 in week/2027-01-11/reels/. Queue them as `pending`; do not redraw.
   The "Create Palak's 10-bot content team" thread may send up to two topic ideas each Sunday before the batch. Ideas only: use our own words and art.
+- **Tracker ads (owner, 2026-12-29: "constantly make ads of our tracker sheet in reel or caption"):** from the week of 2027-01-04, each week:
+  1. One reel is a FRESH ad for the PhD Application Tracker (Excel, INR 99). It takes the Friday 13:07 PhD life slot, so the total stays 11 (3 PhD life
+     + 1 ad). New hook and angle each time (deadlines, supervisor follow-ups, missing letters, comparing offers). Only claim what the sheet does:
+     see /mnt/project-files/palak-team/tracker-for-sale/sales-text.md. No promise of admission; label example data. First ad: reels/promo/2026-12-29-tracker.mp4.
+  2. One short tracker line in the captions of the PhD guides, PhD life reels and the openings roundup (not chemistry or news), e.g.
+     "Tracking many applications? Our Excel tracker is INR 99 (use the rupee sign): link in bio." Use the owner's approved wording once it is known.
+  The wed_reviewer and thu_guide captions (Jan 6, 7) were approved WITHOUT the line: show the new captions in the Sunday approval, and publish them
+  with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. Dec 30 to Jan 3 captions stay as approved
+  unless the owner approves new wording. Never share the Excel file or its download link.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
