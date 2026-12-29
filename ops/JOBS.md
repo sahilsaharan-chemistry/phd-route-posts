@@ -12,8 +12,10 @@ The two old chats (session_01VvSix7HvLry5Y5oZFWd3vG, session_01VvSix6kAsqY6a424T
 
 **VOICE (owner, 2026-12-29):** the owner wants an AI copy of their own voice in every reel. The "Create Palak's 10-bot content team" thread makes
 it and re-voices the 11 approved reels. New versions go on the Approvals page as NEW `pending` items; swap one into the queue only after the
-owner approves that version. Until then the approved Kokoro version keeps its slot. They are items `voice2026-12-30_<key>`
-in page batch `voice2026-12-30`; `key`, date and time match the queue row; files: /mnt/project-files/palak-team/revoiced/<key>.mp4. Once the voice is ready, new drafts use it.
+owner approves that version. Until then the approved Kokoro version keeps its slot.
+The first set (page batch `voice2026-12-30`) was withdrawn on 2026-12-29 because the owner asked for changes: NEVER publish it. The new set will be
+items `voice2_<key>` in page batch `voice2`; `key`, date and time match the queue row; `sha256` is the exact file the owner saw.
+Once the voice is ready, new drafts use it.
 This repo is PUBLIC: never commit the voice recording, voice samples or any voice model here. Finished reels only.
 
 ## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
@@ -36,7 +38,8 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
 3. Find the row with today's New York date and this slot's time_et.
    (A slot can also have a `held` row for the same date and time: ignore it.)
-   - Voice version: if page item `voice2026-12-30_<key>` is approved by the owner, copy its file to week/<Monday>/reels/<key>_voice.mp4, commit,
+   - Voice version: if page item `voice2_<key>` exists and is approved by the owner, copy /mnt/project-files/palak-team/revoiced/<key>.mp4
+     (only if its sha256 equals the item's `sha256`; otherwise publish the approved computer-voice version) to week/<Monday>/reels/<key>_voice.mp4, commit,
      push, and publish THAT file instead, with the same caption. Otherwise publish the already approved version. Never publish both: before posting,
      check the action history for <key>.mp4 AND <key>_voice.mp4. Afterwards set both page items to "published".
    - `approved`: check it is not already live (Windsor get_action_history for instagram: same video file name, succeeded). If live, only
