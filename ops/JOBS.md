@@ -53,7 +53,9 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
      "published" with mediaId, append to data/reels.tsv, commit, push.
      An error or timeout is not proof of failure: check the action history before any retry.
    - anything else, or no row: publish nothing and stay quiet. Never make a replacement post.
-4. Tell the owner only if something failed.
+4. When a reel with the tracker line or a tracker ad is live, send its media id and link to the thread "Create Palak's 10-bot content team"
+   (cmsg_01WdKrR1C29BXPvrpKy714tBHVG71dAFazsnvWHjCXyhxp), which answers TRACKER comments.
+5. Tell the owner only if something failed.
 
 ## SUNDAY BATCH job (ONE approval for the week)
 Skip any slot that already has a row for next week. Files go in week/<next Monday>/ (specs/, reels/, captions.json); copy the latest week.
@@ -72,11 +74,11 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
   1. One reel is a FRESH ad for the PhD Application Tracker (Excel, INR 99). It takes the Friday 13:07 PhD life slot, so the total stays 11 (3 PhD life
      + 1 ad). New hook and angle each time (deadlines, supervisor follow-ups, missing letters, comparing offers). Only claim what the sheet does:
      see /mnt/project-files/palak-team/tracker-for-sale/sales-text.md. No promise of admission; label example data. First ad: reels/promo/2026-12-29-tracker.mp4.
-  2. One short tracker line in the captions of the PhD guides, PhD life reels and the openings roundup (not chemistry or news), e.g.
-     "Tracking many applications? Our Excel tracker is INR 99 (use the rupee sign): link in bio." Use the owner's approved wording once it is known.
+  2. One short tracker line in the captions of the PhD guides, PhD life reels and the openings roundup (not chemistry or news). Approved wording:
+     "📋 Applying for a PhD? Track every deadline in one Excel sheet, ₹99. Link in bio or comment TRACKER."
   The wed_reviewer and thu_guide captions (Jan 6, 7) were approved WITHOUT the line: show the new captions in the Sunday approval, and publish them
-  with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. Dec 30 to Jan 3 captions stay as approved
-  unless the owner approves new wording. Never share the Excel file or its download link.
+  with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. The 5 PhD captions of Dec 30 to Jan 3 have
+  the line (owner's yes, 2026-12-29 12:27Z). Never share the Excel file or its download link.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
   university's OWN page. "Prof." only for professors, otherwise "Dr".
