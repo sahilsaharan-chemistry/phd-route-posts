@@ -64,6 +64,8 @@ Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" re
 **FINAL PLAN (owner confirmed all 14 points by card, 2026-12-30 07:11Z to 07:12Z; full list: "FINAL" in /mnt/project-files/palak-team/meetings/2026-12-30.md).** For new drafts:
 - Looks: PhD life = yellow; openings = cream flyer; guides and information = cream graph paper with at most one small sketch per screen (templates/reel_paper.py + sketch.py);
   chemistry = one big real object in a frame. Bigger text, less empty space. Same logo. Reels already made for Jan 4 to 10 are not redone for the look.
+- **OBJECTS IN 3D (owner, 2026-12-30 11:05Z: "aagey se objects reel mai 3D banana"):** real objects in every new reel (flask, cup, food...) are drawn in 3D, not flat. The small sketches of the
+  graph-paper look stay sketches (coordinator's reading). Reels already drafted are not redone. The New Year reel's flask is being remade in 3D by Palak's team: use only their final file.
 - Molecules: checked on 10 sites, at least 3 matches. Themes from that week's festival or event.
 - Once Sunday's plan is approved it does NOT change during the week, except to fix a mistake.
 - PhD life stays Hinglish (owner's voice). The plan is confirmed, the individual reels are not: everything from Jan 4 waits for Sunday's approval.
