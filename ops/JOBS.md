@@ -95,7 +95,7 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
    the text has to be true for the owner. Texts: /mnt/project-files/palak-team/leads/first_comments.csv, matched by key, with `true_only_if`; write the India time
    in `given_to_sahil` afterwards (re-read the file just before, change only that cell). No row for the key: send only the link. NEVER post the comment
    ourselves. Not for wed_supervisor 2026-12-30: Palak's team sends that one.
-   The owner sleeps from 10 PM India time (2026-12-30 06:29Z), so after a 23:37 reel send NOTHING at night: the 08:53 India task sends it the next morning.
+   The owner sleeps from 10 PM India time (2026-12-30 06:29Z), so after a 23:37 reel send NOTHING: Palak's team sends its link and comment at 08:17 the next morning. This thread sends only for 09:41, 19:13 and 19:17 reels.
 
 ## SUNDAY BATCH job (ONE approval for the week)
 Goal set by the owner (2026-12-29): 200 followers by 2027-01-31. The mix may change weekly: the project's coordinator picks it, the owner approves every reel.
