@@ -5,19 +5,19 @@
  "title": "WHY DO ROASTED|PEANUTS SMELL?",
  "subtitle": "2,5-dimethylpyrazine · C₆H₈N₂",
  "zoom": 1.05,
- "seconds": 20.5,
- "endlen": 5.0,
+ "seconds": 18.8,
+ "endlen": 4.52,
  "facts": [
   [
-   6.4,
+   6.65,
    "Sugar + amino acids"
   ],
   [
-   9.2,
+   9.92,
    "Starts near 100 °C"
   ],
   [
-   12.0,
+   12.02,
    "70+ pyrazines found"
   ]
  ],
@@ -32,19 +32,19 @@
    "text": "Why do roasted peanuts smell so good?"
   },
   {
-   "t": 3.2,
+   "t": 2.75,
    "text": "Because roasting makes a new molecule."
   },
   {
-   "t": 6.2,
+   "t": 5.85,
    "text": "Heat makes the peanut's sugars and amino acids react."
   },
   {
-   "t": 10.0,
-   "text": "Out come pyrazines. This one is a big part of the roasted smell."
+   "t": 9.62,
+   "text": "That makes pyrazines. This one is a big part of the roasted smell."
   },
   {
-   "t": 15.4,
+   "t": 14.38,
    "text": "Peanuts or popcorn? Tell us, and follow P H D route!"
   }
  ],

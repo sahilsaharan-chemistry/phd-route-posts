@@ -4,19 +4,19 @@
  "title": "WHY DOES|GINGER BURN?",
  "subtitle": "6-gingerol · C₁₇H₂₆O₄",
  "zoom": 1.18,
- "seconds": 20.8,
- "endlen": 4.9,
+ "seconds": 20.3,
+ "endlen": 4.84,
  "facts": [
   [
-   6.2,
+   6.75,
    "Wakes your heat sensor"
   ],
   [
-   8.6,
+   8.65,
    "Same sensor as chilli"
   ],
   [
-   13.6,
+   12.58,
    "Dry ginger: 2x stronger"
   ]
  ],
@@ -31,19 +31,19 @@
    "text": "Why does ginger feel hot, even in cold chai?"
   },
   {
-   "t": 3.3,
-   "text": "Meet gingerol, from fresh ginger."
+   "t": 3.25,
+   "text": "This is gingerol. It comes from fresh ginger."
   },
   {
-   "t": 5.7,
-   "text": "It switches on TRPV1, the same sensor your nerves use to feel heat."
+   "t": 6.45,
+   "text": "It switches on the same sensor your nerves use to feel heat."
   },
   {
-   "t": 10.9,
+   "t": 10.78,
    "text": "Dry the ginger, and some of it becomes shogaol, about twice as strong."
   },
   {
-   "t": 16.0,
+   "t": 15.56,
    "text": "In your chai: ginger or cardamom? Follow P H D route!"
   }
  ],
