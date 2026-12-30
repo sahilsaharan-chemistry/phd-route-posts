@@ -32,7 +32,7 @@ captions exactly as approved, no tracker line.
 **APPROVALS TAKEN BACK (owner, 2026-12-30 06:18Z):** everything dated 2027-01-04 or later is `pending` again, whatever the page or an earlier card says. The owner wants
 to see a final version of all of it on Sunday 2027-01-03 and decides then. Only an approval given AFTER 2026-12-30 06:19Z counts for these rows; ignore older `decidedAt` values.
 Posts up to and including 2027-01-03 keep their approval.
-**CLOCK: INDIA TIME until 2027-01-15 (same message):** the same clock times, now read in Asia/Kolkata: 09:41, 13:07, 17:13, Dec 31 19:17, Sunday batch 15:23. The dates and
+**CLOCK: INDIA TIME until 2027-01-15 (same message):** the same clock times, now read in Asia/Kolkata: 09:41, 13:07, 17:13, Dec 31 19:17. The Sunday batch starts 08:17 and the owner approves at 12:00 PM (owner, 2026-12-30 06:22Z). The dates and
 the `time_et` column in the queue are India dates and times through 2027-01-15, whatever "New York" says below. All tasks were moved on 2026-12-30; a one-time
 task moves them back to New York after January 15. Write times to the owner in India time. A slot can come around twice near a switch: always check the history.
 Fri 2027-01-08 "Are you home for dinner?" may move about two weeks later (three similar jokes that week): show an alternative on Sunday January 3.
@@ -54,7 +54,7 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 | Tue, Thu, Sat 13:07 | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
 | Mon, Wed, Fri, Sun 13:07 | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
 | Sun 17:13 | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
-| Sun 15:23 | Sunday batch: draft all of next week, ask for one approval | below |
+| Sun 08:17, approval at 12:00 | Sunday batch: draft all of next week, ask for one approval | below |
 
 Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
 
