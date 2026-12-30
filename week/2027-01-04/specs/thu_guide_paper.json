@@ -1,0 +1,60 @@
+{
+ "respell": {
+  "KTH": "K T H",
+  "34,300": "thirty four thousand three hundred"
+ },
+ "scenes": [
+  {
+   "tag": "PhD IN SWEDEN",
+   "title": "Get paid to do a PhD.",
+   "hl": "Get paid",
+   "size": 144,
+   "ph": 440,
+   "say": "In Sweden, you get a salary to do a PhD. And there are no tuition fees.",
+   "draw": "note"
+  },
+  {
+   "title": "SEK 34,300 a month.",
+   "hl": "34,300",
+   "body": "**KTH** starting pay, before tax.\nFrom October 2026.",
+   "say": "At KTH, pay starts at 34,300 kronor a month before tax, and rises as you progress.",
+   "ph": 400
+  },
+  {
+   "title": "It's a job.",
+   "hl": "job.",
+   "rows": [
+    [
+     "search",
+     "**Apply** for a post"
+    ],
+    [
+     "money",
+     "**Monthly** salary"
+    ],
+    [
+     "check",
+     "**No** tuition fees"
+    ]
+   ],
+   "say": "That's because it's a job. You apply for an open position and sign an employment contract.",
+   "ph": 400
+  },
+  {
+   "title": "Usually 4 years.",
+   "hl": "4 years.",
+   "body": "Up to **about 5** if you also teach.",
+   "ph": 400,
+   "say": "It's usually four years full time. Teaching up to twenty percent can stretch it to about five.",
+   "draw": "board"
+  },
+  {
+   "title": "Where to look.",
+   "hl": "look.",
+   "body": "Each **university's job board:** Lund, KTH, Uppsala...\n**Save this.**",
+   "say": "Positions are posted on each university's job board. Save this and follow P H D route!",
+   "ph": 400,
+   "draw": "laptop"
+  }
+ ]
+}
