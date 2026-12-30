@@ -423,7 +423,7 @@ def render_frame(bg, atoms, bonds, t, total, spec, particles):
     cam = 9.0
     f = cam / (cam - P[:, 2] / extent * 3.0)
     sx = W / 2 + P[:, 0] * scale * f
-    sy = 900 + P[:, 1] * scale * f
+    sy = 900 - P[:, 1] * scale * f
     order = np.argsort(P[:, 2])
     zmin, zmax = P[:, 2].min(), P[:, 2].max() + 1e-6
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
