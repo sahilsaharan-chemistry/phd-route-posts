@@ -32,7 +32,7 @@ captions exactly as approved, no tracker line.
 **APPROVALS TAKEN BACK (owner, 2026-12-30 06:18Z):** everything dated 2027-01-04 or later is `pending` again, whatever the page or an earlier card says. The owner wants
 to see a final version of all of it on Sunday 2027-01-03 and decides then. Only an approval given AFTER 2026-12-30 06:19Z counts for these rows; ignore older `decidedAt` values.
 Posts up to and including 2027-01-03 keep their approval.
-**CLOCK: INDIA TIME until 2027-01-15 (same message):** slots in Asia/Kolkata: 09:41, 17:07, Dec 31 19:17, Sunday roundup 19:13, weekly carousel Wed 20:11 (own task "Publish: weekly carousel"; wherever a carousel is said to be at Wed 09:41, it is 20:11 India time; when the tasks go back to New York, give that task a New York slot too and tell the owner). The owner moved the 13:07 slot to 5 PM on 2026-12-30 06:23Z; the roundup moved from 17:13 so two reels do not land together. Until 2027-01-15 read "13:07" as 17:07 and "17:13" as 19:13 everywhere below. The Sunday batch starts 08:17 and the owner approves at 12:00 PM (owner, 2026-12-30 06:22Z). The dates and
+**CLOCK: INDIA TIME until 2027-01-15 (same message):** slots in Asia/Kolkata: 09:41, 23:37, Dec 31 19:17, Sunday roundup 19:13, weekly carousel Wed 20:11 (own task "Publish: weekly carousel"; wherever a carousel is said to be at Wed 09:41, it is 20:11 India time; when the tasks go back to New York, give that task a New York slot too and tell the owner). The owner moved the 13:07 slot to 5 PM on 2026-12-30 06:23Z, then at 06:29Z to the late slot that did best before (23:37 India = 13:07 New York). A 23:37 row keeps its evening date even if the job runs past midnight; the roundup moved from 17:13 so two reels do not land together. Until 2027-01-15 read "13:07" as 23:37 and "17:13" as 19:13 everywhere below. The Sunday batch starts 08:17 and the owner approves at 12:00 PM (owner, 2026-12-30 06:22Z). The dates and
 the `time_et` column in the queue are India dates and times through 2027-01-15, whatever "New York" says below. All tasks were moved on 2026-12-30; a one-time
 task moves them back to New York after January 15. Write times to the owner in India time. A slot can come around twice near a switch: always check the history.
 Fri 2027-01-08 "Are you home for dinner?" may move about two weeks later (three similar jokes that week): show an alternative on Sunday January 3.
@@ -51,8 +51,8 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 | --- | --- | --- |
 | Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
 | Tue, Fri 09:41 | Silent "types of chemists" or lab joke (from 2027-01-04; before that a second guide and a news reel) | templates/reel_relatable_*.py |
-| Tue, Thu, Sat 17:07 India | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
-| Mon, Wed, Fri, Sun 17:07 India | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
+| Tue, Thu, Sat 23:37 India | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
+| Mon, Wed, Fri, Sun 23:37 India | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
 | Sun 19:13 India | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
 | Sun 08:17, approval at 12:00 | Sunday batch: draft all of next week, ask for one approval | below |
 
