@@ -73,9 +73,8 @@ Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" re
 voice, version B "lively" (templates/voice_clone.py, Chatterbox, VOICE_REF sahil_ref.wav, VOICE_EXAG=0.75 VOICE_CFG=0.35 VOICE_PAUSE=0.25 VOICE_RATE=14.5, REEL_MUSIC=0). No Kokoro voice. Reels
 approved through 2027-01-03 stay as they are.
 **MEETING FIRST (same message):** no reel is made or changed until the meeting has ended and the owner has confirmed its final decisions (multiple choice form in the meeting thread). Then build once.
-**NEW YEAR (owner, 2026-12-30 07:04Z):** Thu 2026-12-31 23:37 India is the New Year wish reel (thu_newyear_wish, `pending`; Palak's team sends the final file with a tune, and the
-owner's approval). music only, so no AI label. FALLBACK (the meeting told the owner): if the wish is not approved by 22:30 India on Dec 31, the 23:37 job publishes thu_soap (approved) there instead,
-marks it published, and it must NOT run again on January 1. Otherwise thu_soap moved to Fri 2027-01-01 19:17 India (own one-time task).
+**NEW YEAR:** Thu 2026-12-31 23:37 India is the New Year wish reel (thu_newyear_wish), APPROVED by the owner by card 2026-12-30 13:05Z: week/2026-12-28/reels/thu_newyear_wish.mp4 (sha256 457445c0...),
+music only, no AI label. thu_soap posts Fri 2027-01-01 19:17 India (own one-time task), not on Dec 31.
 **CAROUSELS STOPPED (owner, 2026-12-30 06:38Z):** no carousel is made, shown or published; the slot's task is off and wed_first_email stays `held`. The owner reviews this
 about two weeks later (around 2027-01-13). The next paragraph applies only if carousels come back.
 **STRUCTURE CHECK (same message):** Palak's team's former Carousel Maker now confirms every chemical structure, formula and reaction in a reel on several reference sites
