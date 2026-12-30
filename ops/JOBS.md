@@ -42,6 +42,8 @@ with the captions in week/2027-01-04/captions.json incl. the tracker line). File
 AI label (`is_ai_generated: true`): tue_popcorn, wed_reviewer, thu_guide, thu_salt, sat_baking, sun_student, sun_openings2. Silent, no label: mon_four_chemists, tue_two_kinds,
 fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
 
+**WINDSOR FREE PLAN, checked 2026-12-30:** windsor.ai/pricing says read and write functions are on every plan, and Forever Free keeps 1 source and 1 account. Only one account is connected
+(instagram), so it fits. NEVER connect a second account: reads pause while more than one is connected. History limit 30 days, daily refresh. Not proven until the first post on January 5.
 **WINDSOR PLAN CHANGE:** the owner's Windsor.ai trial becomes the free plan on 2027-01-05 and the owner stays on free. Publishing there on the free plan is likely, not
 certain. If a publish is refused for a plan or permission reason, do not retry: tell the owner at once, with /mnt/project-files/weekly-review/backup-jan-4-to-10/ (files numbered in
 posting order + captions.md) so they can schedule in Meta Business Suite. For later weeks make the same kind of folder.
@@ -59,6 +61,12 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 
 Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
 
+**FINAL PLAN (owner confirmed all 14 points by card, 2026-12-30 07:11Z to 07:12Z; full list: "FINAL" in /mnt/project-files/palak-team/meetings/2026-12-30.md).** For new drafts:
+- Looks: PhD life = yellow; openings = cream flyer; guides and information = cream graph paper with at most one small sketch per screen (templates/reel_paper.py + sketch.py);
+  chemistry = one big real object in a frame. Bigger text, less empty space. Same logo. Reels already made for Jan 4 to 10 are not redone for the look.
+- Molecules: checked on 10 sites, at least 3 matches. Themes from that week's festival or event.
+- Once Sunday's plan is approved it does NOT change during the week, except to fix a mistake.
+- PhD life stays Hinglish (owner's voice). The plan is confirmed, the individual reels are not: everything from Jan 4 waits for Sunday's approval.
 **ONE VOICE (owner, 2026-12-30 07:09Z: "tracker ki aawaj achi lagi, ussi awaj mai raho"):** every voiced reel dated 2027-01-04 or later uses the voice of the published tracker reel: the owner's own
 voice, version B "lively" (templates/voice_clone.py, Chatterbox, VOICE_REF sahil_ref.wav, VOICE_EXAG=0.75 VOICE_CFG=0.35 VOICE_PAUSE=0.25 VOICE_RATE=14.5, REEL_MUSIC=0). No Kokoro voice. Reels
 approved through 2027-01-03 stay as they are.
