@@ -38,7 +38,7 @@ fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
 certain. If a publish is refused for a plan or permission reason, do not retry: tell the owner at once, with /mnt/project-files/weekly-review/backup-jan-4-to-10/ (files numbered in
 posting order + captions.md) so they can schedule in Meta Business Suite. For later weeks make the same kind of folder.
 
-## Weekly plan: 11 reels, ONE queue (data/week_queue.tsv)
+## Weekly plan: 11 reels + 1 carousel, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
 | Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
@@ -48,7 +48,13 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 | Sun 17:13 | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
 | Sun 15:23 | Sunday batch: draft all of next week, ask for one approval | below |
 
-Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels, carousels.
+Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
+
+**One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
+Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
+(2 to 10 images, in order, raw.githubusercontent.com URLs pinned to the full commit hash; read the schema with list_actions first). Same rules as reels:
+only after the owner's approval, handle check, history check before any retry. No AI voice label. First one: wed_first_email, 2027-01-06, `pending`, goes in the
+2027-01-03 approval together with the week of 2027-01-11.
 The tasks recur by themselves: never schedule a "next run". Speak to the owner with the thread's own message tool.
 
 ## PUBLISH job (one slot)
