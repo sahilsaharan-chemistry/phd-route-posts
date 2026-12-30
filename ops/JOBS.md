@@ -90,6 +90,11 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
      An error or timeout is not proof of failure: check the action history before any retry.
    - anything else, or no row: publish nothing and stay quiet. Never make a replacement post.
 4. Tell the owner only if something failed.
+5. **First comment (owner agreed 2026-12-30 06:25Z in the team meeting to write it personally), from 2026-12-31 09:41 India time:** as soon as a reel is live, post
+   in this thread, in Hinglish: a short greeting, the reel's Instagram link (permalink, checked live), the comment text in a code block, and one line only if
+   the text has to be true for the owner. Texts: /mnt/project-files/palak-team/leads/first_comments.csv, matched by key, with `true_only_if`; write the India time
+   in `given_to_sahil` afterwards (re-read the file just before, change only that cell). No row for the key: send only the link. NEVER post the comment
+   ourselves. Not for wed_supervisor 2026-12-30: Palak's team sends that one.
 
 ## SUNDAY BATCH job (ONE approval for the week)
 Goal set by the owner (2026-12-29): 200 followers by 2027-01-31. The mix may change weekly: the project's coordinator picks it, the owner approves every reel.
@@ -133,7 +138,7 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
   The wed_reviewer and thu_guide captions (Jan 6, 7) were approved WITHOUT the line: show the new captions in the Sunday approval, and publish them
   with the line only if the owner approves. In that approval, say that the ad replaces one PhD life reel. The 5 PhD captions of Dec 30 to Jan 3 have
   the line (owner's yes, 2026-12-29 12:27Z). Never share the Excel file or its download link.
-  Munna (Palak's team) reads comments on every reel since 2026-12-29, so no message is needed after publishing.
+  Munna (Palak's team) reads comments on every reel since 2026-12-29, so no message to Palak's team is needed after publishing (the owner gets the first-comment message, PUBLISH job step 5).
   New reel ideas from Palak's team wait for the owner's picks.
 - **Roundup:** 5 positions in 5 different fields, closing 7 to 21 days after the post date. Skip data/web_openings_seen.tsv and
   data/chem_openings_seen.tsv, then append the new ones. Open every posting itself (it must still be open) and check the supervisor on the
