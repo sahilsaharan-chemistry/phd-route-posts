@@ -53,8 +53,9 @@ Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" re
 **One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
 Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
 (2 to 10 images, in order, raw.githubusercontent.com URLs pinned to the full commit hash; read the schema with list_actions first). Same rules as reels:
-only after the owner's approval, handle check, history check before any retry. No AI voice label. First one: wed_first_email, 2027-01-06, `pending`, goes in the
-2027-01-03 approval together with the week of 2027-01-11.
+only after the owner's approval, handle check, history check before any retry. No AI voice label. First one: wed_first_email, 2027-01-06, is `held`:
+the owner did not like the template (2026-12-30). Never publish or show the current slides. Palak's team sends new slides once the owner picks a look; then replace the
+files, set the row to `pending` and ask for approval. No new slides by then: leave the slot empty.
 The tasks recur by themselves: never schedule a "next run". Speak to the owner with the thread's own message tool.
 
 ## PUBLISH job (one slot)
@@ -97,6 +98,8 @@ The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a 
   views and follows with the diagram reels afterwards. sat_tlc ("TLC in 6 steps", music only, no AI label) was chosen for that week by the
   owner's card (2026-12-29 15:57Z); it is made, with caption, and queued `pending`: put it in the 2027-01-03 approval.
 - **Handle check** before the approval is sent: same comparison as in the PUBLISH job, for every reel and caption in the batch.
+- **Opening, from the week of 2027-01-11 (what the owner stops scrolling for):** a joke, a sudden question about a real life problem, or something that makes
+  research easier. No introduction first.
 - **No background music under a voice** (render with REEL_MUSIC=0). Silent reels keep music.
 - **Closing question must explain itself** (owner's note on the cake reel: "ending not clear"): ask a full question and show the choices, with
   `ask()` in templates/diagram_kit.py. Never a bare "cake or pancakes?".
