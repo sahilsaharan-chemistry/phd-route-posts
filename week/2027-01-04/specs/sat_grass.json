@@ -1,0 +1,58 @@
+{
+ "molecule": "CC/C=C\\CC=O",
+ "kicker": "FOOTBALL SEASON CHEMISTRY",
+ "title": "WHY DOES CUT|GRASS SMELL?",
+ "subtitle": "cis-3-hexenal · C₆H₁₀O",
+ "zoom": 1.2,
+ "seconds": 19.0,
+ "endlen": 4.9,
+ "facts": [
+  [
+   5.0,
+   "Enzymes cut up the leaf's fats"
+  ],
+  [
+   8.6,
+   "You can smell 0.25 parts per billion"
+  ],
+  [
+   11.6,
+   "Nearby plants can sense it too"
+  ]
+ ],
+ "askline": "On that grass?",
+ "ask": [
+  "FOOTBALL",
+  "CRICKET"
+ ],
+ "voiceover": [
+  {
+   "t": 0.2,
+   "text": "That fresh grass smell? It's the grass reacting to damage."
+  },
+  {
+   "t": 4.0,
+   "text": "Cut a leaf, and enzymes break its fats into cis-3-hexenal."
+  },
+  {
+   "t": 8.0,
+   "text": "Your nose can catch a quarter of one part per billion."
+  },
+  {
+   "t": 11.4,
+   "text": "Nearby plants can pick up the signal too."
+  },
+  {
+   "t": 14.2,
+   "text": "On that grass: football or cricket? Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light",
+ "respell": {
+  "TRPV1": "T R P V one",
+  "shogaol": "show guh all"
+ },
+ "prop": "grass"
+}

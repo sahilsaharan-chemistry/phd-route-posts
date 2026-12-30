@@ -1,0 +1,58 @@
+{
+ "molecule": "CC1=CC[C@@H](CC1)C(=C)C",
+ "kicker": "ORANGE SEASON CHEMISTRY",
+ "title": "CAN AN ORANGE|POP A BALLOON?",
+ "subtitle": "limonene · C₁₀H₁₆",
+ "zoom": 1.25,
+ "seconds": 20.2,
+ "endlen": 5.2,
+ "facts": [
+  [
+   6.1,
+   "Over 90% of orange peel oil"
+  ],
+  [
+   11.2,
+   "Dissolves into the rubber"
+  ],
+  [
+   13.3,
+   "Works on some balloons, not all"
+  ]
+ ],
+ "askline": "Which one do you love?",
+ "ask": [
+  "ORANGE",
+  "LEMON"
+ ],
+ "voiceover": [
+  {
+   "t": 0.2,
+   "text": "Can an orange peel pop a balloon? Yes, some of them!"
+  },
+  {
+   "t": 3.6,
+   "text": "Squeeze the peel, and it sprays an oil."
+  },
+  {
+   "t": 6.1,
+   "text": "Most of that oil is limonene, the smell of oranges."
+  },
+  {
+   "t": 10.0,
+   "text": "Rubber and limonene mix well, so the stretched rubber gets weak, and bang!"
+  },
+  {
+   "t": 15.0,
+   "text": "Orange or lemon? Tell us, and follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light",
+ "respell": {
+  "TRPV1": "T R P V one",
+  "shogaol": "show guh all"
+ },
+ "prop": "orange"
+}
