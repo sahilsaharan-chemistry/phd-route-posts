@@ -46,13 +46,14 @@ fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
 certain. If a publish is refused for a plan or permission reason, do not retry: tell the owner at once, with /mnt/project-files/weekly-review/backup-jan-4-to-10/ (files numbered in
 posting order + captions.md) so they can schedule in Meta Business Suite. For later weeks make the same kind of folder.
 
-## Weekly plan: 11 reels + 1 carousel, ONE queue (data/week_queue.tsv)
+## Weekly plan: 14 reels, no carousel, ONE queue (data/week_queue.tsv)
 | Slot (America/New_York) | Reel | How |
 | --- | --- | --- |
 | Thu 09:41 | PhD guide: rotate countries (USA, Canada, Europe, Australia & NZ) and application skills | templates/reel_info.py |
 | Tue, Fri 09:41 | Silent "types of chemists" or lab joke (from 2027-01-04; before that a second guide and a news reel) | templates/reel_relatable_*.py |
-| Tue, Thu, Sat 23:37 India | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
-| Mon, Wed, Fri, Sun 23:37 India | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
+| Tue, Thu 23:37 India, Sat 09:41 (until 2027-01-03: Sat 23:37) | Everyday chemistry diagram ("Soap vs Grease" style) | templates/reel_diagram_*.py + diagram_kit.py |
+| Fri, Sun 23:37 India, Mon and Wed 09:41 (until 2027-01-03: 23:37) | PhD life (Fri: tracker ad), "PhD Translator" style | templates/reel_life_says.py --spec |
+| Mon, Wed, Sat 23:37 India (from 2027-01-04) | Extra reel in the style of our best ones, from Palak's team | files from the team thread |
 | Sun 19:13 India | Roundup: 5 funded PhDs closing soon | templates/reel_roundup.py (Template 3 look) |
 | Sun 08:17, approval at 12:00 | Sunday batch: draft all of next week, ask for one approval | below |
 
@@ -63,7 +64,10 @@ about two weeks later (around 2027-01-13). The next paragraph applies only if ca
 **STRUCTURE CHECK (same message):** Palak's team's former Carousel Maker now confirms every chemical structure, formula and reaction in a reel on several reference sites
 (for example Sigma-Aldrich/Merck, Thermo Fisher, CCDC). When a draft shows any structure, formula or reaction, send the team thread the video and the list of what is shown, and get
 its answer BEFORE the reel goes to the owner for approval. An error found in an already approved reel: hold it and tell the owner.
-**REEL COUNT:** 3 extra reels a week in the older everyday-chemistry style (festival or world-event themes, everyday substances) are being discussed; stay at 11 until the meeting thread sends the final plan.
+**14 REELS A WEEK from 2027-01-04 (owner, 2026-12-30 06:32Z and 06:38Z):** the 11 below plus 3 EXTRA reels in the style of our best old ones (everyday substances, theme from that
+week's festival or world event), Mon, Wed, Sat 23:37 India. Palak's team makes them and sends the files by Sunday 11:00 AM India time. The reel planned for 23:37 on those days moves to
+09:41 the same day. The old-style test reel of the week of 2027-01-11 is dropped; Tue 2027-01-12 is a normal everyday chemistry reel. Checks are logged in
+/mnt/project-files/palak-team/leads/structure_checks.csv: no pass there, no molecule reel to the owner.
 **One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
 Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
 (2 to 10 images, in order, raw.githubusercontent.com URLs pinned to the full commit hash; read the schema with list_actions first). Same rules as reels:
