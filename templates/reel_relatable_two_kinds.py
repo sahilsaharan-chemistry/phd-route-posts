@@ -1,7 +1,8 @@
 """Two kinds of chemist, A or B, no voice: split screen, three rounds (label, notes, glassware), then a vote."""
+import sys; sys.path.insert(0,"/home/user/phd-route-posts/templates")
 from reel_silent import *
 T=12.5; INK=NAVY; CA=(36,107,230); CB=(236,96,48); ST=(0,3.2,6.4); END=9.6
-ROUNDS=(("THE LABEL",("Name, date,","page 32."),("Clear","stuff 2.")),("THE NOTES",("2.003 g,","10:42."),("Added","some.")),("THE GLASSWARE",("Washed, dried,","put away."),("Soaking since","Monday.")))
+ROUNDS=(("THE LABEL",("Name, date,","page 32."),("Clear","stuff 2.")),("THE NOTES",("2.003 g,","10:42."),("Added","some.")),("THE GLASSWARE",("Washed and","put away."),("Soaking since","Monday.")))
 def flask(d,x,y,s,liq=None,out=INK,level=.5,wob=0):
     p=[(x-26*s,y-150*s),(x+26*s,y-150*s),(x+26*s,y-60*s),(x+110*s,y+100*s),(x-110*s,y+100*s),(x-26*s,y-60*s)]
     d.polygon(p,fill=(244,249,255))
@@ -41,26 +42,30 @@ def b_glass(d,x,y,u,t):
         X=x-150+k*30; r=13+4*math.sin(t*3+k*1.7); d.ellipse([X-r,y+4-r,X+r,y+4+r],fill="white",outline=(150,176,200),width=2)
     d.text((x,y+76),"do not touch",font=K(40),fill=INK,anchor="mm")
 ART=((a_label,b_label),(a_notes,b_notes),(a_glass,b_glass))
+PEN=penguin(385); PEN=PEN.crop(PEN.getbbox())
 def frame(t):
     im=Image.new("RGBA",(W,H),(255,214,92)); d=ImageDraw.Draw(im)
-    d.text((W/2,170),"Two kinds of chemist",font=F(88,"ExtraBold"),fill=NAVY,anchor="ma")
+    d.text((W/2,150),"Two kinds of chemist",font=F(90,"ExtraBold"),fill=NAVY,anchor="ma")
     k=max(i for i in range(3) if t>=ST[i]); v=t-ST[k]; end=t>END
     u=1 if (k==0 and v<.02) else min(1,v/.9)
     if k==0: u=max(u,.67)
-    d.rounded_rectangle([290,310,790,390],40,fill=NAVY); d.text((W/2,350),ROUNDS[k][0],font=F(48,"ExtraBold"),fill="white",anchor="mm")
+    d.rounded_rectangle([240,278,840,378],50,fill=NAVY); d.text((W/2,328),ROUNDS[k][0],font=F(62,"ExtraBold"),fill="white",anchor="mm")
     for s,(x0,x1,c,l) in enumerate(((40,530,CA,"A"),(550,1040,CB,"B"))):
         cx=(x0+x1)//2; late=v>(.0 if s==0 else .9) or (k==0)
-        d.rounded_rectangle([x0,430,x1,1230],36,fill="white",outline=NAVY,width=7); d.rounded_rectangle([x0+4,434,x1-4,560],32,fill=c); d.rectangle([x0+4,520,x1-4,560],fill=c)
-        d.text((cx,497),l,font=F(100,"ExtraBold"),fill="white",anchor="mm")
+        d.rounded_rectangle([x0,402,x1,1170],36,fill="white",outline=NAVY,width=7); d.rounded_rectangle([x0+4,406,x1-4,524],32,fill=c); d.rectangle([x0+4,490,x1-4,524],fill=c)
+        d.text((cx,464),l,font=F(100,"ExtraBold"),fill="white",anchor="mm")
         if late:
-            r=ART[k][s](d,cx,790,u if s==0 or k==0 else min(1,(v-.9)/.9),t)
+            r=ART[k][s](d,cx,745,u if s==0 or k==0 else min(1,(v-.9)/.9),t)
             if r: im.alpha_composite(r[0],r[1]); d=ImageDraw.Draw(im)
-            for i,q in enumerate(ROUNDS[k][1+s]): d.text((cx,1010+i*72),q,font=F(54,"ExtraBold"),fill=NAVY,anchor="ma")
-        else: d.text((cx,830),"?",font=F(200,"ExtraBold"),fill=(214,222,234),anchor="mm")
-    m=penguin(250); hop=int(abs(math.sin(t*(7 if end else 3)))*16); im.alpha_composite(m,(60 if not end else 415,1260-hop)); d=ImageDraw.Draw(im)
-    if not end: d.text((360,1370),"Pick one per round.",font=F(56,"ExtraBold"),fill=NAVY,anchor="lm")
+            for i,q in enumerate(ROUNDS[k][1+s]): d.text((cx,970+i*82),q,font=F(64,"ExtraBold"),fill=NAVY,anchor="ma")
+        else: d.text((cx,790),"?",font=F(200,"ExtraBold"),fill=(214,222,234),anchor="mm")
+    m=PEN; hop=int(abs(math.sin(t*(7 if end else 3)))*16); im.alpha_composite(m,(40,1590-m.height-hop)); d=ImageDraw.Draw(im)
+    X=40+m.width+(1040-40-m.width)//2
+    if not end:
+        for i,q in enumerate(("Pick one","per round.")): d.text((X,1290+i*112),q,font=F(104,"ExtraBold"),fill=NAVY,anchor="mm")
     else:
-        q=ease((t-END)/.3); y=int(1520+40*(1-q)); d.rounded_rectangle([120,y,960,y+110],50,fill=NAVY); d.text((W/2,y+55),"A or B? Be honest.",font=F(66,"ExtraBold"),fill="white",anchor="mm")
-    d.text((W/2,1700),"@phd.route",font=F(38,"ExtraBold"),fill=NAVY,anchor="mm")
+        q=ease((t-END)/.3); y=int(1220+40*(1-q)); d.rounded_rectangle([X-300,y,X+300,y+250],50,fill=NAVY)
+        d.text((X,y+82),"A or B?",font=F(112,"ExtraBold"),fill="white",anchor="mm"); d.text((X,y+186),"Be honest.",font=F(80,"ExtraBold"),fill=(255,214,92),anchor="mm")
+    d.text((X,1548),"@phd.route",font=F(50,"ExtraBold"),fill=NAVY,anchor="mm")
     return im
 if __name__=="__main__": go(frame,T,[0,3.0,5.8,9,12])

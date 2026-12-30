@@ -1,0 +1,55 @@
+{
+ "molecule": "Cc1cnc(C)cn1",
+ "prop": "peanut",
+ "kicker": "LOHRI WEEK CHEMISTRY",
+ "title": "WHY DO ROASTED|PEANUTS SMELL?",
+ "subtitle": "2,5-dimethylpyrazine · C₆H₈N₂",
+ "zoom": 1.05,
+ "seconds": 20.5,
+ "endlen": 5.0,
+ "facts": [
+  [
+   6.4,
+   "Sugar + amino acids"
+  ],
+  [
+   9.2,
+   "Starts near 100 °C"
+  ],
+  [
+   12.0,
+   "70+ pyrazines found"
+  ]
+ ],
+ "askline": "By the Lohri fire?",
+ "ask": [
+  "PEANUTS",
+  "POPCORN"
+ ],
+ "voiceover": [
+  {
+   "t": 0.2,
+   "text": "Why do roasted peanuts smell so good?"
+  },
+  {
+   "t": 3.2,
+   "text": "Because roasting makes a new molecule."
+  },
+  {
+   "t": 6.2,
+   "text": "Heat makes the peanut's sugars and amino acids react."
+  },
+  {
+   "t": 10.0,
+   "text": "Out come pyrazines. This one is a big part of the roasted smell."
+  },
+  {
+   "t": 15.4,
+   "text": "Peanuts or popcorn? Tell us, and follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light",
+ "respell": {}
+}

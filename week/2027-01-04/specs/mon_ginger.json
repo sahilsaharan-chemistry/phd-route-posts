@@ -3,21 +3,21 @@
  "kicker": "WINTER CHAI CHEMISTRY",
  "title": "WHY DOES|GINGER BURN?",
  "subtitle": "6-gingerol · C₁₇H₂₆O₄",
- "zoom": 1.3,
+ "zoom": 1.18,
  "seconds": 20.8,
  "endlen": 4.9,
  "facts": [
   [
    6.2,
-   "Switches on your heat sensor"
+   "Wakes your heat sensor"
   ],
   [
    8.6,
-   "Chilli uses the same sensor"
+   "Same sensor as chilli"
   ],
   [
    13.6,
-   "Dry ginger: about 2x stronger"
+   "Dry ginger: 2x stronger"
   ]
  ],
  "askline": "In your chai?",

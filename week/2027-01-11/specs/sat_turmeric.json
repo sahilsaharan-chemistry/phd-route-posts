@@ -1,0 +1,55 @@
+{
+ "molecule": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+ "prop": "turmeric",
+ "kicker": "PONGAL WEEK CHEMISTRY",
+ "title": "WHY DOES HALDI|TURN RED?",
+ "subtitle": "curcumin · C₂₁H₂₀O₆",
+ "zoom": 1.35,
+ "seconds": 20.5,
+ "endlen": 5.0,
+ "facts": [
+  [
+   6.6,
+   "Yellow in acid"
+  ],
+  [
+   9.4,
+   "Red in base"
+  ],
+  [
+   12.2,
+   "Soap is basic"
+  ]
+ ],
+ "askline": "Did it stain your shirt?",
+ "ask": [
+  "YES",
+  "NO"
+ ],
+ "voiceover": [
+  {
+   "t": 0.2,
+   "text": "Turmeric stain, plus soap. Why does it turn red?"
+  },
+  {
+   "t": 4.0,
+   "text": "Turmeric's yellow comes from curcumin."
+  },
+  {
+   "t": 7.0,
+   "text": "Soap is basic. It takes hydrogen ions off curcumin, and the colour shifts to red."
+  },
+  {
+   "t": 12.6,
+   "text": "Add lemon juice, and the yellow comes back."
+  },
+  {
+   "t": 16.0,
+   "text": "Has it stained your shirt: yes or no? Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light",
+ "respell": {}
+}

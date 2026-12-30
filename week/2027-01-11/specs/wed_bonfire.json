@@ -1,0 +1,55 @@
+{
+ "molecule": "COc1ccccc1O",
+ "prop": "fire",
+ "kicker": "LOHRI WEEK CHEMISTRY",
+ "title": "WHY DOES FIRE|SMELL SMOKY?",
+ "subtitle": "guaiacol · C₇H₈O₂",
+ "zoom": 1.1,
+ "seconds": 20.5,
+ "endlen": 5.0,
+ "facts": [
+  [
+   6.4,
+   "Made from burning wood"
+  ],
+  [
+   9.6,
+   "Also in roasted coffee"
+  ],
+  [
+   12.4,
+   "Used to make vanillin"
+  ]
+ ],
+ "askline": "At a bonfire?",
+ "ask": [
+  "DANCE",
+  "EAT"
+ ],
+ "voiceover": [
+  {
+   "t": 0.2,
+   "text": "That bonfire smell? Part of it is this molecule."
+  },
+  {
+   "t": 3.8,
+   "text": "Meet guaiacol."
+  },
+  {
+   "t": 6.0,
+   "text": "Heat breaks down lignin, the tough part of wood, and guaiacol goes into the smoke."
+  },
+  {
+   "t": 11.6,
+   "text": "It's also in coffee, and factories turn it into vanilla flavour."
+  },
+  {
+   "t": 16.0,
+   "text": "At a bonfire: dance or eat? Follow P H D route!"
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "theme": "light",
+ "respell": {}
+}

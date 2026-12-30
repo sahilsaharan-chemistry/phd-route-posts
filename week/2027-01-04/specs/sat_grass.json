@@ -9,15 +9,15 @@
  "facts": [
   [
    5.0,
-   "Enzymes cut up the leaf's fats"
+   "Enzymes cut leaf fats"
   ],
   [
    8.6,
-   "You can smell 0.25 parts per billion"
+   "Smelled at 0.25 ppb"
   ],
   [
    11.6,
-   "Nearby plants can sense it too"
+   "Nearby plants sense it"
   ]
  ],
  "askline": "On that grass?",

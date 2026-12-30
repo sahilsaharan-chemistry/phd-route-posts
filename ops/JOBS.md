@@ -60,7 +60,8 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
 
 **NEW YEAR (owner, 2026-12-30 07:04Z):** Thu 2026-12-31 23:37 India is the New Year wish reel (thu_newyear_wish, `pending`; Palak's team sends the final file with a tune, and the
-owner's approval). No approval or file by then: publish nothing in that slot and tell the meeting thread. thu_soap moved to Fri 2027-01-01 19:17 India (own one-time task).
+owner's approval). music only, so no AI label. FALLBACK (the meeting told the owner): if the wish is not approved by 22:30 India on Dec 31, the 23:37 job publishes thu_soap (approved) there instead,
+marks it published, and it must NOT run again on January 1. Otherwise thu_soap moved to Fri 2027-01-01 19:17 India (own one-time task).
 **CAROUSELS STOPPED (owner, 2026-12-30 06:38Z):** no carousel is made, shown or published; the slot's task is off and wed_first_email stays `held`. The owner reviews this
 about two weeks later (around 2027-01-13). The next paragraph applies only if carousels come back.
 **STRUCTURE CHECK (same message):** Palak's team's former Carousel Maker now confirms every chemical structure, formula and reaction in a reel on several reference sites
