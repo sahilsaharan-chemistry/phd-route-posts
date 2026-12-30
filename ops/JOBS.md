@@ -59,6 +59,10 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 
 Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
 
+**ONE VOICE (owner, 2026-12-30 07:09Z: "tracker ki aawaj achi lagi, ussi awaj mai raho"):** every voiced reel dated 2027-01-04 or later uses the voice of the published tracker reel: the owner's own
+voice, version B "lively" (templates/voice_clone.py, Chatterbox, VOICE_REF sahil_ref.wav, VOICE_EXAG=0.75 VOICE_CFG=0.35 VOICE_PAUSE=0.25 VOICE_RATE=14.5, REEL_MUSIC=0). No Kokoro voice. Reels
+approved through 2027-01-03 stay as they are.
+**MEETING FIRST (same message):** no reel is made or changed until the meeting has ended and the owner has confirmed its final decisions (multiple choice form in the meeting thread). Then build once.
 **NEW YEAR (owner, 2026-12-30 07:04Z):** Thu 2026-12-31 23:37 India is the New Year wish reel (thu_newyear_wish, `pending`; Palak's team sends the final file with a tune, and the
 owner's approval). music only, so no AI label. FALLBACK (the meeting told the owner): if the wish is not approved by 22:30 India on Dec 31, the 23:37 job publishes thu_soap (approved) there instead,
 marks it published, and it must NOT run again on January 1. Otherwise thu_soap moved to Fri 2027-01-01 19:17 India (own one-time task).
@@ -69,7 +73,7 @@ about two weeks later (around 2027-01-13). The next paragraph applies only if ca
 its answer BEFORE the reel goes to the owner for approval. An error found in an already approved reel: hold it and tell the owner.
 **14 REELS A WEEK from 2027-01-04 (owner, 2026-12-30 06:32Z and 06:38Z):** the 11 below plus 3 EXTRA reels in the style of our best old ones (everyday substances, theme from that
 week's festival or world event), Mon, Wed, Sat 23:37 India. Palak's team makes them and sends the files by Sunday 11:00 AM India time. The reel planned for 23:37 on those days moves to
-09:41 the same day. Extra reels have a computer (Kokoro) voice: publish with `is_ai_generated: true`. Week of 2027-01-04: mon_ginger, wed_orange, sat_grass (pending). New 3D molecules: use templates/reel3d_smell.py (keeps true handedness; reel3d.py can draw a mirror image). Test (owner agreed 06:39Z): after 2 weeks, if at least 2 of the 6 extra reels pass 300 views they continue, otherwise they stop. The old-style test reel of the week of 2027-01-11 is dropped; Tue 2027-01-12 is a normal everyday chemistry reel. Checks are logged in
+09:41 the same day. Extra reels: the Kokoro versions in the repo must be re-voiced (see ONE VOICE) before approval; publish with `is_ai_generated: true`. Week of 2027-01-04: mon_ginger, wed_orange, sat_grass (pending). New 3D molecules: use templates/reel3d_smell.py (keeps true handedness; reel3d.py can draw a mirror image). Test (owner agreed 06:39Z): after 2 weeks, if at least 2 of the 6 extra reels pass 300 views they continue, otherwise they stop. The old-style test reel of the week of 2027-01-11 is dropped; Tue 2027-01-12 is a normal everyday chemistry reel. Checks are logged in
 /mnt/project-files/palak-team/leads/structure_checks.csv: no pass there, no molecule reel to the owner.
 **One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
 Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
