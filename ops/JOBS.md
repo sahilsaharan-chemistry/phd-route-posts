@@ -32,7 +32,10 @@ captions exactly as approved, no tracker line.
 **APPROVALS TAKEN BACK (owner, 2026-12-30 06:18Z):** everything dated 2027-01-04 or later is `pending` again, whatever the page or an earlier card says. The owner wants
 to see a final version of all of it on Sunday 2027-01-03 and decides then. Only an approval given AFTER 2026-12-30 06:19Z counts for these rows; ignore older `decidedAt` values.
 Posts up to and including 2027-01-03 keep their approval.
-**INDIA TIME (same message):** the owner is in India until 2027-01-15 and wants posting and all times on India time (Asia/Kolkata) until then.
+**CLOCK: INDIA TIME until 2027-01-15 (same message):** the same clock times, now read in Asia/Kolkata: 09:41, 13:07, 17:13, Dec 31 19:17, Sunday batch 15:23. The dates and
+the `time_et` column in the queue are India dates and times through 2027-01-15, whatever "New York" says below. All tasks were moved on 2026-12-30; a one-time
+task moves them back to New York after January 15. Write times to the owner in India time. A slot can come around twice near a switch: always check the history.
+Fri 2027-01-08 "Are you home for dinner?" may move about two weeks later (three similar jokes that week): show an alternative on Sunday January 3.
 
 **WEEK OF 2027-01-04 (page batch w2027-01-04): was approved by the owner, now taken back, see above** (mon_four_chemists 2026-12-29 12:49Z; the other 10 by decision card 13:55Z,
 with the captions in week/2027-01-04/captions.json incl. the tracker line). Files: <key>_voice.mp4 for wed_reviewer, thu_guide and sat_baking, <key>.mp4 for the rest.
@@ -68,7 +71,7 @@ The tasks recur by themselves: never schedule a "next run". Speak to the owner w
 2. Copy the owner's decisions from the Approvals page `items` (below) into data/week_queue.tsv.
    SKIP every item of batch `w2026-12-28` and every `o...` batch, and never change a `held` row: that old batch shows "approved" on the page
    (marked 2026-12-29 about 10:59Z, after it was switched off) but stays off unless the owner names reels from it.
-3. Find the row with today's New York date and this slot's time_et.
+3. Find the row with today's date (on the CLOCK above) and this slot's time_et.
    (A slot can also have a `held` row for the same date and time: ignore it.)
    - Voice version: if week/<Monday>/reels/<key>_voice.mp4 exists, publish THAT file as it is in the repo (never copy the older file with music from
      weekly-review/voice2 over it). Never publish both versions: before posting, check the action history for <key>.mp4 AND <key>_voice.mp4.
