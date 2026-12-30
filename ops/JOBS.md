@@ -66,7 +66,7 @@ about two weeks later (around 2027-01-13). The next paragraph applies only if ca
 its answer BEFORE the reel goes to the owner for approval. An error found in an already approved reel: hold it and tell the owner.
 **14 REELS A WEEK from 2027-01-04 (owner, 2026-12-30 06:32Z and 06:38Z):** the 11 below plus 3 EXTRA reels in the style of our best old ones (everyday substances, theme from that
 week's festival or world event), Mon, Wed, Sat 23:37 India. Palak's team makes them and sends the files by Sunday 11:00 AM India time. The reel planned for 23:37 on those days moves to
-09:41 the same day. The old-style test reel of the week of 2027-01-11 is dropped; Tue 2027-01-12 is a normal everyday chemistry reel. Checks are logged in
+09:41 the same day. Test (owner agreed 06:39Z): after 2 weeks, if at least 2 of the 6 extra reels pass 300 views they continue, otherwise they stop. The old-style test reel of the week of 2027-01-11 is dropped; Tue 2027-01-12 is a normal everyday chemistry reel. Checks are logged in
 /mnt/project-files/palak-team/leads/structure_checks.csv: no pass there, no molecule reel to the owner.
 **One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
 Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
@@ -117,7 +117,7 @@ The week of 2027-01-04 was drafted on 2026-12-29; the first batch to draft on a 
   chemistry in 30 seconds." PhD life (Hinglish): "Aapka supervisor bhi yahi bolta hai? Follow @phd.route." (fit it to the joke). Guide: "New PhD guide every
   Thursday. Follow @phd.route." The very FIRST frame shows the title. The handle is @phd.route, never the old one with an underscore at the end.
 - **One-week test, week of 2027-01-11 (owner's card, 2026-12-29 15:53Z):** ONE of the three chemistry reels is in the old "fun fact" or "3D molecule" style
-  (templates/reel_short_*.py or reel3d.py), with the title on the FIRST frame. Default slot Tue 2027-01-12 13:07; Thu is Lab Notes, Sat 13:07 is sat_tlc. Total stays
+  (templates/reel_short_*.py or reel3d.py), with the title on the FIRST frame. Default slot Tue 2027-01-12 13:07; Thu is Lab Notes, Sat 13:07 is sat_tlc. Total stays [DROPPED 2026-12-30: see 14 REELS A WEEK]
   11. New topic only. Include it in the 2027-01-03 approval; it is not approved yet. This lifts the ban on that style for this one reel only. Compare its
   views and follows with the diagram reels afterwards. sat_tlc ("TLC in 6 steps", music only, no AI label) was chosen for that week by the
   owner's card (2026-12-29 15:57Z); it is made, with caption, and queued `pending`: put it in the 2027-01-03 approval.
