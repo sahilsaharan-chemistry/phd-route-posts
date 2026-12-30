@@ -58,6 +58,12 @@ posting order + captions.md) so they can schedule in Meta Business Suite. For la
 
 Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" reels, 3D molecule reels.
 
+**CAROUSELS STOPPED (owner, 2026-12-30 06:38Z):** no carousel is made, shown or published; the slot's task is off and wed_first_email stays `held`. The owner reviews this
+about two weeks later (around 2027-01-13). The next paragraph applies only if carousels come back.
+**STRUCTURE CHECK (same message):** Palak's team's former Carousel Maker now confirms every chemical structure, formula and reaction in a reel on several reference sites
+(for example Sigma-Aldrich/Merck, Thermo Fisher, CCDC). When a draft shows any structure, formula or reaction, send the team thread the video and the list of what is shown, and get
+its answer BEFORE the reel goes to the owner for approval. An error found in an already approved reel: hold it and tell the owner.
+**REEL COUNT:** 3 extra reels a week in the older everyday-chemistry style (festival or world-event themes, everyday substances) are being discussed; stay at 11 until the meeting thread sends the final plan.
 **One carousel a week, on top of the 11 reels (owner, 2026-12-29 16:11Z):** Wed 09:41, slides 1080x1350 JPG made by Palak's team ("Create Palak's 10-bot content team" thread).
 Files: week/<Monday>/carousels/<key>/1.jpg, 2.jpg...; caption in that week's captions.json; queue row kind `carousel`. Publish with Windsor `create_carousel_post`
 (2 to 10 images, in order, raw.githubusercontent.com URLs pinned to the full commit hash; read the schema with list_actions first). Same rules as reels:
