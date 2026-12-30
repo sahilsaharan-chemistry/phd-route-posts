@@ -29,7 +29,12 @@ in place as week/2026-12-28/reels/<key>_voice.mp4 (same name). Done for all 8 (c
 (drop it if it can't go out by January 2). mon_four_chemists fills Mon 2027-01-04 13:07. Both are silent (music only): no AI voice label,
 captions exactly as approved, no tracker line.
 
-**WEEK OF 2027-01-04 (page batch w2027-01-04): all 11 reels approved by the owner** (mon_four_chemists 2026-12-29 12:49Z; the other 10 by decision card 13:55Z,
+**APPROVALS TAKEN BACK (owner, 2026-12-30 06:18Z):** everything dated 2027-01-04 or later is `pending` again, whatever the page or an earlier card says. The owner wants
+to see a final version of all of it on Sunday 2027-01-03 and decides then. Only an approval given AFTER 2026-12-30 06:19Z counts for these rows; ignore older `decidedAt` values.
+Posts up to and including 2027-01-03 keep their approval.
+**INDIA TIME (same message):** the owner is in India until 2027-01-15 and wants posting and all times on India time (Asia/Kolkata) until then.
+
+**WEEK OF 2027-01-04 (page batch w2027-01-04): was approved by the owner, now taken back, see above** (mon_four_chemists 2026-12-29 12:49Z; the other 10 by decision card 13:55Z,
 with the captions in week/2027-01-04/captions.json incl. the tracker line). Files: <key>_voice.mp4 for wed_reviewer, thu_guide and sat_baking, <key>.mp4 for the rest.
 AI label (`is_ai_generated: true`): tue_popcorn, wed_reviewer, thu_guide, thu_salt, sat_baking, sun_student, sun_openings2. Silent, no label: mon_four_chemists, tue_two_kinds,
 fri_dinner, fri_tracker. Ignore the older `voice2_` items of these keys.
