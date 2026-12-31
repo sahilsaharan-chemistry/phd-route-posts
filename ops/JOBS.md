@@ -191,6 +191,9 @@ Skip any slot that already has a row for next week. Files go in week/<next Monda
 - New batch: upload each reel (mp4) as an asset of the page (artifact connector: upload_asset), then write the batch + items in one
   database write, status "pending". Page slug: d0c44fd6-416a-4a6c-880a-1825912f1266.
 
+## Reading a new reel's link
+Windsor caches reads by field set, so a repeated read right after posting can miss the new reel. Read media_id, media_permalink, media_caption, timestamp and media_type with date_from and date_to set to the India evening's UTC date; if the reel is still missing, change the field list. (Seen 2026-12-31. force_refresh is not on our plan.)
+
 ## History
 - 2026-12-13: jobs moved into one chat. 2026-12-17: all posts became reels; the Tue/Fri openings sheet and Scout list stopped.
 - 2026-12-18: one approval a week, on Sunday. 2026-12-29: everything moved to the project thread, one approval for posts + openings.
