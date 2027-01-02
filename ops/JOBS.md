@@ -73,6 +73,10 @@ Dropped by the owner: Paper of the Week on Monday, daily openings, "fun fact" re
 voice, version B "lively" (templates/voice_clone.py, Chatterbox, VOICE_REF sahil_ref.wav, VOICE_EXAG=0.75 VOICE_CFG=0.35 VOICE_PAUSE=0.25 VOICE_RATE=14.5, REEL_MUSIC=0). No Kokoro voice. Reels
 approved through 2027-01-03 stay as they are.
 **MEETING FIRST (same message):** no reel is made or changed until the meeting has ended and the owner has confirmed its final decisions (multiple choice form in the meeting thread). Then build once.
+**WEEK OF 2027-01-11, settled 2027-01-02 from the MEETING FIRST rule (Saturday's drafting run made no new reel):** the meeting of Sun 2027-01-03 15:00 decides this week's topics, so its missing reels
+(Mon PhD Translator, Tue silent joke, Tue chemistry, Thu guide, Fri silent joke, Fri tracker ad, Sun roundup) are made AFTER that meeting, and the owner approves the week on Sun 2027-01-10 at 12:00.
+The card of Sun 2027-01-03 12:00 asks only for Jan 4 to 10. Alternative for fri_dinner (Jan 8): the finished silent reel wed_joke (then make a new joke for Wed Jan 13). No new reel needed.
+thu_labnotes.mp4 still has the OLD computer voice and music (made 2026-12-29 before ONE VOICE): re-voice it in the owner's lively voice with REEL_MUSIC=0 after the meeting. Do not show or publish the current file.
 **NEW YEAR:** Thu 2026-12-31 23:37 India is the New Year wish reel (thu_newyear_wish), APPROVED by the owner by card 2026-12-30 13:05Z: week/2026-12-28/reels/thu_newyear_wish.mp4 (sha256 457445c0...),
 music only, no AI label. thu_soap posts Fri 2027-01-01 19:17 India (own one-time task), not on Dec 31.
 **CAROUSELS STOPPED (owner, 2026-12-30 06:38Z):** no carousel is made, shown or published; the slot's task is off and wed_first_email stays `held`. The owner reviews this
